@@ -367,6 +367,51 @@
       ]
     },
     {
+      "name": "presentation-design",
+      "title": "Presentation design",
+      "summary": "Evidence-led professional PowerPoint design.",
+      "category": "Design",
+      "group": "presentation",
+      "prompt": "Use presentation-design for the requested output, preserving approved sources and corporate style.",
+      "contract": {
+        "triggers": [
+          "create or improve PowerPoint presentation visuals"
+        ],
+        "requiredInputs": [
+          "requested source artifact or text",
+          "audience and corporate rules"
+        ],
+        "outputs": [
+          "completed requested result or explicit capability limit"
+        ],
+        "modes": [
+          "inspect",
+          "prepare",
+          "validate"
+        ],
+        "conditionalModes": [
+          "execute",
+          "verify"
+        ],
+        "sharedProcedure": "workflow-controls-v1",
+        "optionalCapabilities": [
+          "approved-source-read",
+          "native-artifact-edit",
+          "local-calculation"
+        ],
+        "validation": {
+          "packageTests": [
+            "tests/test_build_install.py::PackagingTests.test_all_packages_are_deterministic_standalone_and_exact"
+          ],
+          "workflowTests": [],
+          "nativeStatus": "not-validated"
+        }
+      },
+      "researchIds": [
+        "upstream-hallmark"
+      ]
+    },
+    {
       "name": "business-document",
       "title": "Business document",
       "summary": "Prepare a concise memo, procedure or decision record.",
@@ -413,6 +458,49 @@
         "upstream-addy-agent-skills",
         "upstream-anthropic-skills"
       ]
+    },
+    {
+      "name": "writing-quality",
+      "title": "Writing quality",
+      "summary": "Natural and accurate business writing.",
+      "category": "Reporting",
+      "group": "writing",
+      "prompt": "Use writing-quality for the requested output, preserving approved sources and corporate style.",
+      "contract": {
+        "triggers": [
+          "polish source-backed finance prose"
+        ],
+        "requiredInputs": [
+          "requested source artifact or text",
+          "audience and corporate rules"
+        ],
+        "outputs": [
+          "completed requested result or explicit capability limit"
+        ],
+        "modes": [
+          "inspect",
+          "prepare",
+          "validate"
+        ],
+        "conditionalModes": [
+          "execute",
+          "verify"
+        ],
+        "sharedProcedure": "workflow-controls-v1",
+        "optionalCapabilities": [
+          "approved-source-read",
+          "native-artifact-edit",
+          "local-calculation"
+        ],
+        "validation": {
+          "packageTests": [
+            "tests/test_build_install.py::PackagingTests.test_all_packages_are_deterministic_standalone_and_exact"
+          ],
+          "workflowTests": [],
+          "nativeStatus": "not-validated"
+        }
+      },
+      "researchIds": []
     },
     {
       "name": "corporate-style",

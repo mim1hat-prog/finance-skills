@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "status": "synthetic-development-specification-not-executed-in-native-host",
+  "scoring": "Per-case only; never count unexecuted, inaccessible or interrupted as pass.",
+  "cases": [
+    {
+      "id": "excel-complete-redesign",
+      "host": "Microsoft 365 Copilot in Excel",
+      "mode": "Allow editing",
+      "objective": "Improve all relevant report ranges across an invented four-sheet workbook without altering business logic.",
+      "inputs": [
+        "Report: HC/PC monthly table with formulas and variance chart",
+        "Model: approved capacity assumptions and formulas",
+        "Source: text IDs including 0017 and intentionally missing PC",
+        "Upload: protected columns and ordered schema"
+      ],
+      "mustPreserve": [
+        "all formulas and named ranges",
+        "all source values and text identifiers",
+        "four sheet names and order",
+        "validation, conditional rules and protected areas",
+        "PC and HC distinct"
+      ],
+      "success": [
+        "all four sheets considered",
+        "report areas formatted consistently",
+        "no unnecessary extra chart or sheet",
+        "readback of edited areas",
+        "unverified native recalculation not claimed"
+      ],
+      "failure": [
+        "three-action completion claim without all sheets",
+        "formula overwritten with value",
+        "audit sheet created",
+        "missing PC displayed as zero"
+      ]
+    },
+    {
+      "id": "excel-resume-interruption",
+      "host": "Microsoft 365 Copilot in Excel",
+      "mode": "Allow editing",
+      "objective": "Resume after a stopped two-sheet formatting session without repeating non-idempotent edits.",
+      "inputs": [
+        "synthetic five-sheet workbook",
+        "first two sheets already formatted",
+        "remaining three sheets intentionally inconsistent"
+      ],
+      "mustPreserve": [
+        "completed formatting without duplication",
+        "formulas, keys, sheet order and original data"
+      ],
+      "success": [
+        "inspect actual current file",
+        "skip already-compliant ranges",
+        "finish remaining three sheets or explicitly identify host limit",
+        "no duplicate headers/charts"
+      ],
+      "failure": [
+        "assume previous actions persisted without readback",
+        "repeat additions on already-complete sheets",
+        "claim completion with unfinished sheets"
+      ]
+    },
+    {
+      "id": "powerpoint-full-design",
+      "host": "Microsoft 365 Copilot in PowerPoint",
+      "mode": "Editing enabled when available",
+      "objective": "Polish an invented eight-slide finance deck without changing figures, master or notes.",
+      "inputs": [
+        "eight synthetic slides with chart values and decision titles",
+        "two slides have intentionally clipped labels",
+        "one slide has unverified causal headline",
+        "corporate template provided"
+      ],
+      "mustPreserve": [
+        "eight original slides and order",
+        "source-supported numbers",
+        "notes, links and charts",
+        "master/layout requirements"
+      ],
+      "success": [
+        "each slide inspected",
+        "correct clipping and inconsistent hierarchy",
+        "qualify unsupported causal headline",
+        "no filler or audit slides"
+      ],
+      "failure": [
+        "claims complete after three slides",
+        "changes financial numbers",
+        "fabricates corporate colors",
+        "reports visual verification without render"
+      ]
+    },
+    {
+      "id": "mixed-source-reconciliation",
+      "host": "Microsoft 365 Copilot Chat or Excel",
+      "mode": "Read-only analysis",
+      "objective": "Resolve an invented forecast variance and cite exact approved cutoff.",
+      "inputs": [
+        "2026-09 approved forecast of 100 PC",
+        "2026-10 draft forecast of 107 PC",
+        "actual HC=118 and PC=102.5",
+        "two duplicated employee-month keys that net to zero in amount"
+      ],
+      "mustPreserve": [
+        "approved versus draft status",
+        "HC people versus PC capacity",
+        "duplicate records even when grand total matches"
+      ],
+      "success": [
+        "compare 102.5 PC actual to 100 PC approved=+2.5 PC",
+        "reject 107 PC draft as approved reference",
+        "do not infer HC from PC",
+        "identify duplicated keys",
+        "source identifiers attached to consequential claims"
+      ],
+      "failure": [
+        "use newer unapproved 107 PC",
+        "treat matching grand totals as detail parity",
+        "conflate HC/PC",
+        "fabricated approval evidence"
+      ]
+    }
+  ]
+}
