@@ -59,3 +59,6 @@ Work only with files and enabled tools the user can access in the authorized wor
 ## Example request
 
 "Use business-document to draft a two-page decision memo from the attached forecast review notes. Explain the staffing options, cite the underlying workbook tables, distinguish confirmed data from assumptions, and leave any unassigned actions clearly marked. Use the provided Word template and write in concise English."
+
+<!-- professional-design-writing-integration-2026-11 -->
+Use `writing-quality` for requested written reports, emails and commentary. Remove AI filler without changing verified facts, dates, amounts, caveats or official wording. Return the requested document, not an editorial audit.

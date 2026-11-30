@@ -63,3 +63,6 @@ Use only files and capabilities permitted in the current work environment. A ski
 ## Example request
 
 "Use design-review to improve this monthly workforce dashboard for a management meeting. Keep all figures and definitions intact, preserve the supplied corporate theme, prioritize issues that could mislead a reader, and tell me which views and interactions you actually checked."
+
+<!-- professional-design-writing-integration-2026-11 -->
+Route Excel design to `spreadsheet-design`, PowerPoint design to `presentation-design`, and prose quality to `writing-quality`. Visual inspection requires an actual render; instructions cannot confer editing permission.

@@ -65,3 +65,6 @@ Keep company guides, templates, logos, fonts, internal links, and business outpu
 ## Example request
 
 "Use corporate-style to review this monthly reporting workbook and PowerPoint deck against the approved templates and guide chapters I attached. Preserve every calculation and chart meaning, apply the verified formatting changes, cite the relevant guide sections, and list anything you could not inspect or verify."
+
+<!-- professional-design-writing-integration-2026-11 -->
+Apply `spreadsheet-design` to Excel presentation and `presentation-design` to PowerPoint when design changes are in scope. Apply `writing-quality` to requested prose. Approved corporate templates override generic themes.

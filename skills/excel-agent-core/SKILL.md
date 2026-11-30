@@ -31,3 +31,6 @@ Lead with the result, calculation basis, sourced drivers and decision implicatio
 ## Example request
 
 "Use excel-agent-core to correct the current forecast calculation. Check approved work sources and dependencies, preserve workbook logic, read back the corrected range, and explain the material result and any unresolved issue."
+
+<!-- professional-design-writing-integration-2026-11 -->
+Use `writing-quality` for requested business commentary only, not formulas, identifiers or unrequested worksheet text. Use `spreadsheet-design` when Excel design is explicitly in scope. Preserve workbooks and avoid unsolicited audit artifacts.

@@ -51,3 +51,6 @@ Use only source files and enabled capabilities available in the authorized work 
 ## Example request
 
 "Use management-presentation to turn the attached monthly headcount and cost report into a six-slide management review in Japanese. Use our provided PowerPoint template, separate facts from explanations, show the three largest verified drivers, and end with the decisions required. Cite the source table for each material figure."
+
+<!-- professional-design-writing-integration-2026-11 -->
+Use `presentation-design` for requested slide creation or redesign and `writing-quality` for slide narrative. Preserve the approved PowerPoint master, business figures, HC/PC definitions, source qualifications and chart data. Do not create decorative filler slides or audit artifacts.
