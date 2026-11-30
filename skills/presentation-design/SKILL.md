@@ -22,3 +22,8 @@ For analysis-only tasks, preserve layout. For requested polishing, edit targeted
 Perform authorized edits through supported PowerPoint tools. If editing is unavailable, provide exact slide changes without claiming they were applied. Do not create extra slides, audit tables, design reports, or verification artifacts unless requested. Confidential sources stay in approved work environments.
 
 Source inspiration: https://www.usehallmark.com/ and https://github.com/Nutlope/hallmark (original design guidance, not bundled executable code).
+
+
+## Multi-slide completeness and continuation
+
+For a request to redesign the entire deck, first inspect the actual slide count and master layouts. Identify each slide's factual purpose, source-linked charts, visible units and protected template elements. Edit existing slides in bounded groups using approved layouts rather than adding replacement or filler slides. After each group, inspect actual slide output when supported and reconcile key figures, chart values, labels and notes with the source. If interrupted, reopen the deck, identify changes that truly persisted and resume at the next incomplete slide. A plan, a saved file or three edited slides do not establish full-deck completion. Name any untouched slides or unsupported render checks; no audit appendix unless requested.

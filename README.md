@@ -68,7 +68,7 @@ The quality-first defaults prioritize relevant enterprise evidence, independent 
 
 | Your task | Start here | Expected result |
 | --- | --- | --- |
-| Monthly personnel reporting | Excel data coverage, workforce reconciliation, forecast variance | Headcount/FTE reconciliation and an explanation of verified drivers and exceptions |
+| Monthly personnel reporting | Excel data coverage, workforce reconciliation, forecast variance | HC/PC reconciliation and an explanation of verified drivers and exceptions |
 | Actuals and mappings | Power Query ETL, account mapping, SharePoint evidence | Traceable sources, repeatable refresh and unresolved mappings retained |
 | Month-end close | Close controls, spreadsheet modeling, business document | Opening-to-closing checks, material exceptions and proposed adjustments |
 | Cash and planning | Cash and working capital, scenario planning | Comparable KPIs and explicit assumption-based scenarios |
@@ -77,7 +77,7 @@ The quality-first defaults prioritize relevant enterprise evidence, independent 
 
 [**Browse all 30 skills**](SKILLS.md) · [Exact inputs, outputs and acceptance criteria](docs/SKILL-CONTRACTS.md) · [Tool list and availability](TOOLS.md)
 
-> Use finance-suite's workforce-reconciliation workflow on the two attached monthly files. Reconcile headcount and FTE, separate hires and leavers from transfers, and identify unmapped cost centres and material unresolved differences.
+> Use finance-suite's workforce-reconciliation workflow on the two attached monthly files. Reconcile HC and PC, separate hires and leavers from transfers, and identify unmapped cost centres and material unresolved differences.
 
 Let Excel, Power Query or a local calculation tool do the arithmetic. Use the assistant to select the method, investigate exceptions, explain the result and prepare the requested deliverable.
 
