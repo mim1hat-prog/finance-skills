@@ -1,60 +1,62 @@
 {
   "schemaVersion": 1,
   "measurementType": "descriptive-repository-inventory",
-  "projectVersion": "1.9.1",
-  "releaseDate": "2026-11-27",
+  "projectVersion": "1.10.0",
+  "releaseDate": "2026-12-07",
   "sourceReviewDates": {
-    "skills": "2026-11-27",
-    "tools": "2026-11-25",
-    "research": "2026-11-27"
+    "skills": "2026-12-07",
+    "tools": "2026-12-07",
+    "research": "2026-12-07"
   },
   "skills": {
-    "count": 30,
+    "count": 32,
     "categories": {
       "Agent setup": 1,
       "Analysis": 4,
       "Controls": 5,
       "Core": 2,
-      "Design": 3,
+      "Design": 4,
       "Pipeline": 2,
       "Planning": 5,
-      "Reporting": 5,
+      "Reporting": 6,
       "Research": 3
     },
     "groups": {
       "agent defaults": 1,
       "core": 8,
       "extended": 8,
+      "presentation": 1,
       "specialist": 8,
-      "workflow pilots": 5
+      "workflow pilots": 5,
+      "writing": 1
     },
     "declaredContracts": {
-      "numerator": 30,
-      "denominator": 30,
+      "numerator": 32,
+      "denominator": 32,
       "percent": 100.0
     },
     "activeSourceMappings": {
-      "numerator": 30,
-      "denominator": 30,
+      "numerator": 32,
+      "denominator": 32,
       "percent": 100.0
     },
     "declaredPackageTestLinks": {
-      "numerator": 30,
-      "denominator": 30,
+      "numerator": 32,
+      "denominator": 32,
       "percent": 100.0
     },
     "declaredWorkflowTestLinks": {
-      "numerator": 12,
-      "denominator": 30,
-      "percent": 40.0
+      "numerator": 13,
+      "denominator": 32,
+      "percent": 40.6
     },
     "nativeExecutionEvidence": {
       "numerator": 0,
-      "denominator": 30,
+      "denominator": 32,
       "percent": 0.0
     },
     "nativeStatus": {
-      "not-validated": 30
+      "not-validated": 32
     },
     "withDeclaredWorkflowTests": [
       "account-mapping",
@@ -68,6 +70,7 @@
       "fx-allocation-preflight",
       "power-query-etl",
       "provision-reconciliation",
+      "spreadsheet-design",
       "workforce-reconciliation"
     ],
     "withoutDeclaredWorkflowTests": [
@@ -80,26 +83,27 @@
       "interactive-visualization",
       "management-presentation",
       "power-bi-analysis",
+      "presentation-design",
       "process-diagram",
       "project-context",
       "reproducible-analysis",
       "scenario-planning",
       "sharepoint-evidence",
-      "spreadsheet-design",
       "spreadsheet-modeling",
       "video-storyboard",
-      "work-tool-routing"
+      "work-tool-routing",
+      "writing-quality"
     ]
   },
   "research": {
-    "registered": 99,
-    "active": 98,
+    "registered": 104,
+    "active": 103,
     "candidates": 1,
     "reviewStatus": {
       "carried-forward": 16,
       "needs-review": 1,
       "reviewed": 40,
-      "reviewed-with-limitations": 42
+      "reviewed-with-limitations": 47
     },
     "activeSourceTypes": {
       "data-license": 5,
@@ -109,7 +113,7 @@
       "normative-standard": 9,
       "project-design": 3,
       "provider-documentation": 42,
-      "software-reference": 24
+      "software-reference": 29
     },
     "candidateSourceTypes": {
       "empirical-research": 1
@@ -120,11 +124,11 @@
     "limit": "A source mapping records a stated use; it is not independent empirical validation of a skill."
   },
   "tools": {
-    "registered": 30,
+    "registered": 31,
     "availability": {
       "capability-only": 7,
       "confirm-at-work": 9,
-      "local-implementation": 2,
+      "local-implementation": 3,
       "optional-evaluation": 5,
       "partial-user-reported": 2,
       "user-reported": 5
@@ -489,15 +493,15 @@
     },
     {
       "path": "catalog.json",
-      "sha256": "e808fea55c4fb46add7013d32dc563bf8e249b69ff218b075f9f305a781ad3a2"
+      "sha256": "d2efb908c1836baa7014057ea1bf91ced23f53ccf4e90d1f3cdb326ad6ba1e66"
     },
     {
       "path": "research/sources.json",
-      "sha256": "6cddb31da4ad356b2381ef74c7f356f3060655243fc12eed83f8bb5e84477ae3"
+      "sha256": "93fa493fe7974bec838533db443dc27b1da9dfa71ff575cfb17a4974e415b064"
     },
     {
       "path": "tools/catalog.json",
-      "sha256": "1c02c3d5d101dc3127df9f6ce2cc8ad77daca1214976ed68bbf446b4fde63f1f"
+      "sha256": "606863960ec3845960cad4d32b7a0d3ec5727928b78766c09a1ea2543905285b"
     }
   ]
 }

@@ -166,6 +166,10 @@ Carry forward only approved assumptions. Keep the base forecast separate from in
 2. Cite available work source references for each material conclusion. A bridge establishes an allocation of difference; it does not independently prove a causal business story.
 3. If the data supports the total but not a detailed decomposition, return the verified total and the specific inputs needed for the bridge. Do not fabricate a complete explanation.
 
+For each material line, explain the signed movement, the evidenced activity behind it, and whether it is recurring or temporary when the source establishes that distinction. An amount restated as a percentage is not a driver explanation. Use the approved materiality threshold and any required-comment list; do not import a generic percentage threshold or label every positive movement favorable. If activity records do not establish the cause, say that the cause remains unverified.
+
+When comparing forecast revisions, identify both the forecast's issue date and its target period. Compare the same target period, scope and measure across vintages before attributing a revision to changed expectations. Separate revised inputs, scope changes, approved assumption changes and calculation corrections. Preserve each supplied vintage rather than replacing the prior forecast. A low/high range is not a probability interval, and an unavailable revision history does not establish that the forecast was unchanged.
+
 When the user asks to evaluate forecast accuracy, use several historical forecast origins and score each decision-relevant horizon separately. At each origin use only information actually available at that cutoff. Compare the supplied forecast and a transparent baseline, such as last known value, on the same complete cases. Report coverage, mean absolute error and signed bias by horizon, including the sign convention. Flag missing forecasts or actuals and keep revised vintages separate. An in-sample fit cannot verify historical forecast accuracy.
 
 ## Return
@@ -267,6 +271,8 @@ For break-even, solve the stated model and list its assumptions. In the simple f
 Label scenarios as conditional outcomes. Do not attach probabilities unless the user supplies or explicitly approves a probability model. If probabilities are supplied, verify they are non-negative, finite and sum to one; resolve an incomplete set rather than normalizing silently. Expected value is a weighted average under that model, not a guaranteed or necessarily most likely outcome.
 
 Use ranges grounded in supplied evidence. If asked for a simulation, specify distributions, dependencies/correlations, random seed, number of runs, convergence checks and why the model is appropriate. Avoid false precision and do not call an arbitrary best/base/worst set a statistical confidence interval. When evidence cannot support a distribution, provide deterministic scenarios instead.
+
+For a material scenario driver, identify the observable condition that would support, weaken or contradict its rationale and the source that could establish it. When new evidence arrives, classify that rationale as supported, weakened, contradicted, unchanged or not assessable, with a dated reason. Missing or inaccessible evidence is not unchanged. These labels guide a proposed scenario revision; they do not supply numerical probabilities, prove causality or authorize changing an approved baseline. Keep this reasoning with the existing scenario assumptions instead of creating an extra monitoring sheet.
 
 For cash, distinguish profit effects from collection/payment timing, inventory, capex and financing. Do not relabel EBITDA or operating profit as cash flow. For discounted analysis, obtain the approved discount basis and ensure nominal/real, pre-/post-tax, currency and period units are consistent before calculating; do not invent a cost of capital.
 

@@ -250,28 +250,26 @@ def add_suite_packages(outputs: dict[Path, bytes], catalog: dict,
     front = f"---\nname: {SUITE_NAME}\ndescription: {json.dumps(description)}\n---\n\n"
     routing = (
         "## Select and read the relevant workflow\n\n"
-        f"This is one registered skill with {len(names)} bundled finance workflows, not "
-        f"{len(names)} separately registered skills. It does not change host limits or grant tools, "
-        "permissions or data access.\n\n"
-        "Understand the requested objective, then use the index to select only the relevant workflow "
-        "or workflows. Read each selected reference completely before applying its procedure. "
-        "The index is navigation, not a substitute for those instructions. Apply the host guidance, "
-        "shared controls and default operating instructions below throughout the task.\n\n"
-        "If a required reference is unavailable or unreadable, identify the exact missing resource "
-        "and use an available supported route to retrieve it. Do not invent its procedure or claim "
-        "that it was read or executed. Continue only work supported by the instructions and evidence "
-        "actually available, and state any material remaining limitation.\n\n"
-        "Use approved internal figures for business results, internal evidence for workflow status "
-        "and public benchmarks only as separately cited context. Keep routine checks internal and "
-        "preserve existing business logic; do not add unsolicited audit tables, audit text or worksheets."
+        f"This is one registered skill with {len(names)} bundled finance workflows. It grants no "
+        "tools, permissions or data access and does not change host limits.\n\n"
+        "Select the workflows relevant to the requested objective. "
+        "Read each selected reference completely before applying its procedure. "
+        "The index is navigation, not a substitute for instructions. Apply the host guidance, "
+        "shared controls and defaults below throughout.\n\n"
+        "If a required reference is unavailable or unreadable, identify it and try an available retrieval route. "
+        "Do not invent its procedure or claim it was read or executed. Continue supported work "
+        "and state material remaining limits.\n\n"
+        "Use approved internal figures for results, internal evidence for status and public "
+        "benchmarks as cited context. Preserve business logic and keep checks internal; "
+        "do not add unsolicited audit tables, audit text or worksheets."
     )
     if layout_version == 2:
         routing = routing.replace(
             "Read each selected reference completely before applying its procedure.",
             "In its linked category file, find `## Workflow: <workflow-id>` and read that entire "
             "workflow section before applying its procedure.")
-        routing += ("\n\nWorkflow IDs and examples that name an individual workflow refer to sections "
-                    "inside this suite. Invoke `finance-suite` and select that section; no separate skill is required.")
+        routing += ("\n\nWorkflow IDs name sections in this suite. Invoke `finance-suite` and select "
+                    "that section; no separate registration is required.")
         routing += ("\n\nCopying this root alone does not include the referenced procedures. If the host "
                     "cannot read companion files, use the complete instructions for the selected workflow "
                     "from the Markdown download, or provide its full reference section in the approved conversation.")

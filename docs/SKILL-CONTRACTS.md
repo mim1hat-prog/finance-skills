@@ -1,6 +1,6 @@
 # Workflow contracts and validation coverage
 
-Generated from catalog.json for version 1.9.1.
+Generated from catalog.json for version 1.10.0.
 
 These contracts describe triggers, inputs, outputs, modes and source support. Shared controls are included in every generated host skill. Package tests do not prove that a live finance workflow is production-ready. Conditional execution requires the actual host, authorization, exact target and payload, preconditions and independent verification. Native work-account validation remains outstanding.
 
@@ -94,7 +94,7 @@ Workflow-test links identify partial deterministic helper checks. Their presence
 
 **Workflow tests:** `tests/test_finance_tools.py::FinanceControls.test_quantity_rate_fx_bridge_closes_and_handles_zero_quantity`, `tests/test_finance_tools.py::FinanceControls.test_bridge_exact_at_supported_numeric_extremes`.
 
-**Native status:** not validated in the approved work account. **Research IDs:** `alfred-realtime`, `fpp-tscv`, `meti-iip`, `upstream-scientific-skills`, `tashman-rolling-origins`.
+**Native status:** not validated in the approved work account. **Research IDs:** `alfred-realtime`, `fpp-tscv`, `meti-iip`, `upstream-scientific-skills`, `tashman-rolling-origins`, `upstream-anthropic-financial-services`, `upstream-finance-skills-himself65`.
 
 ## Power BI analysis (`power-bi-analysis`)
 
@@ -132,6 +132,24 @@ Workflow-test links identify partial deterministic helper checks. Their presence
 
 **Native status:** not validated in the approved work account. **Research IDs:** `upstream-anthropic-skills`, `graphical-perception`.
 
+## Presentation design (`presentation-design`)
+
+**Triggers:** create or improve PowerPoint presentation visuals.
+
+**Inputs:** requested source artifact or text; audience and corporate rules.
+
+**Outputs:** completed requested result or explicit capability limit.
+
+**Modes:** inspect, prepare, validate. **Conditional:** execute, verify.
+
+**Dependencies:** shared `workflow-controls-v1`; optional approved-source-read, native-artifact-edit, local-calculation.
+
+**Package tests:** `tests/test_build_install.py::PackagingTests.test_all_packages_are_deterministic_standalone_and_exact`.
+
+**Workflow tests:** No automated end-to-end workflow coverage claimed.
+
+**Native status:** not validated in the approved work account. **Research IDs:** `upstream-hallmark`.
+
 ## Business document (`business-document`)
 
 **Triggers:** business document or report.
@@ -150,6 +168,24 @@ Workflow-test links identify partial deterministic helper checks. Their presence
 
 **Native status:** not validated in the approved work account. **Research IDs:** `upstream-addy-agent-skills`, `upstream-anthropic-skills`.
 
+## Writing quality (`writing-quality`)
+
+**Triggers:** polish source-backed finance prose.
+
+**Inputs:** requested source artifact or text; audience and corporate rules.
+
+**Outputs:** completed requested result or explicit capability limit.
+
+**Modes:** inspect, prepare, validate. **Conditional:** execute, verify.
+
+**Dependencies:** shared `workflow-controls-v1`; optional approved-source-read, native-artifact-edit, local-calculation.
+
+**Package tests:** `tests/test_build_install.py::PackagingTests.test_all_packages_are_deterministic_standalone_and_exact`.
+
+**Workflow tests:** No automated end-to-end workflow coverage claimed.
+
+**Native status:** not validated in the approved work account. **Research IDs:** `project-finance-design`.
+
 ## Corporate style (`corporate-style`)
 
 **Triggers:** apply an approved corporate template.
@@ -166,7 +202,7 @@ Workflow-test links identify partial deterministic helper checks. Their presence
 
 **Workflow tests:** No automated end-to-end workflow coverage claimed.
 
-**Native status:** not validated in the approved work account. **Research IDs:** `upstream-hallmark`.
+**Native status:** not validated in the approved work account. **Research IDs:** `upstream-hallmark`, `upstream-awesome-design-md`, `upstream-proxlsx-skill`.
 
 ## Spreadsheet modeling (`spreadsheet-modeling`)
 
@@ -184,11 +220,11 @@ Workflow-test links identify partial deterministic helper checks. Their presence
 
 **Workflow tests:** No automated end-to-end workflow coverage claimed.
 
-**Native status:** not validated in the approved work account. **Research IDs:** `upstream-anthropic-skills`, `spreadsheetbench`.
+**Native status:** not validated in the approved work account. **Research IDs:** `upstream-anthropic-skills`, `spreadsheetbench`, `upstream-anthropic-financial-services`.
 
 ## Spreadsheet design (`spreadsheet-design`)
 
-**Triggers:** design or review finance workbook presentation.
+**Triggers:** design or review finance workbook presentation; misaligned tables, uneven widths or row heights; whole-workbook presentation cleanup.
 
 **Inputs:** workbook or relevant ranges; audience and approved style when available.
 
@@ -196,13 +232,13 @@ Workflow-test links identify partial deterministic helper checks. Their presence
 
 **Modes:** inspect, prepare, validate. **Conditional:** execute, verify.
 
-**Dependencies:** shared `workflow-controls-v1`; optional native-artifact-edit.
+**Dependencies:** shared `workflow-controls-v1`; optional native-artifact-edit, local-calculation.
 
 **Package tests:** `tests/test_build_install.py::PackagingTests.test_all_packages_are_deterministic_standalone_and_exact`.
 
-**Workflow tests:** No automated end-to-end workflow coverage claimed.
+**Workflow tests:** `tests/test_workbook_layout.py::LayoutChecks.test_shifted_table_and_comparable_metric_columns_fail`, `tests/test_workbook_layout.py::LayoutChecks.test_one_global_column_grid_applies_to_both_stacked_tables`, `tests/test_workbook_layout.py::LayoutChecks.test_aligned_tables_pass_saved_geometry_and_preserve_all_bytes`.
 
-**Native status:** not validated in the approved work account. **Research IDs:** `graphical-perception`, `finance-workbook-design`.
+**Native status:** not validated in the approved work account. **Research IDs:** `graphical-perception`, `finance-workbook-design`, `upstream-awesome-design-md`, `upstream-proxlsx-skill`.
 
 ## Analytical SQL (`analytical-sql`)
 
@@ -238,7 +274,7 @@ Workflow-test links identify partial deterministic helper checks. Their presence
 
 **Workflow tests:** No automated end-to-end workflow coverage claimed.
 
-**Native status:** not validated in the approved work account. **Research IDs:** `copilot-researcher`, `crossref-updates`, `gemini-deep-research`, `project-finance-design`, `upstream-ecc`, `upstream-valyu`, `alce`.
+**Native status:** not validated in the approved work account. **Research IDs:** `copilot-researcher`, `crossref-updates`, `gemini-deep-research`, `project-finance-design`, `upstream-ecc`, `upstream-valyu`, `alce`, `upstream-awesome-finance-skills`.
 
 ## Reproducible analysis (`reproducible-analysis`)
 
@@ -274,7 +310,7 @@ Workflow-test links identify partial deterministic helper checks. Their presence
 
 **Workflow tests:** No automated end-to-end workflow coverage claimed.
 
-**Native status:** not validated in the approved work account. **Research IDs:** `upstream-hallmark`, `upstream-impeccable`.
+**Native status:** not validated in the approved work account. **Research IDs:** `upstream-hallmark`, `upstream-impeccable`, `upstream-awesome-design-md`.
 
 ## Project context (`project-context`)
 
@@ -400,7 +436,7 @@ Workflow-test links identify partial deterministic helper checks. Their presence
 
 **Workflow tests:** `tests/test_finance_tools.py::FinanceControls.test_reconciliation_retains_missing_keys_and_balances`, `tests/test_finance_tools.py::FinanceControls.test_duplicate_grain_requires_explicit_aggregation`.
 
-**Native status:** not validated in the approved work account. **Research IDs:** `project-finance-design`, `upstream-superpowers`.
+**Native status:** not validated in the approved work account. **Research IDs:** `project-finance-design`, `upstream-superpowers`, `upstream-anthropic-financial-services`.
 
 ## Cash and working capital (`cash-working-capital`)
 
@@ -436,7 +472,7 @@ Workflow-test links identify partial deterministic helper checks. Their presence
 
 **Workflow tests:** No automated end-to-end workflow coverage claimed.
 
-**Native status:** not validated in the approved work account. **Research IDs:** `fpp-tscv`, `upstream-anthropic-skills`, `upstream-scientific-skills`, `worldbank-pink-sheet`.
+**Native status:** not validated in the approved work account. **Research IDs:** `fpp-tscv`, `upstream-anthropic-skills`, `upstream-scientific-skills`, `worldbank-pink-sheet`, `upstream-awesome-finance-skills`.
 
 ## Document extraction (`document-extraction`)
 
@@ -544,5 +580,5 @@ Workflow-test links identify partial deterministic helper checks. Their presence
 
 **Workflow tests:** `tests/test_benchmarks.py::BenchmarkDatasetTests.test_after_cutoff_revision_never_uses_latest`, `tests/test_benchmarks.py::BenchmarkDatasetTests.test_outage_preserves_last_good_and_redacts_credentials`, `tests/test_benchmarks.py::BenchmarkDatasetTests.test_reversed_fx_quote_is_rejected`, `tests/test_benchmarks.py::BenchmarkDatasetTests.test_derived_inputs_and_formula_are_independently_verified`, `tests/test_benchmarks.py::BenchmarkDatasetTests.test_rights_gate_blocks_before_fetch`, `tests/test_benchmarks.py::BenchmarkDatasetTests.test_api_contract_pagination_errors_and_no_provider_calls`, `tests/test_benchmarks.py::BenchmarkDatasetTests.test_public_origin_cannot_bypass_frozen_series_kind`.
 
-**Native status:** not validated in the approved work account. **Research IDs:** `alfred-realtime`, `alfred-vintages`, `boj-cgpi`, `ecb-exr-api`, `fair-principles`, `meti-iip`, `mhlw-monthly-labour`, `w3c-dcat3`, `w3c-dwbp`, `worldbank-pink-sheet`.
+**Native status:** not validated in the approved work account. **Research IDs:** `alfred-realtime`, `alfred-vintages`, `boj-cgpi`, `ecb-exr-api`, `fair-principles`, `meti-iip`, `mhlw-monthly-labour`, `w3c-dcat3`, `w3c-dwbp`, `worldbank-pink-sheet`, `upstream-finance-skills-himself65`.
 

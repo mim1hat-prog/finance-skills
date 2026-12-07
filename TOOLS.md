@@ -1,6 +1,6 @@
 # Tool and capability inventory
 
-Reviewed 2026-11-25 · 30 entries.
+Reviewed 2026-12-07 · 31 entries.
 
 One skill per finance workflow; tools supply the capabilities available in the approved session. This inventory does not install products, activate connections or certify native integrations.
 
@@ -300,6 +300,20 @@ Query validated immutable snapshots without provider calls per request. Preserve
 **Workflow skills:** [benchmark-lookup](skills/benchmark-lookup/SKILL.md), [forecast-variance](skills/forecast-variance/SKILL.md), [fx-allocation-preflight](skills/fx-allocation-preflight/SKILL.md).
 
 **Source registry:** `openapi-3.1`, `rfc9457`, `ecb-exr-api`.
+
+### Workbook layout checker
+
+**P0 · local-implementation · local-code**
+
+Read-only alignment checks over explicitly declared Excel report tables.
+
+Run scripts/workbook_layout.py with a private workbook and inspected layout contract. Check shared boundaries, metric columns, saved dimensions and spacing without saving or recalculating the workbook. Keep unknown metadata and native rendering gaps explicit.
+
+**Evidence required:** Inspected table ranges and intended relationships; Exact workbook bytes and contract; Native view for clipping, fonts and charts.
+
+**Workflow skills:** [spreadsheet-design](skills/spreadsheet-design/SKILL.md).
+
+**Source registry:** `finance-workbook-design`.
 
 
 ## Unverified product: capability labels

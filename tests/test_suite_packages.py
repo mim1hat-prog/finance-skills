@@ -241,11 +241,11 @@ class GroupedSuitePackagingTests(unittest.TestCase):
             "agent-setup", "core", "controls", "planning", "analysis", "reporting",
             "design", "research", "pipeline")}
         names = {row["name"] for row in self.catalog["skills"]}
-        self.assertEqual(len(names), 30)
+        self.assertEqual(len(names), 32)
         self.assertEqual(self.manifest["schemaVersion"], 2)
         self.assertEqual(self.manifest["layoutVersion"], 2)
         self.assertEqual(self.manifest["companionFileCountPerPackage"], 9)
-        self.assertEqual(self.manifest["workflowCount"], 30)
+        self.assertEqual(self.manifest["workflowCount"], 32)
         self.assertEqual(self.manifest["registrationCountPerPackage"], 1)
         repeated = SuitePackagingTests.generate_catalog(self.catalog)
         self.assertEqual(self.outputs[Path("packages/suites/manifest.json")],
@@ -259,7 +259,7 @@ class GroupedSuitePackagingTests(unittest.TestCase):
                 self.assertEqual(record["layoutVersion"], 2)
                 self.assertEqual(record["companionFileCount"], 9)
                 self.assertEqual(record["fileCount"], 10)
-                self.assertEqual(record["workflowCount"], 30)
+                self.assertEqual(record["workflowCount"], len(names))
                 self.assertEqual(record["nativeStatus"], "not-validated")
                 self.assertEqual(record["packageSha256"], hashlib.sha256(payload).hexdigest())
                 self.assertEqual(record["packageBytes"], len(payload))
@@ -280,11 +280,11 @@ class GroupedSuitePackagingTests(unittest.TestCase):
                     self.assertIn("Invoke `finance-suite` and select that section", text)
                     self.assertIn("Copying this root alone does not include the referenced procedures", text)
                     routes = re.findall(r"^- \[[^\n]+\]\((references/[^)]+)\), `([^`]+)`:", text, re.M)
-                    self.assertEqual(len(routes), 30)
+                    self.assertEqual(len(routes), len(names))
                     self.assertEqual({name for _, name in routes}, names)
                     route_by_name = {name: path for path, name in routes}
                     self.assertEqual(set(route_by_name.values()), expected_resources)
-                    self.assertEqual(len(record["workflows"]), 30)
+                    self.assertEqual(len(record["workflows"]), len(names))
                     self.assertEqual({row["name"] for row in record["workflows"]}, names)
                     all_section_names = []
                     for content in resources.values():

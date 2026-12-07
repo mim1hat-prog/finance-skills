@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "finance-skills-himself65",
+  "repository": "himself65/finance-skills",
+  "commit": "a0850786e72aa23b92862f9f1635b0de506fe206",
+  "reviewedOn": "2026-12-07",
+  "mode": "reference-only",
+  "sourceUrl": "https://github.com/himself65/finance-skills/tree/a0850786e72aa23b92862f9f1635b0de506fe206",
+  "license": {
+    "spdx": "MIT",
+    "path": "source/LICENSE",
+    "observation": "MIT root license includes Copyright (c) 2025 Alex Yang. No applicable NOTICE file was present in the inspected tree."
+  },
+  "files": [
+    {
+      "originalPath": "LICENSE",
+      "localPath": "source/LICENSE",
+      "sourceUrl": "https://github.com/himself65/finance-skills/blob/a0850786e72aa23b92862f9f1635b0de506fe206/LICENSE",
+      "gitBlobSha": "c51625cfa127c6cb25b37eba98e48fcfceaf561a",
+      "sha256": "afb4751be1f58107f1daf07472d16f7eb6ec6df09996b5758e8ef6cc6d5a0a30",
+      "bytes": 1066
+    },
+    {
+      "originalPath": "plugins/market-analysis/skills/estimate-analysis/SKILL.md",
+      "localPath": "source/plugins/market-analysis/skills/estimate-analysis/SKILL.md",
+      "sourceUrl": "https://github.com/himself65/finance-skills/blob/a0850786e72aa23b92862f9f1635b0de506fe206/plugins/market-analysis/skills/estimate-analysis/SKILL.md",
+      "gitBlobSha": "55086eff495b83a2abdc33063adfcf8d59bd1611",
+      "sha256": "dc7f091e7169fa15ca9941f8ff8b6c461f248ad00aec48a757e2b5ff0b5af842",
+      "bytes": 7344
+    },
+    {
+      "originalPath": "plugins/market-analysis/skills/earnings-recap/SKILL.md",
+      "localPath": "source/plugins/market-analysis/skills/earnings-recap/SKILL.md",
+      "sourceUrl": "https://github.com/himself65/finance-skills/blob/a0850786e72aa23b92862f9f1635b0de506fe206/plugins/market-analysis/skills/earnings-recap/SKILL.md",
+      "gitBlobSha": "74b79da4a5276de27c364055c07187e95534e71d",
+      "sha256": "203d09612f1e73a9a259e87235061cbde3a6c817d2561cdf8b1e39ccf86e8192",
+      "bytes": 7192
+    }
+  ],
+  "limitations": [
+    "Original SKILL.md files are passive method references; their setup commands and market-data API examples are not executed or packaged as active workflows.",
+    "Public analyst consensus is distinct from approved internal forecasts; source data rights are separate from the repository software license.",
+    "Generic bullish/bearish thresholds, trading implications and provider-specific API assumptions are not imported into controlling workflows.",
+    "The complete selected SKILL.md files reference upstream API documentation that is not bundled; read the pinned upstream source when that optional runtime is separately evaluated."
+  ],
+  "exclusions": [
+    {
+      "path": "opencli-plugins/",
+      "reason": "Browser sessions, market-data integrations and their dependencies are outside the requested method integration."
+    },
+    {
+      "path": "plugins/data-providers/",
+      "reason": "External services, credentials and licensed data were not required or activated."
+    },
+    {
+      "path": "plugins/social-readers/",
+      "reason": "Social account access is outside this task."
+    },
+    {
+      "path": "plugins/ui-tools/",
+      "reason": "A web-widget design system does not establish native Excel table alignment."
+    },
+    {
+      "path": "plugins/market-analysis/skills/sepa-strategy/",
+      "reason": "Trading rules and position sizing are unrelated to approved corporate controlling."
+    }
+  ],
+  "adaptations": {
+    "forecast-variance": [
+      "Compare the same target period across issue-date vintages; distinguish revision causes and missing observations."
+    ],
+    "benchmark-lookup": [
+      "Separate fiscal period, announcement time and estimate observation date; preserve unavailable comparison periods and data rights."
+    ]
+  }
+}

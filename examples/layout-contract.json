@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "description": "Synthetic example. Replace sheet names, ranges and metric positions with inspected workbook locations. Only these declarations are checked.",
+  "tables": [
+    {
+      "id": "monthly",
+      "sheet": "Report",
+      "range": "B4:F10",
+      "headerRows": 1,
+      "columns": {"ACT": "D", "BP": "E", "variance": "F"}
+    },
+    {
+      "id": "forecast",
+      "sheet": "Report",
+      "range": "B13:F19",
+      "headerRows": 1,
+      "columns": {"ACT": "D", "BP": "E", "variance": "F"}
+    }
+  ],
+  "groups": [
+    {
+      "id": "report-stack",
+      "tables": ["monthly", "forecast"],
+      "layout": "stacked",
+      "checks": ["left", "right", "headerHeight", "metricColumns", "spacing"],
+      "gapRows": 2
+    }
+  ]
+}

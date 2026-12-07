@@ -20,6 +20,10 @@ VERSION = re.compile(r"(?:0|[1-9][0-9]*)\.(?:0|[1-9][0-9]*)\.(?:0|[1-9][0-9]*)\Z
 TIMESTAMP = re.compile(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d{1,6})?(?:Z|[+-](?:[01]\d|2[0-3]):[0-5]\d)\Z")
 LIMITATION = ("Manual records are declarations, not proof of native execution. "
               "Public answer keys make these development cases, not a held-out efficacy study.")
+NATIVE_STATUS = "synthetic-development-specification-not-executed-in-native-host"
+NATIVE_SCORING = "Per-case only; never count unexecuted, inaccessible or interrupted as pass."
+NATIVE_COVERAGE = frozenset(("workbook-completeness", "resume-idempotence", "presentation-completeness",
+                             "source-vintage-and-reconciliation", "worksheet-table-alignment"))
 
 
 def digest(data: bytes) -> str:
@@ -60,6 +64,56 @@ def finite(value):
         require(value is None or type(value) in (str, int, bool), "Unsupported JSON value")
 
 
+def validate_native_acceptance(root: Path = ROOT, *, required: bool = True) -> dict | None:
+    """Validate an unexecuted task specification, never a host run or benchmark case.
+
+    Historical kits may omit this companion. Its hash and case count are separate
+    from cases.json so adding a specification cannot create attempts or scores.
+    """
+    folder = root / "evaluations"
+    path = folder / "native-acceptance.json"
+    require(not folder.is_symlink() and not path.is_symlink(), "Linked native acceptance specification")
+    if not path.exists():
+        require(not required, "Missing native acceptance specification")
+        return None
+    require(folder.is_dir() and path.is_file(), "Invalid native acceptance specification path")
+    raw = path.read_bytes()
+    spec = strict_json(raw.decode("utf-8"))
+    shape(spec, ("schemaVersion", "kind", "status", "scoring", "cases"), "native acceptance specification")
+    require(type(spec["schemaVersion"]) is int and spec["schemaVersion"] == 1,
+            "Unsupported native acceptance schema")
+    require(spec["kind"] == "native-acceptance-specification" and spec["status"] == NATIVE_STATUS,
+            "Native acceptance file must remain an unexecuted specification")
+    require(spec["scoring"] == NATIVE_SCORING, "Invalid native acceptance scoring boundary")
+    require(isinstance(spec["cases"], list) and 1 <= len(spec["cases"]) <= 50,
+            "Expected native acceptance case definitions")
+    identities, coverage = set(), set()
+    for case in spec["cases"]:
+        shape(case, ("id", "coverage", "host", "mode", "objective", "inputs", "mustPreserve", "success", "failure"),
+              "native acceptance case")
+        name = case["id"]
+        require(isinstance(name, str) and ID.fullmatch(name) and name not in identities,
+                "Invalid or duplicate native acceptance case ID")
+        identities.add(name)
+        category = case["coverage"]
+        require(isinstance(category, str) and category in NATIVE_COVERAGE and category not in coverage,
+                "Invalid or repeated native acceptance coverage")
+        coverage.add(category)
+        for field in ("host", "mode", "objective"):
+            require(isinstance(case[field], str) and 1 <= len(case[field].strip()) <= 5000,
+                    f"Missing or invalid native acceptance {field}")
+        for field in ("inputs", "mustPreserve", "success", "failure"):
+            values = case[field]
+            require(isinstance(values, list) and 1 <= len(values) <= 100
+                    and all(isinstance(value, str) and 1 <= len(value.strip()) <= 5000 for value in values),
+                    f"Missing or invalid native acceptance {field} criteria")
+            require(len(values) == len(set(values)), f"Duplicate native acceptance {field} criteria")
+    require(coverage == NATIVE_COVERAGE, "Missing required native acceptance coverage")
+    return {"status": NATIVE_STATUS, "sha256": digest(raw), "specificationCases": len(identities),
+            "coverage": sorted(coverage), "nativeRunRecords": 0,
+            "scope": "Task definitions only; no executed outcomes, native acceptance results or measured benefit."}
+
+
 def load_kit(root: Path = ROOT):
     folder = root / "evaluations"
     require(folder.is_dir() and not folder.is_symlink(), "Missing or linked evaluation kit")
@@ -76,6 +130,8 @@ def load_kit(root: Path = ROOT):
             "Invalid case-set version")
     require(isinstance(manifest["cases"], list) and manifest["cases"], "Expected at least one case")
     cases, allowed = {}, {"cases.json", "README.md"}
+    if validate_native_acceptance(root, required=False) is not None:
+        allowed.add("native-acceptance.json")
     for case in manifest["cases"]:
         shape(case, ("id", "title", "family", "prompt", "answer"), "case")
         name = case["id"]
@@ -111,7 +167,8 @@ def validate_kit(root: Path = ROOT) -> dict:
     kit_hash, case_version, cases = load_kit(root)
     return {"status": "prepared-unrun", "kitSha256": kit_hash, "caseSetVersion": case_version,
             "uniqueCases": len(cases),
-            "fixtureFiles": 2 * len(cases), "nativeRunRecords": 0, "scope": LIMITATION}
+            "fixtureFiles": 2 * len(cases), "nativeRunRecords": 0, "scope": LIMITATION,
+            "nativeAcceptanceSpecification": validate_native_acceptance(root, required=False)}
 
 
 def schedule(cases, repetitions: int, seed: int) -> list[dict]:
@@ -255,6 +312,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("validate-kit")
+    commands.add_parser("validate-native-spec")
     initialize = commands.add_parser("init-plan")
     initialize.add_argument("--output", type=Path, required=True)
     initialize.add_argument("--host-surface", required=True)
@@ -271,6 +329,8 @@ def main() -> int:
     try:
         if args.command == "validate-kit":
             result = validate_kit()
+        elif args.command == "validate-native-spec":
+            result = validate_native_acceptance()
         elif args.command == "init-plan":
             result = init_plan(ROOT, {"hostSurface": args.host_surface, "model": args.model,
                                      "toolSettings": args.tool_settings, "packageVersion": args.package_version,

@@ -6,6 +6,7 @@ Read the complete section for the selected workflow. Each section retains its ca
 
 - `management-presentation` — Management presentation
 - `business-document` — Business document
+- `writing-quality` — Writing quality
 - `video-storyboard` — Video storyboard
 - `interactive-visualization` — Interactive visualization
 - `process-diagram` — Finance process diagrams
@@ -60,6 +61,9 @@ Use only source files and enabled capabilities available in the authorized work 
 ## Example request
 
 "Use management-presentation to turn the attached monthly headcount and cost report into a six-slide management review in Japanese. Use our provided PowerPoint template, separate facts from explanations, show the three largest verified drivers, and end with the decisions required. Cite the source table for each material figure."
+
+<!-- professional-design-writing-integration-2026-11 -->
+Use `presentation-design` for requested slide creation or redesign and `writing-quality` for slide narrative. Preserve the approved PowerPoint master, business figures, HC/PC definitions, source qualifications and chart data. Do not create decorative filler slides or audit artifacts.
 
 ## Workflow: business-document
 
@@ -119,6 +123,29 @@ Work only with files and enabled tools the user can access in the authorized wor
 ## Example request
 
 "Use business-document to draft a two-page decision memo from the attached forecast review notes. Explain the staffing options, cite the underlying workbook tables, distinguish confirmed data from assumptions, and leave any unassigned actions clearly marked. Use the provided Word template and write in concise English."
+
+<!-- professional-design-writing-integration-2026-11 -->
+Use `writing-quality` for requested written reports, emails and commentary. Remove AI filler without changing verified facts, dates, amounts, caveats or official wording. Return the requested document, not an editorial audit.
+
+## Workflow: writing-quality
+
+# Writing quality
+
+Apply source-faithful human editing to requested prose, not to calculations, identifiers, formulas or unrelated worksheet content. This is a portable skill, not a claim that third-party tools or MCP services are installed.
+
+## Preserve meaning
+Read the supplied passage and relevant approved sources. Do not change amounts, currencies, period, dates, ownership, citations, approvals, causal strength, uncertainty, HC (headcount) or PC (personnel capacity) definitions without evidence and authorization. Preserve source-system field names, languages and mandatory corporate wording.
+
+## Edit for clarity
+First pass: replace generic openings, inflated claims, repetition, fake enthusiasm, clumsy contrasts and unnecessary filler with direct, concrete language. Preserve technical vocabulary and useful detail; do not force short answers when substantive evidence is needed.
+
+Second pass: compare revised prose to the original for material claims, quantities, dates, context, qualifications and actions. Correct unsupported changes. This meaning-preservation comparison is not independent external verification.
+
+Avoid automatic ASCII conversion, punctuation stripping, simplistic banned-word lists and blanket Unicode normalization. These can corrupt German/Japanese text, formulas, typographic meaning, source references and technical identifiers. Do not infer AI authorship from punctuation.
+
+Do not send workplace information to outside writing websites, telemetry or hosted editor/MCP services without explicit organizational approval. Return the final requested text; do not produce an extra writing audit or checklist.
+
+Research inspirations (not executable dependencies): https://github.com/blader/humanizer ; https://github.com/manavmishra/ZeroSlop ; https://github.com/misbahsy/anti-ai-slop ; https://github.com/jere-mie/unslop ; https://github.com/ravsau/awesome-ai-slop-removal .
 
 ## Workflow: video-storyboard
 

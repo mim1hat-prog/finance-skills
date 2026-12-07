@@ -60,6 +60,10 @@ Include only sources that contribute to the answer. Cite them close to the claim
 4. Identify material uncertainty and the next source or action that would reduce it. Avoid generic warnings that do not affect this question.
 5. State the scope of research actually completed. Do not claim an exhaustive review of every source, the whole web, or an inaccessible internal library.
 
+For an external development's business implications, make the transmission path explicit: observed event, plausible mechanism, exposed activity, possible outcome and timing. Support each factual link with inspected evidence and label unverified links as hypotheses. A diagram is useful only when it clarifies branching or dependencies; it cannot turn an inferred link into a verified cause. Use native text or diagram capabilities rather than installing a visualization runtime.
+
+When updating an earlier brief, compare new evidence with its specific claim and cutoff. Explain whether that claim is supported, weakened, contradicted, unchanged or not assessable, and why. A repeated headline is not independent evidence, a failed search is not unchanged, and an unsupported confidence score adds no information. Preserve the distinction between the original event date, publication date and review date.
+
 ## Output
 
 Return a direct answer with nearby source references, decision implications, and only unresolved questions that could change the conclusion. Match the requested depth and format; do not add an evidence table, audit text, or separate report unless requested. If the task asks for a file and file creation is unavailable, provide the complete structured content and accurately state that no file was created.

@@ -149,6 +149,14 @@ Resolve the authoritative close calendar, effective version, owner roles, depend
 6. **Journal support.** For draft adjustments, show entity, ledger, posting period, accounts, currency, debit/credit, explanation, source evidence and reversal date if applicable. Check balance and duplicates against supplied posted/pending entries. Mark each journal draft until the authorized workflow confirms posting. Never invent a journal number or approver.
 7. **Analytical review.** Compare current month, prior month, prior year and forecast using consistent scope. Identify threshold breaches in absolute and relative terms; a small denominator may make percentage changes misleading. Separate observed drivers from unsupported causal explanations. Document why each material exception is explained, carried forward or still open.
 
+### Trace a material difference
+
+Use a common key at the lowest reliable shared grain. Check duplicate keys and join cardinality before comparing both sides; preserve identifiers, original signs and full stored precision. Separate amount, quantity, timing, mapping and one-sided differences. Use the approved tolerance for each measure and currency, retaining the observed residual even when it falls within tolerance. Do not import a universal two-decimal conversion or a default 0.01 tolerance.
+
+Trace a material difference to the originating postings or transactions on both sides. Compare posting/service dates, account mappings, source batch, reversals, local amount, reporting amount and FX basis as applicable. A matching pattern suggests a cause; the cited source attributes must establish it. State the unresolved difference and required evidence when the cause remains uncertain. Do not invent an owner, clearing date, suppressed duplicate or posted correction.
+
+For a requested accrual calculation, establish the policy's required balance or period charge first, then compare with the relevant amount already booked for the same item, scope and cutoff. Distinguish balance-based from movement-based policies; include prior reversals, invoices and releases once each. Trace opening balance plus separately signed additions, settlements, reversals, reclasses and FX to the closing ledger balance. An unexplained remainder stays a remainder; do not plug it into a new accrual. Determine draft debit/credit direction from the approved account/sign policy, including negative adjustments and releases.
+
 ## Make status evidence-based
 
 For anomaly review, keep statistical thresholds, financial materiality and local comment requirements separate and effective-dated. A statistical flag is not a posting error. Classify the outcome as correction plus recheck, evidenced valid business explanation, or unresolved; identify the responsible role from approved context. Required unresolved items block readiness. A general variance explanation does not close a required control.

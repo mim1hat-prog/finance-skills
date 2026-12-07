@@ -19,6 +19,8 @@ For a historical forecast cutoff, request an available `as_of` or explicit immut
 
 Keep revisions and prior snapshots. Distinguish a partial period, a rebased index, a changed series definition, stale data, a provider failure and a valid empty observation result. A failed refresh does not mean zero movement or no events. Use a last-good snapshot only with its age and failure/stale status visible.
 
+If the request includes a public company's results or analyst estimates, keep fiscal period end, announcement timestamp and estimate observation date separate. An estimate is an expectation, not an actual observation; a revised consensus is not an approved internal forecast. Compare like periods and retain provider, coverage and definition limits. Do not calculate year-over-year change when the matching prior-year period is absent, or interpret an estimate range as a statistical confidence interval. Use an existing approved source or supplied snapshot; this workflow does not install a market-data package or establish rights to its data.
+
 ## Interpret without inventing internal drivers
 
 Use production indices to challenge volume assumptions, commodity indices to test material/energy sensitivity, wage/hours measures to benchmark assumptions and public FX to describe market direction. They do not reconstruct product-level orders/costs/inventory, supplier prices, utility tariffs, job-rank payroll, booked rates or approved planning exposures.

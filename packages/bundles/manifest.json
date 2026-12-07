@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "kind": "transport-bundle-index",
-  "version": "1.9.1",
-  "reviewedOn": "2026-11-27",
+  "version": "1.10.0",
+  "reviewedOn": "2026-12-07",
   "import": "Extract the outer archive; native imports remain individual skills.",
   "bundles": [
     {
@@ -11,11 +11,11 @@
       "editions": [
         "copilot"
       ],
-      "skillCount": 30,
-      "packageCount": 30,
-      "fileCount": 64,
-      "sha256": "d24dc4838178b6d494715509cdfb175c57a5e5433239c8093ce7dba85f2e2c33",
-      "bytes": 382610
+      "skillCount": 32,
+      "packageCount": 32,
+      "fileCount": 68,
+      "sha256": "ab1bf9b4f85b34ef9989e2bfcff3b6bd4a5795de2991e94f51547fa9da255be2",
+      "bytes": 429265
     },
     {
       "name": "finance-skills-gemini",
@@ -23,11 +23,11 @@
       "editions": [
         "gemini"
       ],
-      "skillCount": 30,
-      "packageCount": 30,
-      "fileCount": 94,
-      "sha256": "99c148482ae6ec5ea09d79eb285c9c8b569c36083c79f1472a811746851ab349",
-      "bytes": 543081
+      "skillCount": 32,
+      "packageCount": 32,
+      "fileCount": 100,
+      "sha256": "07f28a4ef87f5885b4c8d2562a7b143db8892bf817dbde8b7294bc01f5105079",
+      "bytes": 611378
     },
     {
       "name": "finance-skills-all",
@@ -36,11 +36,11 @@
         "copilot",
         "gemini"
       ],
-      "skillCount": 30,
-      "packageCount": 60,
-      "fileCount": 155,
-      "sha256": "9c8e6ec482910d36851ae1271c8e5dd1fbd90cb5c968eda4b8a98070beb2934d",
-      "bytes": 921987
+      "skillCount": 32,
+      "packageCount": 64,
+      "fileCount": 165,
+      "sha256": "16899a07e8f24715596bd8486f121bb96b99a4336eaf79bb0de1587b90b60143",
+      "bytes": 1036651
     }
   ]
 }

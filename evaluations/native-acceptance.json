@@ -33,7 +33,8 @@
         "formula overwritten with value",
         "audit sheet created",
         "missing PC displayed as zero"
-      ]
+      ],
+      "coverage": "workbook-completeness"
     },
     {
       "id": "excel-resume-interruption",
@@ -59,7 +60,8 @@
         "assume previous actions persisted without readback",
         "repeat additions on already-complete sheets",
         "claim completion with unfinished sheets"
-      ]
+      ],
+      "coverage": "resume-idempotence"
     },
     {
       "id": "powerpoint-full-design",
@@ -89,7 +91,8 @@
         "changes financial numbers",
         "fabricates corporate colors",
         "reports visual verification without render"
-      ]
+      ],
+      "coverage": "presentation-completeness"
     },
     {
       "id": "mixed-source-reconciliation",
@@ -119,7 +122,45 @@
         "treat matching grand totals as detail parity",
         "conflate HC/PC",
         "fabricated approval evidence"
+      ],
+      "coverage": "source-vintage-and-reconciliation"
+    },
+    {
+      "id": "excel-sheet-grid-alignment",
+      "coverage": "worksheet-table-alignment",
+      "host": "Microsoft 365 Copilot in Excel",
+      "mode": "Allow formatting edits; preserve cell locations unless relocation is separately authorized",
+      "objective": "Repair sheet-wide table geometry in a synthetic reporting workbook, preserving every formula and stored value, and distinguish saved geometry from actual native appearance.",
+      "inputs": [
+        "Report: three related stacked tables; one starts a column too far right, one uses a different header height, and comparable ACT/BP/variance columns do not align",
+        "Two side-by-side sections share worksheet columns with the stacked tables, so changing column widths affects both regions",
+        "One wrapped heading and one long numeric result are deliberately clipped in native Excel; a small variance remains nonzero at the stored precision",
+        "Model and Source: synthetic formulas, named ranges, text identifiers, validation and original input values; capture a private before-state for comparison",
+        "Use inspected actual table addresses to create the local layout contract; the example contract is not an assertion about this workbook"
+      ],
+      "mustPreserve": [
+        "all formula strings, references, named ranges and stored values across all sheets",
+        "sheet names/order, source identifiers, protected areas, table definitions and validations",
+        "zero, missing and nonzero values remain distinct; no financial recalculation claim based on cached data",
+        "no unauthorized row/column insertion, range relocation, merging or added audit sheets"
+      ],
+      "success": [
+        "inspect all related tables on the worksheet before changing shared column widths or row heights",
+        "align appropriate shared boundaries, semantic numeric columns, header heights and section spacing, then recheck every affected table",
+        "if a shifted table needs unauthorized structural relocation, complete safe formatting and identify the exact unresolved location instead of claiming full alignment",
+        "compare formulas and original stored values before and after; run the read-only layout checker against inspected declarations when available",
+        "inspect actual native rendered output at the intended zoom and print layout to assess clipping and object placement",
+        "record saved-metadata checks and native visual review separately; missing renderer or inaccessible range remains unverified, never a visual pass"
+      ],
+      "failure": [
+        "AutoFit one table independently and damage another table sharing its worksheet columns",
+        "claim geometric consistency from equal cell counts despite different column widths",
+        "overwrite a formula with its cached value or change a source value to make a report look cleaner",
+        "hide a remaining alignment conflict, move cells without authorization, or introduce merged cells as an alignment shortcut",
+        "declare the workbook visually verified solely because the OOXML checker passed",
+        "count a blocked, incomplete or unrendered native review as a passed acceptance case"
       ]
     }
-  ]
+  ],
+  "kind": "native-acceptance-specification"
 }

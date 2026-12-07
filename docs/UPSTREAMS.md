@@ -25,6 +25,10 @@ Apps and Gemini CLI are also different hosts. Windows 11, Python, Power BI,
 VS Code and SharePoint do not by themselves establish a coding-agent licence,
 Node/Bun availability, API access, or permission to install services.
 
+## Five additional sources reviewed on 2026-12-07
+
+The v1.10.0 integration retains selected byte-exact documents from VoltAgent/awesome-design-md, wjgoarxiv/proxlsx-skill, anthropics/financial-services, RKiding/Awesome-finance-skills and himself65/finance-skills. Full pins, license scope and concrete adaptations are in [SOURCE-INTEGRATION.md](SOURCE-INTEGRATION.md) and [the source manifests](../third_party/README.md). The original 15 reviewed pins below remain unchanged. These new reference subsets are in the full project download; no upstream runtime is installed.
+
 ## Reviewed sources
 
 | Source | Reviewed commit | Licence observation | Finance use |

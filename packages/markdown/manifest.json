@@ -1,326 +1,346 @@
 {
   "schemaVersion": 1,
   "kind": "markdown-copy-paste-bundle",
-  "version": "1.9.1",
+  "version": "1.10.0",
   "editions": [
     "copilot",
     "gemini"
   ],
-  "skillCount": 30,
-  "fileCount": 62,
+  "skillCount": 32,
+  "fileCount": 66,
   "path": "packages/markdown/finance-skills-markdown.zip",
-  "sha256": "5eb1ef270989961f8a18556d82c2db2631c31925c87809a1cc851cd78b76168b",
-  "bytes": 353996,
+  "sha256": "8205ab0c07f1df360e53940f5974e68d23416c08fb7838511de5f57cba3226d0",
+  "bytes": 398949,
   "files": [
     {
       "path": "EXCEL-AGENT-INSTRUCTIONS.md",
-      "sha256": "2fff062f888d5245242fa3a3cb2c4eb127f90ea7020fab4eec0e02902d2a5089",
-      "bytes": 3971
+      "sha256": "9fdcf4fddd28f9fcca052948b3ba8a29ceb1dbdb7481dc15ea3de1f4347ad577",
+      "bytes": 4578
     },
     {
       "path": "START-HERE.md",
-      "sha256": "1327f2a038495af872164ab893f17719594c4a90933e8ebdc7c8c904b1f3a386",
-      "bytes": 1988
+      "sha256": "dda481f6856ca91d57e088fd99138bb3a6e9916a3dbcaae399c6b3c33dc4ae1b",
+      "bytes": 1989
     },
     {
       "path": "copilot/account-mapping.md",
-      "sha256": "1c233081156faa733ed1f6860395a5c13be11043a4a09c7aaf8968637080f204",
-      "bytes": 13993
+      "sha256": "5e05a3f5a622a94d2ce98fb4c02a6edb938174ad6533026578ca2480a88a471b",
+      "bytes": 14642
     },
     {
       "path": "copilot/analytical-sql.md",
-      "sha256": "ec15799f54aa7670afdc60550d14a22fa0c1c9f0f20c5966da207d5c27667ece",
-      "bytes": 16701
+      "sha256": "f09509f357cd528d394d27fa7dc8f37cd311d00705461d9b2141d74ec23ee837",
+      "bytes": 17350
     },
     {
       "path": "copilot/benchmark-lookup.md",
-      "sha256": "885cc9bbe3e84e50e1ea0f4f4b7733930cace0e5aa48b43f2fc1005c0a9dbb64",
-      "bytes": 11549
+      "sha256": "4cf95c266091df5b38049711fb9bec07c0741c6a21b7c929607052d12b3ce531",
+      "bytes": 12844
     },
     {
       "path": "copilot/business-document.md",
-      "sha256": "79f802a4f4014b7b635a3e302a010067a578cf026486011f7403b27fc5c0884b",
-      "bytes": 15334
+      "sha256": "09b590a6ed21019cccfbde8d925f421fbfe6f53ad9fbda784d1af93c011a8b32",
+      "bytes": 16267
     },
     {
       "path": "copilot/cash-working-capital.md",
-      "sha256": "0b658ebdbac1e00d5559dae1dd827a90c68e9aafa6707b35d9e4b69d96f40344",
-      "bytes": 13987
+      "sha256": "61558fe016fcf04d3ecb2252fc59ff300c7a49001b711a45637de9fed353da5e",
+      "bytes": 14636
     },
     {
       "path": "copilot/close-controls.md",
-      "sha256": "4c7a36ea7998a73734a3bfe16ad6af2350837b476fc7f8a69dd02cf761d5f7c8",
-      "bytes": 15752
+      "sha256": "de0b0d2ea16931fc898a4d46460bb52962247ad4b82e7f64a1933172c6c79da1",
+      "bytes": 18010
     },
     {
       "path": "copilot/connected-reporting.md",
-      "sha256": "0090199271974d23c90ac7dfdc64bd3cbc2b470e972571affe997e0c37e766f2",
-      "bytes": 11899
+      "sha256": "be118cdd0ff1500e75dd30f2d3dd6ce784e65cdffcc2bc034311722f2bdb6251",
+      "bytes": 12548
     },
     {
       "path": "copilot/corporate-style.md",
-      "sha256": "c2a67fd2e64a0627fea1a84d2d026f825d3d5e116b536363206980fef895a310",
-      "bytes": 16122
+      "sha256": "b98dc8cba4e572278ecd55f007d0f229338917c86f1631beecfdbcdc32f821bd",
+      "bytes": 17693
     },
     {
       "path": "copilot/design-review.md",
-      "sha256": "d745fc0c5cf8a85790f0ddd62276fe93d3d74ad7174181f9f7dea49cb53d7d4e",
-      "bytes": 15200
+      "sha256": "8def4499fc9c474980298ab760c61ffd085c9911944635f05d143beb7b8776c6",
+      "bytes": 16808
     },
     {
       "path": "copilot/document-extraction.md",
-      "sha256": "26734b3ac7fc13cdfe05d8ee363a9fef3e064d9ea760e45f1581594611d3c385",
-      "bytes": 14377
+      "sha256": "0e09f98b248b8045ff0acbc0196f324812abe2161cb4e5e2133f264d83f2039e",
+      "bytes": 15026
     },
     {
       "path": "copilot/evidence-research.md",
-      "sha256": "a3bc0a508fb59cf3023e4b9957ec221a81783a3a8784b7b39802ca18db91be02",
-      "bytes": 17625
+      "sha256": "d5cba652f382fadc967a0a7f20c0b098795375caa1294647b180fbf8d65363fc",
+      "bytes": 19179
     },
     {
       "path": "copilot/excel-agent-core.md",
-      "sha256": "9584e61ec2e23d8ec802f86f9a5ed2addb35b2a47e0014794014bc14ea855e8b",
-      "bytes": 11903
+      "sha256": "590dc960382eceaf371c4d583cca005b091e089a5329eb7a1d18b55d451a7dd2",
+      "bytes": 13159
     },
     {
       "path": "copilot/excel-data-coverage.md",
-      "sha256": "efc6d6155ece9ceefb891b3492fe97b9bade4445222549c549d8575557f43c68",
-      "bytes": 14645
+      "sha256": "2b95f5e30bc71d22d7b2402a0f9ec1d2204d321d4b5e757c43810fc2f89a85ca",
+      "bytes": 15294
     },
     {
       "path": "copilot/forecast-variance.md",
-      "sha256": "a1ee7997d5b6b4b589971f552829c0a44643cf63918ca2b519834577150e5044",
-      "bytes": 17709
+      "sha256": "4309f11aaa59c29bf01a38916d1f4886414420b19de445839dcdaebc98c4c352",
+      "bytes": 19369
     },
     {
       "path": "copilot/fx-allocation-preflight.md",
-      "sha256": "51b92b171a12e3cf426a5cce14ed2b2452ac20ada4e53dc75dbb37cfebeb01f1",
-      "bytes": 11067
+      "sha256": "38d266291423cf9cff4931c2f75670b994b02291b6ce8ac8afe2202aa049959e",
+      "bytes": 11716
     },
     {
       "path": "copilot/interactive-visualization.md",
-      "sha256": "37c1b70eaf6608e3238eacb428500334df5b1a8c9ed28be2ef3b48987685615d",
-      "bytes": 15857
+      "sha256": "df57b0016b98f758be9c947e97a2cc742d6b5e31ffd9e0e56df5183015de87f3",
+      "bytes": 16506
     },
     {
       "path": "copilot/management-presentation.md",
-      "sha256": "2048373334a30c773dcfdf9b66ae9f3c6333f2e4e253609827f465266b8190f4",
-      "bytes": 15204
+      "sha256": "2c65196c7c02bec31fb4fd021fd95fc8d764d952f05fdd2bec6d7b18e303d4dd",
+      "bytes": 16196
     },
     {
       "path": "copilot/power-bi-analysis.md",
-      "sha256": "8214415cde57e70aeb5e43f09115a5ddeecbe58fcdf06dd0ad28326095d95d95",
-      "bytes": 14445
+      "sha256": "f97e3c1f8e104f47e2aa31768a4e5b55de621d8aec79dd9abad129abe9ed2758",
+      "bytes": 15094
     },
     {
       "path": "copilot/power-query-etl.md",
-      "sha256": "b1ccd8c338e53abf726e89cbb8c7ccbd989c0e4d8262a7daca879d5e6fafd3f9",
-      "bytes": 15936
+      "sha256": "7fab863dbe384aa3e6800c3825103f525c904209e1ee4e362c19ae6084daf35f",
+      "bytes": 16585
+    },
+    {
+      "path": "copilot/presentation-design.md",
+      "sha256": "ac37639f8e2952b852662f16774416536a80869f5469758671d47c7166e84c94",
+      "bytes": 11612
     },
     {
       "path": "copilot/process-diagram.md",
-      "sha256": "3179822f59337dc21f47c1159803c61c2f0decece881d4c3615a6f42b592a771",
-      "bytes": 13994
+      "sha256": "0987494edf349d10e56aeb488b6b4cd48e7027e07fac020f35e65d904ce6d6f2",
+      "bytes": 14643
     },
     {
       "path": "copilot/project-context.md",
-      "sha256": "0b3e357d9d9ccf7586b02a80ce825eff66f24f111f54ecf66e1695262be5ef7f",
-      "bytes": 14994
+      "sha256": "d8c7ad0c341f6705c63123786db0cdb1a7bb734f4d61474c4cd6f3e1f851ca6c",
+      "bytes": 15643
     },
     {
       "path": "copilot/provision-reconciliation.md",
-      "sha256": "66fb6b4abda7a8c4c0a384602bb582cca13ecd4c7f34d436e5176a31644c2d96",
-      "bytes": 11479
+      "sha256": "1b228b274459e0ba2bed482a0a51e56cbed2b2b393e20ebf701a48f07458a18c",
+      "bytes": 12128
     },
     {
       "path": "copilot/reproducible-analysis.md",
-      "sha256": "22f621ac8c94598b35bbac06d86422d32980e2db256f10a634d853a3c9190fae",
-      "bytes": 17184
+      "sha256": "2102b5082026f58883937fa0d1f60d8719f346a91cc213f4ab71c910e55e0854",
+      "bytes": 17833
     },
     {
       "path": "copilot/scenario-planning.md",
-      "sha256": "4be6c933b9c0b99cdda6be379f232d55349e2df67895e1902d2eff5c6b4614de",
-      "bytes": 15023
+      "sha256": "dcae51ab0c9093c90e22c2787df7b4aea585dbc880f674b5b7389a6369fe0625",
+      "bytes": 16283
     },
     {
       "path": "copilot/sharepoint-evidence.md",
-      "sha256": "f350076fe5228e5d791f50049d57b89ac8b4d8d68f63a93236cd147c9fca5220",
-      "bytes": 13699
+      "sha256": "6b20c53433f713bed33830f0a452602a3ddb6e59633cb872fd99e7e3ee134254",
+      "bytes": 14348
     },
     {
       "path": "copilot/spreadsheet-design.md",
-      "sha256": "af34f92c9e1ff8098f31fe2cdc08efeea08d4f679005a6b606537f3b456541a0",
-      "bytes": 10366
+      "sha256": "b3a23fce3c748c6508181326a60bc6e67e7df89adbd33982a1295d6c7b74216d",
+      "bytes": 18710
     },
     {
       "path": "copilot/spreadsheet-modeling.md",
-      "sha256": "74d4c1533cc4603cca8d82e8a33d9109ad048860ee550e4e36cd73570fdaa956",
-      "bytes": 17256
+      "sha256": "25c34bd66f0813cb7d19afa8fdb97a77d49df4d65ae985a6918cfd1956e57315",
+      "bytes": 19029
     },
     {
       "path": "copilot/video-storyboard.md",
-      "sha256": "753e69a26f1c639abd978a4838ae6e227367e037290d4cfb4b84a2697f30611b",
-      "bytes": 14961
+      "sha256": "e9ae6c412d3f40c873a27072c46a858a64a3202afd8ce4576d507d8d0cff001e",
+      "bytes": 15610
     },
     {
       "path": "copilot/work-tool-routing.md",
-      "sha256": "9059b807109e4cbec6bab9d37ed91f0194bafb03639cc506919b867105f96ad3",
-      "bytes": 14595
+      "sha256": "90d657e7c3b0d831c3d842ff7a0291bafca4c9b349222057dcc7faf0d1baf297",
+      "bytes": 15244
     },
     {
       "path": "copilot/workforce-reconciliation.md",
-      "sha256": "7db7f2e72660109d4143efa0c9ac73e0f8693b821fe66dfda669e0214cfb9960",
-      "bytes": 16970
+      "sha256": "c1a0e659a2d34714a8e5e73c0fa12691ed56b0d9e4444a84ff6d1fc51b50f140",
+      "bytes": 17619
+    },
+    {
+      "path": "copilot/writing-quality.md",
+      "sha256": "aa7fa6961b0fb002edf0369692d59d2fd72c7edfab5b8033f0bbe9cf7e5efaa0",
+      "bytes": 10490
     },
     {
       "path": "gemini/account-mapping.md",
-      "sha256": "8188ac09531152c466934a00f258f36166e7d5018a05aa4a59c8b9c1dfe39add",
-      "bytes": 13309
+      "sha256": "5a29172fdd295829545e3492f61a8c44a0073dc46b2640ec4eded05b0b2a94af",
+      "bytes": 13958
     },
     {
       "path": "gemini/analytical-sql.md",
-      "sha256": "1267bdca553959e8b7afa7a7b8d47deb71d3fa3b0e5295a82666290d13bcf711",
-      "bytes": 16017
+      "sha256": "20d84a84d6311361303064384dd5757255a21fa2fb6fa5eb34591031926532d3",
+      "bytes": 16666
     },
     {
       "path": "gemini/benchmark-lookup.md",
-      "sha256": "9b51bcf1d123a4cf8d89397f095994bd29caff3403e6ed525ddc1efb00c83797",
-      "bytes": 10865
+      "sha256": "31c1fa994e1b328f30b3b33076c983423463f9d85ba642c09bc46b2f5716f5be",
+      "bytes": 12160
     },
     {
       "path": "gemini/business-document.md",
-      "sha256": "c7d6945fe7a6e4876898586dd1fdfa2a5539b35950d598ec9353939e1a9bbb92",
-      "bytes": 14650
+      "sha256": "b9fd150f0b40c41ad5ba87e00ab4f0453635b8a5945842e4b8baa2267ea13e34",
+      "bytes": 15583
     },
     {
       "path": "gemini/cash-working-capital.md",
-      "sha256": "fc4d68717f5145dbc0d0122aeb7ccc6cd1b8f06c365641ae3c4e654b0e5fb1c5",
-      "bytes": 13303
+      "sha256": "afe7ab6216d3f9dfb1a169f67227ca1d25c44eb2a28be32e03ae12cac94dd1b4",
+      "bytes": 13952
     },
     {
       "path": "gemini/close-controls.md",
-      "sha256": "86438fe1af88156201737b4a4553baccc76d602ca61b1a8efbc1393cc0105ccd",
-      "bytes": 15068
+      "sha256": "a0ca4d60291b29ea355c811f5aa10327fc521775bfca94e1ac056d61d396c9c9",
+      "bytes": 17326
     },
     {
       "path": "gemini/connected-reporting.md",
-      "sha256": "cccafafc5d9227ce6b7f81195c2dd176e5633afcef2476c0c7090edc8b34231e",
-      "bytes": 11215
+      "sha256": "d6f08fd59993af878538665e780bbaf36f07cd4afdee9b917e45cb6ec910ab18",
+      "bytes": 11864
     },
     {
       "path": "gemini/corporate-style.md",
-      "sha256": "6c6d9e99f44b9df92fd4ef02ad6718048d41e4241abe3e9d0f9034401a664d21",
-      "bytes": 15438
+      "sha256": "79722700927e3e0e21ddf4a0cfbcfa8924a19d3877261c0edb20eae5189c3542",
+      "bytes": 17009
     },
     {
       "path": "gemini/design-review.md",
-      "sha256": "e15badf2bc6ad91bd557927746d4ca4fbbbe0611e0e0982bec03e0783e858102",
-      "bytes": 14516
+      "sha256": "d0d4e67eb5521e6c9ac345247d393d15acd91d29a9a38f3450165c4340c0bb63",
+      "bytes": 16124
     },
     {
       "path": "gemini/document-extraction.md",
-      "sha256": "c891b15319dd138576c474a929f0c1a8e750eb9222eeac829f08b6252e89f8df",
-      "bytes": 13693
+      "sha256": "7436166b86b1a4c183e1fd81b0b33522686569aeda2a940ec182a91a3596b0e2",
+      "bytes": 14342
     },
     {
       "path": "gemini/evidence-research.md",
-      "sha256": "97ea0800d14a2c793b3c7aed519d6b0e6c98f4dc2c21688c2ad13c045080347b",
-      "bytes": 16941
+      "sha256": "dc76df8a0b4cf23fc138f08e62f05385546c8ec5e408f9a4cbb4f4edbfbbf39b",
+      "bytes": 18495
     },
     {
       "path": "gemini/excel-agent-core.md",
-      "sha256": "45e4302c1a4757d571a8dcf90cb72c87f23aa6f96b09889d70c4ee46209af6e1",
-      "bytes": 11219
+      "sha256": "3e60d09e1009edb1271b0cf5e47b167152b20e5742e9fe4d46c24d94f3c174a9",
+      "bytes": 12475
     },
     {
       "path": "gemini/excel-data-coverage.md",
-      "sha256": "c6a530c85b5a57a9d4cbcfa303d38e8b81311be9579a03f5c236bca84c2c0c2c",
-      "bytes": 13961
+      "sha256": "4438649f81c4812b37d23a9b44c6b79c884f35520a278270ea4523f35b832cbf",
+      "bytes": 14610
     },
     {
       "path": "gemini/forecast-variance.md",
-      "sha256": "1436e5a7b049ec496c17817ed13c3e39f011b824fb7877e6d5baea092c29eb92",
-      "bytes": 17025
+      "sha256": "1014b232aa9f15bb37af1bce1f159880e55481df7ca253d854ef05747e4a5250",
+      "bytes": 18685
     },
     {
       "path": "gemini/fx-allocation-preflight.md",
-      "sha256": "8969dcc157035ab67809307691b6aa0a30d90ac6e8c88e9b59fbdbab7af88e8d",
-      "bytes": 10383
+      "sha256": "feed00dfee699e638c09973ebf9d70d44318de040242de3c576c23a5d8aaf74f",
+      "bytes": 11032
     },
     {
       "path": "gemini/interactive-visualization.md",
-      "sha256": "2480675809422ad93f41efe3ea997690b9abdb7586cbad2eab72fe2c37ee7654",
-      "bytes": 15173
+      "sha256": "0c4f4264ca0afc2a7354869836326441962f1ba3efdfe363e3dc6761bbb9d478",
+      "bytes": 15822
     },
     {
       "path": "gemini/management-presentation.md",
-      "sha256": "c5168056e72fee758414265754f317985961f17214839a89e895458a99624021",
-      "bytes": 14520
+      "sha256": "ef597d548bb543140a408b9a4d60df8d21fcaa3923dc8089e47175172e1cfa3e",
+      "bytes": 15512
     },
     {
       "path": "gemini/power-bi-analysis.md",
-      "sha256": "543029deb779ab4d0530736f46c0c6510e1a0e150b1995ade231fba4150f4ad1",
-      "bytes": 13761
+      "sha256": "7aa4bcdd5f33871043ccaf36a2dcd6c283d2c7ad7c9800abdefdddc9bd21d7f5",
+      "bytes": 14410
     },
     {
       "path": "gemini/power-query-etl.md",
-      "sha256": "a82a30fcae014b4a0ae8d659757429f52c828fea0ebe9b4cfa31bdab1b1a8dd7",
-      "bytes": 15252
+      "sha256": "44c1b88b33d37f143c280b2f288b8e6d0be5b8383933e6d456a81171111d57f9",
+      "bytes": 15901
+    },
+    {
+      "path": "gemini/presentation-design.md",
+      "sha256": "d5bba53ee78b9523770ca46610ff990c864f755e67ae75269958ff55add9ada4",
+      "bytes": 10928
     },
     {
       "path": "gemini/process-diagram.md",
-      "sha256": "4f92d8e62083ef9825187195046b657258f8aacc2fad7ab9ca486f23d7fcf873",
-      "bytes": 13310
+      "sha256": "2cdc05ef909c67ba51bf7ec4fe471610eb95e73afa7b186afd6eb33cdecb6865",
+      "bytes": 13959
     },
     {
       "path": "gemini/project-context.md",
-      "sha256": "5c143218ec3feef94686cad6a7099877a18ec19c18deededcab18e98103320f4",
-      "bytes": 14310
+      "sha256": "f96831ee477e0705f6ad4aaa67249a6a53fe5b662e3f4b43f4a225f6c2e6bcff",
+      "bytes": 14959
     },
     {
       "path": "gemini/provision-reconciliation.md",
-      "sha256": "cb3d4c3b7f73880f89c8142e9a673f9bea8a92332211fa11995950393d139a30",
-      "bytes": 10795
+      "sha256": "c09201eb2fda4d84e972685a67bac5cf3ca078f9ebfd56a1949937af5dd60efa",
+      "bytes": 11444
     },
     {
       "path": "gemini/reproducible-analysis.md",
-      "sha256": "9aa96d693f77a24977e883e0dfb58835f4d2b2788c7d9b8063105962753bfa91",
-      "bytes": 16500
+      "sha256": "37bdeb6f1b68cf099c992931fba2f139e3e1ae00e2f2ecba884f3affbd1b182d",
+      "bytes": 17149
     },
     {
       "path": "gemini/scenario-planning.md",
-      "sha256": "4aa39c54b64c97c731d03de2e55f0fa838dd79df9de3d8b2b2fbc041b397e3dd",
-      "bytes": 14339
+      "sha256": "ef93fe085cf385beca9308721eb62176cbedbad789cf690eea3bca910285270a",
+      "bytes": 15599
     },
     {
       "path": "gemini/sharepoint-evidence.md",
-      "sha256": "56a29c15de1cd2853d64be43ab4251e0b7d7a020ae2a698fe2afcfe08f636136",
-      "bytes": 13015
+      "sha256": "93b82752c57a78e736b20afcd09714bb817ea666777fb107825c7e6320f21912",
+      "bytes": 13664
     },
     {
       "path": "gemini/spreadsheet-design.md",
-      "sha256": "88e26d038bcdbd563bef14bdfb39f0422c91be0f6e6a9faf3cac7656d8e1f76b",
-      "bytes": 9682
+      "sha256": "169d1906605daca5ea0edd92aca3e75e5afcbc6db80e9c19ba07620ad557ee55",
+      "bytes": 18026
     },
     {
       "path": "gemini/spreadsheet-modeling.md",
-      "sha256": "b10537826242a49742390b23ad1e23b91b101617409a7da58a44c75da4f8bcd0",
-      "bytes": 16572
+      "sha256": "41c56eecb23808e7d2f5eb27f61410b88d757feddf0c1a6d04f0b463a4879c35",
+      "bytes": 18345
     },
     {
       "path": "gemini/video-storyboard.md",
-      "sha256": "dddc74d79d73c7d15f1a1385350a98a6de5f31a47d68fa4a9b97e930b2c5776b",
-      "bytes": 14277
+      "sha256": "3ace3d95dde98aa71c8f966bb264da58a3db589e3888d512ae5f06e310f5e11a",
+      "bytes": 14926
     },
     {
       "path": "gemini/work-tool-routing.md",
-      "sha256": "994883ac21213de2b68cd41e2ae7b2b7b43c1cef58f96686871c84f20c1b5f13",
-      "bytes": 13911
+      "sha256": "85fd5a71455e0befb6560e97ef531834675f8783ca811e955adbb2d168b63662",
+      "bytes": 14560
     },
     {
       "path": "gemini/workforce-reconciliation.md",
-      "sha256": "6330f8904a30cfedec8471f6c7f9bfade896b728b1ba332338cb718cd6f8f798",
-      "bytes": 16286
+      "sha256": "76d78a1d27ca59d85cf52cc82eb3ceb488f76f217ba5e57fbf00ea2a8e81716c",
+      "bytes": 16935
+    },
+    {
+      "path": "gemini/writing-quality.md",
+      "sha256": "7327d056f259363d68347c760a5bb5395fb8f6f0f88a8373d14763100bb2d57d",
+      "bytes": 9806
     }
   ]
 }

@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.10.0 — 2026-12-07
+
+- Integrate five pinned design/finance sources with exact original references, licenses and offline provenance gates.
+- Add shared-grid Excel design rules and a read-only layout checker; strengthen model, close, forecast and evidence workflows.
+- Finish Office design/writing packaging and validate five unexecuted native task specifications separately from benchmark results.
+- Rebuild all 32-workflow Copilot/Gemini and Excel distributions; preserve prior releases.
+
+[Release notes](release-notes/v1.10.0.md) · [Source integration](docs/SOURCE-INTEGRATION.md)
+
 ## 1.9.1 — 2026-11-27
 
 - Require coverage of each deliverable, including permitted external research alongside enterprise work when the task needs both.

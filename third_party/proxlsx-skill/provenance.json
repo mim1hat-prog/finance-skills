@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "proxlsx-skill",
+  "repository": "wjgoarxiv/proxlsx-skill",
+  "commit": "5f659d8e27e0242577882064ab6469df7beea829",
+  "reviewedOn": "2026-12-07",
+  "mode": "reference-only",
+  "sourceUrl": "https://github.com/wjgoarxiv/proxlsx-skill/tree/5f659d8e27e0242577882064ab6469df7beea829",
+  "license": {
+    "spdx": "MIT",
+    "path": "source/LICENSE",
+    "observation": "Root LICENSE and README declare MIT; copied original design references have no observed conflicting per-file notice. Excluded SKILL.md declares a conflicting proprietary notice, which this scoped copy does not resolve."
+  },
+  "files": [
+    {
+      "originalPath": "LICENSE",
+      "localPath": "source/LICENSE",
+      "sourceUrl": "https://github.com/wjgoarxiv/proxlsx-skill/blob/5f659d8e27e0242577882064ab6469df7beea829/LICENSE",
+      "gitBlobSha": "f44786151f74cbdde1306f441a04033f70efbff7",
+      "sha256": "8b63387196e2fa43a40bfc4c7b8a367ed72ea9b421954a9f4e5050e43b91026e",
+      "bytes": 1066
+    },
+    {
+      "originalPath": "references/anti-slop-checklist.md",
+      "localPath": "source/references/anti-slop-checklist.md",
+      "sourceUrl": "https://github.com/wjgoarxiv/proxlsx-skill/blob/5f659d8e27e0242577882064ab6469df7beea829/references/anti-slop-checklist.md",
+      "gitBlobSha": "584b5d12b4c09f41e8c287156a233745d9d29e4b",
+      "sha256": "a34fb0a89e0b7acc7d45f259c99d433e48044f4c891a4fb6367492276cd5a05f",
+      "bytes": 3557
+    },
+    {
+      "originalPath": "references/number-format-cookbook.md",
+      "localPath": "source/references/number-format-cookbook.md",
+      "sourceUrl": "https://github.com/wjgoarxiv/proxlsx-skill/blob/5f659d8e27e0242577882064ab6469df7beea829/references/number-format-cookbook.md",
+      "gitBlobSha": "5c4ebc758932b1ad2782b6f157f9439cde607766",
+      "sha256": "a6dc0572749246e8dd5a51572a13f06cd4492a9d5e93768db5920f7effee9f65",
+      "bytes": 2939
+    },
+    {
+      "originalPath": "references/pro-xlsx-design-system.md",
+      "localPath": "source/references/pro-xlsx-design-system.md",
+      "sourceUrl": "https://github.com/wjgoarxiv/proxlsx-skill/blob/5f659d8e27e0242577882064ab6469df7beea829/references/pro-xlsx-design-system.md",
+      "gitBlobSha": "98e5607eae2cba2cc9cb9965f1190298eb3bcf92",
+      "sha256": "fd31a5490ecf37b43878c3d8490ffa02e0b8bfe752d6e9c463d7407f49d5be05",
+      "bytes": 3980
+    }
+  ],
+  "limitations": [
+    "Passive upstream reference only; canonical finance skills override unsuitable blanket styling rules.",
+    "The upstream validator does not check table geometry and treats some unavailable or failed recalculations as passing; it is not bundled or executed.",
+    "Keep existing units, reporting scales, zero/missing distinctions, input conventions and worksheet structure; the copied financial theme defaults are not corporate requirements.",
+    "No claim of Microsoft Excel rendering, formula recalculation, runtime installation or native host import."
+  ],
+  "exclusions": [
+    {
+      "path": "SKILL.md",
+      "reason": "Conflicting Proprietary/LICENSE.txt notice; missing referenced license; not copied or activated."
+    },
+    {
+      "path": "recalc.py",
+      "reason": "Described upstream as unchanged from v1; inherited rights unresolved and recalculation can mutate workbooks."
+    },
+    {
+      "path": "theme.py, build_xlsx.py, validate_xlsx.py",
+      "reason": "Inspected but not copied: blanket styles, structural mutation, no geometry checks and fail-open recalculation handling."
+    },
+    {
+      "path": "templates/, assets/, cover.png, generate_cover.py",
+      "reason": "Generation artifacts and brand-specific assets are unnecessary for passive reference integration."
+    }
+  ],
+  "adaptations": {
+    "spreadsheet-design": [
+      "Semantic style roles and explicit metric formats adapted to existing-workbook preservation and a shared worksheet grid."
+    ],
+    "design-review": [
+      "Separate style rules, geometry evidence and recalculation evidence; unsupported or failed checks remain unverified."
+    ]
+  }
+}

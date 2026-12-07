@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedOn": "2026-11-25",
+  "reviewedOn": "2026-12-07",
   "purpose": "Reviewed source provenance for 24 original finance skills and optional source acquisition. A pin records review, not host compatibility or runtime installation.",
   "policy": {
     "autoBump": false,
@@ -34,7 +34,8 @@
       ],
       "appliedSkills": [
         "design-review",
-        "corporate-style"
+        "corporate-style",
+        "presentation-design"
       ],
       "adaptation": "Original finance instructions informed by the reviewed methods; upstream code and wording are not bundled into native packages.",
       "selectionReason": "Keep pinned source for repository design; optionally install into an approved coding host. Preserve project DESIGN.md priority.",
@@ -601,6 +602,205 @@
       },
       "archiveNotes": "Needed foundation files are already vendored with exact hashes in branding/dot/source.json.",
       "hostNotes": "Repository presentation only; does not grant registered dot. product membership."
+    },
+    {
+      "id": "awesome-design-md",
+      "repository": "VoltAgent/awesome-design-md",
+      "commit": "7bbe41f49bf73c902d5825b4374976c3be3f3f62",
+      "reviewedOn": "2026-12-07",
+      "sourceVersion": null,
+      "engineVersion": null,
+      "requestedSource": true,
+      "archiveSha256": null,
+      "license": {
+        "spdx": "MIT",
+        "observation": "Root MIT license retained. This community website-design analysis is not an official brand specification.",
+        "reviewRequiredBeforeRedistribution": false
+      },
+      "skillPaths": [
+        "design-md/ibm/DESIGN.md"
+      ],
+      "appliedSkills": [
+        "corporate-style",
+        "design-review",
+        "spreadsheet-design"
+      ],
+      "adaptation": "Document reusable semantic design roles and consistent typography, spacing and alignment. Original canonical instructions; exact selected upstream documents retained separately under third_party.",
+      "selectionReason": "Document reusable semantic design roles and consistent typography, spacing and alignment.",
+      "requirements": [
+        "Native finance instructions need only the enabled host; copied originals are passive references, not runnable packages."
+      ],
+      "status": {
+        "sourcePinVerified": true,
+        "selectedSourceFilesVerified": true,
+        "sourceCheckoutPrepared": false,
+        "sourceArchiveChecksumVerified": false,
+        "runtimeInstalledOnWorkPc": false,
+        "nativeHostImported": false
+      },
+      "hostNotes": "Community website analysis is not an official employer template; do not copy CSS pixel sizes or brand assets into Excel.",
+      "provenancePath": "third_party/awesome-design-md/provenance.json",
+      "copiedFiles": 2
+    },
+    {
+      "id": "proxlsx-skill",
+      "repository": "wjgoarxiv/proxlsx-skill",
+      "commit": "5f659d8e27e0242577882064ab6469df7beea829",
+      "reviewedOn": "2026-12-07",
+      "sourceVersion": null,
+      "engineVersion": null,
+      "requestedSource": true,
+      "archiveSha256": null,
+      "license": {
+        "spdx": "MIT",
+        "observation": "Root LICENSE and README declare MIT; copied original design references have no observed conflicting per-file notice. Excluded SKILL.md declares a conflicting proprietary notice, which this scoped copy does not resolve.",
+        "reviewRequiredBeforeRedistribution": true
+      },
+      "skillPaths": [
+        "references/anti-slop-checklist.md",
+        "references/number-format-cookbook.md",
+        "references/pro-xlsx-design-system.md"
+      ],
+      "appliedSkills": [
+        "corporate-style",
+        "spreadsheet-design"
+      ],
+      "adaptation": "Use explicit spreadsheet style roles, measure-specific number formats and review of presentation defects. Original canonical instructions; exact selected upstream documents retained separately under third_party.",
+      "selectionReason": "Use explicit spreadsheet style roles, measure-specific number formats and review of presentation defects.",
+      "requirements": [
+        "Native finance instructions need only the enabled host; copied originals are passive references, not runnable packages."
+      ],
+      "status": {
+        "sourcePinVerified": true,
+        "selectedSourceFilesVerified": true,
+        "sourceCheckoutPrepared": false,
+        "sourceArchiveChecksumVerified": false,
+        "runtimeInstalledOnWorkPc": false,
+        "nativeHostImported": false
+      },
+      "hostNotes": "Only the copied design references are covered by the observed root MIT notice. SKILL.md has a conflicting proprietary notice and is excluded. The upstream validator is not a geometry or reliable recalculation gate.",
+      "provenancePath": "third_party/proxlsx-skill/provenance.json",
+      "copiedFiles": 4
+    },
+    {
+      "id": "anthropic-financial-services",
+      "repository": "anthropics/financial-services",
+      "commit": "18162e3e891fc005e5e44523e392e73a1a202da8",
+      "reviewedOn": "2026-12-07",
+      "sourceVersion": null,
+      "engineVersion": null,
+      "requestedSource": true,
+      "archiveSha256": null,
+      "license": {
+        "spdx": "Apache-2.0",
+        "observation": "Apache-2.0 root license covers these selected files. No applicable NOTICE file was present in the inspected tree. Separately licensed partner-built content and the skill-creator subtree are excluded.",
+        "reviewRequiredBeforeRedistribution": false
+      },
+      "skillPaths": [
+        "plugins/vertical-plugins/financial-analysis/skills/audit-xls/SKILL.md",
+        "plugins/agent-plugins/month-end-closer/skills/accrual-schedule/SKILL.md",
+        "plugins/agent-plugins/month-end-closer/skills/roll-forward/SKILL.md",
+        "plugins/agent-plugins/month-end-closer/skills/variance-commentary/SKILL.md"
+      ],
+      "appliedSkills": [
+        "spreadsheet-modeling",
+        "forecast-variance",
+        "close-controls"
+      ],
+      "adaptation": "Use purpose-specific model checks, source-traced close differences, accrual/roll-forward discipline and factual variance commentary. Original canonical instructions; exact selected upstream documents retained separately under third_party.",
+      "selectionReason": "Use purpose-specific model checks, source-traced close differences, accrual/roll-forward discipline and factual variance commentary.",
+      "requirements": [
+        "Native finance instructions need only the enabled host; copied originals are passive references, not runnable packages."
+      ],
+      "status": {
+        "sourcePinVerified": true,
+        "selectedSourceFilesVerified": true,
+        "sourceCheckoutPrepared": false,
+        "sourceArchiveChecksumVerified": false,
+        "runtimeInstalledOnWorkPc": false,
+        "nativeHostImported": false
+      },
+      "hostNotes": "Do not import automatic audit sheets, fixed tolerances, two-decimal storage, unavailable internal tools or partner data integrations.",
+      "provenancePath": "third_party/anthropic-financial-services/provenance.json",
+      "copiedFiles": 5
+    },
+    {
+      "id": "awesome-finance-skills",
+      "repository": "RKiding/Awesome-finance-skills",
+      "commit": "853f09b4d0baae747759ed31e21ed5c5b2316a5f",
+      "reviewedOn": "2026-12-07",
+      "sourceVersion": null,
+      "engineVersion": null,
+      "requestedSource": true,
+      "archiveSha256": null,
+      "license": {
+        "spdx": "Apache-2.0",
+        "observation": "Apache-2.0 root license includes Copyright 2026 RKiding. No applicable NOTICE file was present in the inspected tree.",
+        "reviewRequiredBeforeRedistribution": false
+      },
+      "skillPaths": [
+        "skills/alphaear-logic-visualizer/SKILL.md",
+        "skills/alphaear-signal-tracker/SKILL.md"
+      ],
+      "appliedSkills": [
+        "scenario-planning",
+        "evidence-research"
+      ],
+      "adaptation": "Explain evidence-linked business transmission paths and update scenario rationale against dated observations. Original canonical instructions; exact selected upstream documents retained separately under third_party.",
+      "selectionReason": "Explain evidence-linked business transmission paths and update scenario rationale against dated observations.",
+      "requirements": [
+        "Native finance instructions need only the enabled host; copied originals are passive references, not runnable packages."
+      ],
+      "status": {
+        "sourcePinVerified": true,
+        "selectedSourceFilesVerified": true,
+        "sourceCheckoutPrepared": false,
+        "sourceArchiveChecksumVerified": false,
+        "runtimeInstalledOnWorkPc": false,
+        "nativeHostImported": false
+      },
+      "hostNotes": "Qualitative evidence states are not probabilities or proof of causation; no model weights, market predictions, Agno runtime or news API is activated.",
+      "provenancePath": "third_party/awesome-finance-skills/provenance.json",
+      "copiedFiles": 3
+    },
+    {
+      "id": "finance-skills-himself65",
+      "repository": "himself65/finance-skills",
+      "commit": "a0850786e72aa23b92862f9f1635b0de506fe206",
+      "reviewedOn": "2026-12-07",
+      "sourceVersion": null,
+      "engineVersion": null,
+      "requestedSource": true,
+      "archiveSha256": null,
+      "license": {
+        "spdx": "MIT",
+        "observation": "MIT root license includes Copyright (c) 2025 Alex Yang. No applicable NOTICE file was present in the inspected tree.",
+        "reviewRequiredBeforeRedistribution": false
+      },
+      "skillPaths": [
+        "plugins/market-analysis/skills/estimate-analysis/SKILL.md",
+        "plugins/market-analysis/skills/earnings-recap/SKILL.md"
+      ],
+      "appliedSkills": [
+        "forecast-variance",
+        "benchmark-lookup"
+      ],
+      "adaptation": "Compare forecasts for the same target period across vintages and distinguish fiscal periods, release dates and estimate observations. Original canonical instructions; exact selected upstream documents retained separately under third_party.",
+      "selectionReason": "Compare forecasts for the same target period across vintages and distinguish fiscal periods, release dates and estimate observations.",
+      "requirements": [
+        "Native finance instructions need only the enabled host; copied originals are passive references, not runnable packages."
+      ],
+      "status": {
+        "sourcePinVerified": true,
+        "selectedSourceFilesVerified": true,
+        "sourceCheckoutPrepared": false,
+        "sourceArchiveChecksumVerified": false,
+        "runtimeInstalledOnWorkPc": false,
+        "nativeHostImported": false
+      },
+      "hostNotes": "No trading thresholds, provider access or data rights are established; public consensus never supplies approved internal forecasts.",
+      "provenancePath": "third_party/finance-skills-himself65/provenance.json",
+      "copiedFiles": 3
     }
   ],
   "documents": [

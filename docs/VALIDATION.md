@@ -1,6 +1,20 @@
 # Validation and remaining evidence gaps
 
-## Current release: v1.9.1
+## Current release: v1.10.0
+
+The release integrates five pinned source selections, 17 unmodified upstream files with full licenses and provenance, and original adaptations in the canonical finance workflows. All 32 workflows are generated into both editions, grouped suites, the Excel OneDrive folder, Markdown copies and the profile. Each suite keeps nine companion files and its root below the existing 20,000-character ceiling. Passive third-party documents are confined to the full project download.
+
+Local validation uses Python 3.12 and openpyxl 3.1.5 where needed. The release gate runs **250 tests**, with **245 passing and five skipped** because optional DuckDB is unavailable. The 21 layout tests exercise shifted table edges and semantic columns, global dimensions, hidden XML boolean variants, header/body heights, spacing, missing defaults, overlaps, workbook immutability and CLI failure states. Independent synthetic-workbook review found two false-pass cases and imprecise gap wording; regressions now cover the corrections.
+
+Eleven provenance/integration tests cover source-byte tampering, missing/unlisted files, URL and commit binding, licenses, paths, lock consistency and physical files that the release collector would otherwise omit. All five bundles and 17 copied files match their recorded Git blob and SHA-256 hashes. The full-project inventory includes their licenses and manifests; native skill packages contain the original canonical adaptations instead.
+
+The source registry validates **104 records** with the five previously disclosed rights/correction warnings unchanged. Fourteen previous frozen releases retain their original bytes and are inspected in bounded publication batches. The benchmark development kit remains five cases with ten fixture files and zero native runs. A separate strictly validated companion describes five unexecuted native Office tasks, including worksheet-wide table alignment; it does not increase empirical evaluation counts.
+
+**Unavailable checks:** fresh desktop/mobile catalogue renders could not run because this environment has no working Chromium executable and the isolated browser download failed. The site template and CSS are unchanged; catalogue content and the coverage graphic were regenerated and structurally checked. No visual inspection of those new renders is claimed. Native Copilot/Gemini installation, Excel/PowerPoint editing, recalculation and rendered workbook acceptance remain unverified. The layout helper checks saved OOXML metadata only and does not repair or recalculate a workbook.
+
+[Source integration](SOURCE-INTEGRATION.md) · [Layout contract and limits](WORKBOOK-LAYOUT.md) · [Native acceptance specifications](NATIVE-ACCEPTANCE.md)
+
+## Historical validation for v1.9.1
 
 The shared instructions and Excel profile now require an observed result or an explicit open item for each requested deliverable. For tasks that need both company and external evidence, open both authorized source types or identify the specific missing evidence.
 

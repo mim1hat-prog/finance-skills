@@ -16,3 +16,5 @@ LICENSE text eol=lf
 .gitattributes text eol=lf
 *.zip binary
 *.png binary
+# Exact upstream source snapshots retain their reviewed bytes on every platform.
+third_party/** -text

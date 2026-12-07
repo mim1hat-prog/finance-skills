@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
   "kind": "single-registration-suite-index",
-  "version": "1.9.1",
+  "version": "1.10.0",
   "name": "finance-suite",
-  "workflowCount": 30,
+  "workflowCount": 32,
   "registrationCountPerPackage": 1,
   "import": "Upload one complete edition ZIP with its root SKILL.md and references together.",
   "packages": [
@@ -12,40 +12,40 @@
       "name": "finance-suite",
       "edition": "copilot",
       "host": "Microsoft 365 Copilot",
-      "sourceVersion": "1.9.1",
-      "reviewedOn": "2026-11-27",
+      "sourceVersion": "1.10.0",
+      "reviewedOn": "2026-12-07",
       "registrationCount": 1,
-      "workflowCount": 30,
+      "workflowCount": 32,
       "nativeStatus": "not-validated",
       "path": "packages/suites/finance-suite-copilot.zip",
       "expandedPath": "editions/copilot-suite/finance-suite",
       "fileCount": 10,
-      "packageBytes": 83080,
-      "packageSha256": "9f97489c6f5f0b437cd8aac16b34614a75c16672286514e46f0d3356fdc8f715",
-      "skillCharacters": 18546,
-      "skillLines": 124,
-      "sharedControlsSha256": "043e281d2eccdc8c7818fdc789d079db208237560502dae7ad4d9d4fa68d3d33",
+      "packageBytes": 90943,
+      "packageSha256": "b7f7a35ee0c69243d52138b86940290a135abb7dab5b195546d51c4330811c9e",
+      "skillCharacters": 19690,
+      "skillLines": 135,
+      "sharedControlsSha256": "03f4e8148d277e27993cdf51453560f3948b194e3b18e61d6ebbdf014bd50431",
       "hostGuidanceSha256": "855bc7bb49de5a71b4dbaaa55cd2dfeb088a1a2ef56e3aca3fa43256efe99a18",
       "files": [
         {
           "path": "SKILL.md",
-          "bytes": 18546,
-          "sha256": "4ba6f7197722ffac7e3bed3c3f1b4660cf909de68d9e9f3597d5da98aba51744"
+          "bytes": 19690,
+          "sha256": "3c0d83f04bb291e82183646d6fc37eef2a99b8703247c5a26ce7ca9d29b67122"
         },
         {
           "path": "references/agent-setup.md",
-          "bytes": 4192,
-          "sha256": "1532d7450f52f17f9e7a0c1a6332b76673e6d40d516a0c55efa6776be25b5639"
+          "bytes": 4799,
+          "sha256": "59c3374d60ffa642d6dd17e3ba387f355094a131beed76b4987287c6a6fbb536"
         },
         {
           "path": "references/analysis.md",
-          "bytes": 34314,
-          "sha256": "ec420e07ff3b80276bed14ebee071beacdfb4d4fcfac602bbc4f8c3cf54acabf"
+          "bytes": 35438,
+          "sha256": "539d9b1223df794237111a69ece1f9c470f0e5a6449c967669a736fb4a09e16f"
         },
         {
           "path": "references/controls.md",
-          "bytes": 28667,
-          "sha256": "8659567a652106c71922bb650a2cf1ed748e162ef4613feb82ff5f24c53efb64"
+          "bytes": 30276,
+          "sha256": "584e40402866a19d698ed828f88e4460ca1e41cb6f46604c80539cc80fbbd107"
         },
         {
           "path": "references/core.md",
@@ -54,8 +54,8 @@
         },
         {
           "path": "references/design.md",
-          "bytes": 18242,
-          "sha256": "230d024c7f26cb47f2697bb289dcb570d75bfb0cf896070196a454150537cd64"
+          "bytes": 30932,
+          "sha256": "f61a62f9021d9978131384ca362c910eea42c5d60eac3fe48e24f1a7f30a8716"
         },
         {
           "path": "references/pipeline.md",
@@ -64,25 +64,25 @@
         },
         {
           "path": "references/planning.md",
-          "bytes": 35673,
-          "sha256": "e47e19629294587600c0a89bb98adede3bd5a5e61f8c3c42b6b6b463f271f780"
+          "bytes": 37295,
+          "sha256": "5e1efeaf8f762b23619196cc32b1d0ce9c2f6859cb2f1c87df927be78954c22f"
         },
         {
           "path": "references/reporting.md",
-          "bytes": 36254,
-          "sha256": "19b9b1f6d7db2ea409fc37e35532689242d6dd0ade6e9a7ea8a02c634e8f5e81"
+          "bytes": 38861,
+          "sha256": "d038693040f5cf4b16d8d69b8ad362714d16a5b00f9730ce0bf3a8d2108aa5e0"
         },
         {
           "path": "references/research.md",
-          "bytes": 19454,
-          "sha256": "cd3c84be6994f1ced43585fd649d571d9aef57f6601a562fb56fe29364242698"
+          "bytes": 21005,
+          "sha256": "ff0b41baa5eda8a8f04290cd0908251bbd4deaeb596cf2d0f42c72d55cca553c"
         }
       ],
       "sources": [
         {
           "name": "excel-agent-core",
           "path": "skills/excel-agent-core/SKILL.md",
-          "sha256": "65674130fded715950a96a5f0ec8893e2bf2a8da17e116e147be57d01d20ec07"
+          "sha256": "8b0949638b97e142d6cdc3c43c085c380ad1234f24221239dbffdfc939b81630"
         },
         {
           "name": "work-tool-routing",
@@ -102,7 +102,7 @@
         {
           "name": "forecast-variance",
           "path": "skills/forecast-variance/SKILL.md",
-          "sha256": "3e0023e19fb50024ad9dc1e9a11359a43b213f8d3ee421d14ddf290cf059ef15"
+          "sha256": "7631587f13be54bea3123e90b03f5a72f38a833b7b751289c8819dc567b56df8"
         },
         {
           "name": "power-bi-analysis",
@@ -112,27 +112,37 @@
         {
           "name": "management-presentation",
           "path": "skills/management-presentation/SKILL.md",
-          "sha256": "21d6de9e718e7e6fd82907bb52dfd3b3c90bdfaa4874e9baa447f05ac7c13add"
+          "sha256": "e6d21494fa0bece03586e12e512be63358e34142b5575fb8f5f08c864dfb2164"
+        },
+        {
+          "name": "presentation-design",
+          "path": "skills/presentation-design/SKILL.md",
+          "sha256": "6c9aa1ead0d3d78b541eca3e6d0846bc55c023fe4f1bf32b5ec4790e706687db"
         },
         {
           "name": "business-document",
           "path": "skills/business-document/SKILL.md",
-          "sha256": "d6e4e1effe7ebd7a470e4b3772ddb8b2ff920e632705c6782c0f96e5a260699a"
+          "sha256": "b0470aebd8aa26adab1d1bb4c723955f9d1d532b411b3658bfecc3783a72848b"
+        },
+        {
+          "name": "writing-quality",
+          "path": "skills/writing-quality/SKILL.md",
+          "sha256": "6edc8f3186909ad12b30c8b8fc9d4497792f3c1fe05e9cdeffd9b9f7967b0182"
         },
         {
           "name": "corporate-style",
           "path": "skills/corporate-style/SKILL.md",
-          "sha256": "4db6549b44fdec9c87a9dafff4e82189c9600c367e24d4ffa2bfbdefdc43c948"
+          "sha256": "e6ea4e27aac6e232525694c4750221a559308d5b685d3dced624ac33715a5436"
         },
         {
           "name": "spreadsheet-modeling",
           "path": "skills/spreadsheet-modeling/SKILL.md",
-          "sha256": "1c83f490fe7ee6bdc7518d7a22ac37cb68194ce0cafdc12378c688e419d1d044"
+          "sha256": "49769618a20850d426582d73af9336d42a2fca14ff1ebb7cbc5bd72810489863"
         },
         {
           "name": "spreadsheet-design",
           "path": "skills/spreadsheet-design/SKILL.md",
-          "sha256": "c802490f0f58759dc28bd8dfcde72076e7dd9266d5255c7b6b4898ca53e514d4"
+          "sha256": "fc173d6019df4f6e4cde5c8aea9d9329b31d88bbf9f367ce330b2a6a18173213"
         },
         {
           "name": "analytical-sql",
@@ -142,7 +152,7 @@
         {
           "name": "evidence-research",
           "path": "skills/evidence-research/SKILL.md",
-          "sha256": "852701d7a12a96a01c34c53c420bc5f3baff58811c173352d490312d902f1be4"
+          "sha256": "cbbe53faa0d73abd98c52bdb035246ba1d551d2b147663fe4a5a43e378f6b186"
         },
         {
           "name": "reproducible-analysis",
@@ -152,7 +162,7 @@
         {
           "name": "design-review",
           "path": "skills/design-review/SKILL.md",
-          "sha256": "1ddb2c1fad07cfb0030f984ae2099ddca50ea591d1f6fdd460486a7298fa075f"
+          "sha256": "a2b1b6df342818a01d483bba4aedf648ca641c0571c4e78d6451f6c7b5b1be3b"
         },
         {
           "name": "project-context",
@@ -187,7 +197,7 @@
         {
           "name": "close-controls",
           "path": "skills/close-controls/SKILL.md",
-          "sha256": "943653fab44c9b6131939cf363d2636aff13b8c84600fdfcba23c1685005d253"
+          "sha256": "aa7906c919f0efe40e2bd0615ad694cb657a63c04241fee6914d480d90483570"
         },
         {
           "name": "cash-working-capital",
@@ -197,7 +207,7 @@
         {
           "name": "scenario-planning",
           "path": "skills/scenario-planning/SKILL.md",
-          "sha256": "68f195b264bc23861df443a45eced11c825992ce824aadc70919ceca649418a3"
+          "sha256": "fbf6930658563dd0ec5a82c682bac7f1f576e6c71c88cfc6c74091ef83fdaa05"
         },
         {
           "name": "document-extraction",
@@ -227,7 +237,7 @@
         {
           "name": "benchmark-lookup",
           "path": "skills/benchmark-lookup/SKILL.md",
-          "sha256": "fcfcfb48a4fac8ba6aa0ede6ab59123099bbba3b7397d037404ed47ba7d655da"
+          "sha256": "0a952446cb96e7416f52999bbbb61893308b43d67fb994189054c8afd642559a"
         }
       ],
       "layoutVersion": 2,
@@ -237,12 +247,12 @@
         {
           "name": "excel-agent-core",
           "sourcePath": "skills/excel-agent-core/SKILL.md",
-          "sourceSha256": "65674130fded715950a96a5f0ec8893e2bf2a8da17e116e147be57d01d20ec07",
+          "sourceSha256": "8b0949638b97e142d6cdc3c43c085c380ad1234f24221239dbffdfc939b81630",
           "resource": "references/agent-setup.md",
           "sectionHeading": "Workflow: excel-agent-core",
           "bodyOffsetBytes": 220,
-          "bodyLengthBytes": 3971,
-          "bodySha256": "2fff062f888d5245242fa3a3cb2c4eb127f90ea7020fab4eec0e02902d2a5089"
+          "bodyLengthBytes": 4578,
+          "bodySha256": "9fdcf4fddd28f9fcca052948b3ba8a29ceb1dbdb7481dc15ea3de1f4347ad577"
         },
         {
           "name": "work-tool-routing",
@@ -277,12 +287,12 @@
         {
           "name": "forecast-variance",
           "sourcePath": "skills/forecast-variance/SKILL.md",
-          "sourceSha256": "3e0023e19fb50024ad9dc1e9a11359a43b213f8d3ee421d14ddf290cf059ef15",
+          "sourceSha256": "7631587f13be54bea3123e90b03f5a72f38a833b7b751289c8819dc567b56df8",
           "resource": "references/planning.md",
           "sectionHeading": "Workflow: forecast-variance",
           "bodyOffsetBytes": 9506,
-          "bodyLengthBytes": 9777,
-          "bodySha256": "31cfff7ea1bf072733e661a3ecd027912a4be38d2cc06d7e684e2d8454eac9a9"
+          "bodyLengthBytes": 10788,
+          "bodySha256": "5e10fc9e661bf9261c71d1d51e978b1065942f42cc3158e3d8654d89c56685b9"
         },
         {
           "name": "power-bi-analysis",
@@ -297,52 +307,72 @@
         {
           "name": "management-presentation",
           "sourcePath": "skills/management-presentation/SKILL.md",
-          "sourceSha256": "21d6de9e718e7e6fd82907bb52dfd3b3c90bdfaa4874e9baa447f05ac7c13add",
+          "sourceSha256": "e6d21494fa0bece03586e12e512be63358e34142b5575fb8f5f08c864dfb2164",
           "resource": "references/reporting.md",
           "sectionHeading": "Workflow: management-presentation",
-          "bodyOffsetBytes": 426,
-          "bodyLengthBytes": 7272,
-          "bodySha256": "6254767739ac52703123a1da80cc56e7cb3d3e1987f3498915b5d50912721b77"
+          "bodyOffsetBytes": 466,
+          "bodyLengthBytes": 7615,
+          "bodySha256": "fa05d715a1941017fe1ffd2aa1b40de1918700dd2c695fb55fc177a72740f5fa"
+        },
+        {
+          "name": "presentation-design",
+          "sourcePath": "skills/presentation-design/SKILL.md",
+          "sourceSha256": "6c9aa1ead0d3d78b541eca3e6d0846bc55c023fe4f1bf32b5ec4790e706687db",
+          "resource": "references/design.md",
+          "sectionHeading": "Workflow: presentation-design",
+          "bodyOffsetBytes": 338,
+          "bodyLengthBytes": 3031,
+          "bodySha256": "ad25e1db4360d30d38c6037e8ac1d6d2daa24835e323452de46d99b186b0e6d4"
         },
         {
           "name": "business-document",
           "sourcePath": "skills/business-document/SKILL.md",
-          "sourceSha256": "d6e4e1effe7ebd7a470e4b3772ddb8b2ff920e632705c6782c0f96e5a260699a",
+          "sourceSha256": "b0470aebd8aa26adab1d1bb4c723955f9d1d532b411b3658bfecc3783a72848b",
           "resource": "references/reporting.md",
           "sectionHeading": "Workflow: business-document",
-          "bodyOffsetBytes": 7731,
-          "bodyLengthBytes": 7402,
-          "bodySha256": "73d70182831959d4f538f6d38dc495fb07aa5932a24d5512bd6d354b04a42c7c"
+          "bodyOffsetBytes": 8114,
+          "bodyLengthBytes": 7686,
+          "bodySha256": "3e1fe2496a6732a69fa488ed5a19d947c41ae756466020ade0c0006e1fa03230"
+        },
+        {
+          "name": "writing-quality",
+          "sourcePath": "skills/writing-quality/SKILL.md",
+          "sourceSha256": "6edc8f3186909ad12b30c8b8fc9d4497792f3c1fe05e9cdeffd9b9f7967b0182",
+          "resource": "references/reporting.md",
+          "sectionHeading": "Workflow: writing-quality",
+          "bodyOffsetBytes": 15831,
+          "bodyLengthBytes": 1909,
+          "bodySha256": "70abe9710e03c02be2c6516e976bbd2fa29bba13e0e05a11e25b5a76e75f4c9d"
         },
         {
           "name": "corporate-style",
           "sourcePath": "skills/corporate-style/SKILL.md",
-          "sourceSha256": "4db6549b44fdec9c87a9dafff4e82189c9600c367e24d4ffa2bfbdefdc43c948",
+          "sourceSha256": "e6ea4e27aac6e232525694c4750221a559308d5b685d3dced624ac33715a5436",
           "resource": "references/design.md",
           "sectionHeading": "Workflow: corporate-style",
-          "bodyOffsetBytes": 286,
-          "bodyLengthBytes": 8190,
-          "bodySha256": "01a212fb5fc92edebadbb0a7215bbd1b7a596278e6bcdcfb3de8a52daffcabef"
+          "bodyOffsetBytes": 3400,
+          "bodyLengthBytes": 9112,
+          "bodySha256": "882851a54dd7af2479655c9adb6f9f1cb6f71db760c51d5d2da836114342e5fe"
         },
         {
           "name": "spreadsheet-modeling",
           "sourcePath": "skills/spreadsheet-modeling/SKILL.md",
-          "sourceSha256": "1c83f490fe7ee6bdc7518d7a22ac37cb68194ce0cafdc12378c688e419d1d044",
+          "sourceSha256": "49769618a20850d426582d73af9336d42a2fca14ff1ebb7cbc5bd72810489863",
           "resource": "references/analysis.md",
           "sectionHeading": "Workflow: spreadsheet-modeling",
           "bodyOffsetBytes": 6901,
-          "bodyLengthBytes": 9324,
-          "bodySha256": "cb93e29d13bff38f55c2574e014d641342a80e4d63a15924e8dce687e9326e16"
+          "bodyLengthBytes": 10448,
+          "bodySha256": "48f6d34091c301386c1d4139fff56538d4fd8d1456b3aee323e74dbf22a7c1fe"
         },
         {
           "name": "spreadsheet-design",
           "sourcePath": "skills/spreadsheet-design/SKILL.md",
-          "sourceSha256": "c802490f0f58759dc28bd8dfcde72076e7dd9266d5255c7b6b4898ca53e514d4",
+          "sourceSha256": "fc173d6019df4f6e4cde5c8aea9d9329b31d88bbf9f367ce330b2a6a18173213",
           "resource": "references/design.md",
           "sectionHeading": "Workflow: spreadsheet-design",
-          "bodyOffsetBytes": 8510,
-          "bodyLengthBytes": 2434,
-          "bodySha256": "9af96929950e261f214c79449af40b814326d545405193ce55f581310666f85f"
+          "bodyOffsetBytes": 12546,
+          "bodyLengthBytes": 10129,
+          "bodySha256": "d5308c71e302b2a8abb3509757fcb608c20f12f6cf51130855930720e6eab81e"
         },
         {
           "name": "analytical-sql",
@@ -350,19 +380,19 @@
           "sourceSha256": "66dc940b36a8190dafaf2528e12ce83ed0be6181aee68d37e1d49c6e25f701ad",
           "resource": "references/analysis.md",
           "sectionHeading": "Workflow: analytical-sql",
-          "bodyOffsetBytes": 16255,
+          "bodyOffsetBytes": 17379,
           "bodyLengthBytes": 8769,
           "bodySha256": "808045c34355d4189d0e5f6f95244c26fd7851e78659e76bc10f2c1ee5e0a110"
         },
         {
           "name": "evidence-research",
           "sourcePath": "skills/evidence-research/SKILL.md",
-          "sourceSha256": "852701d7a12a96a01c34c53c420bc5f3baff58811c173352d490312d902f1be4",
+          "sourceSha256": "cbbe53faa0d73abd98c52bdb035246ba1d551d2b147663fe4a5a43e378f6b186",
           "resource": "references/research.md",
           "sectionHeading": "Workflow: evidence-research",
           "bodyOffsetBytes": 309,
-          "bodyLengthBytes": 9693,
-          "bodySha256": "473e19b6eea53eca2c64a02f4d476439c4d23e1d2f3804526ac0d58dd6abbbc2"
+          "bodyLengthBytes": 10598,
+          "bodySha256": "b4723c8d137c98177aa55e10c7384695ad304b79534cfa57c1990c46272716b1"
         },
         {
           "name": "reproducible-analysis",
@@ -370,19 +400,19 @@
           "sourceSha256": "d0d8435f15ea8171f433a45944ab81a504d4c6caf690022f45948537aaa5a7bf",
           "resource": "references/analysis.md",
           "sectionHeading": "Workflow: reproducible-analysis",
-          "bodyOffsetBytes": 25061,
+          "bodyOffsetBytes": 26185,
           "bodyLengthBytes": 9252,
           "bodySha256": "3e350dfe204cc74eed2dbbbc9c47943f702efb4d9018b5cde6fa99eb37c35a44"
         },
         {
           "name": "design-review",
           "sourcePath": "skills/design-review/SKILL.md",
-          "sourceSha256": "1ddb2c1fad07cfb0030f984ae2099ddca50ea591d1f6fdd460486a7298fa075f",
+          "sourceSha256": "a2b1b6df342818a01d483bba4aedf648ca641c0571c4e78d6451f6c7b5b1be3b",
           "resource": "references/design.md",
           "sectionHeading": "Workflow: design-review",
-          "bodyOffsetBytes": 10973,
-          "bodyLengthBytes": 7268,
-          "bodySha256": "d97aa156c9b14fb21ff227a6edd4a72d79cd32288e20632a4f810500bf81f84c"
+          "bodyOffsetBytes": 22704,
+          "bodyLengthBytes": 8227,
+          "bodySha256": "c4d3b2f171bf44da08dfc32b9e29a61f0daef7d446e0e1a2181dea1323bb430f"
         },
         {
           "name": "project-context",
@@ -400,7 +430,7 @@
           "sourceSha256": "0fc5386eb1ef9e5f288277c97c8ada2bdb0bb92d5ce47f72552ef9f95066f7cb",
           "resource": "references/reporting.md",
           "sectionHeading": "Workflow: video-storyboard",
-          "bodyOffsetBytes": 15165,
+          "bodyOffsetBytes": 17772,
           "bodyLengthBytes": 7029,
           "bodySha256": "addf2c725139093e2e6d64af2a21998443eb758fc59edeaec17b672e1602b5aa"
         },
@@ -410,7 +440,7 @@
           "sourceSha256": "9c4d60c4c3c033e581b1e8c9b09cbf7018759a4539fa2dffbac9a12f2e5e79cb",
           "resource": "references/reporting.md",
           "sectionHeading": "Workflow: interactive-visualization",
-          "bodyOffsetBytes": 22235,
+          "bodyOffsetBytes": 24842,
           "bodyLengthBytes": 7925,
           "bodySha256": "42fcb5cfa891ec8cf20589b113f8279f68dbc5b57f99ccb22e2039f9a10f7658"
         },
@@ -430,7 +460,7 @@
           "sourceSha256": "d1e63542804bd2bda4446a80d94e9c23cec5dffb94210a782d765a6d7a645c43",
           "resource": "references/research.md",
           "sectionHeading": "Workflow: sharepoint-evidence",
-          "bodyOffsetBytes": 10037,
+          "bodyOffsetBytes": 10942,
           "bodyLengthBytes": 5767,
           "bodySha256": "d677b34c8827bde8d7c2712f4899c50b392a90398fab4ec4134ee3d1dfca82cd"
         },
@@ -447,12 +477,12 @@
         {
           "name": "close-controls",
           "sourcePath": "skills/close-controls/SKILL.md",
-          "sourceSha256": "943653fab44c9b6131939cf363d2636aff13b8c84600fdfcba23c1685005d253",
+          "sourceSha256": "aa7906c919f0efe40e2bd0615ad694cb657a63c04241fee6914d480d90483570",
           "resource": "references/controls.md",
           "sectionHeading": "Workflow: close-controls",
           "bodyOffsetBytes": 13257,
-          "bodyLengthBytes": 7820,
-          "bodySha256": "b75737bd71f25963cf89f8dae0d9573bceebc38d55f561f90d39019f06a6c849"
+          "bodyLengthBytes": 9429,
+          "bodySha256": "b043ad554e432857a4cedeba463555e0cc02fdaa12e621104f459d23f73b6fab"
         },
         {
           "name": "cash-working-capital",
@@ -460,19 +490,19 @@
           "sourceSha256": "a0ed50fb59d1f64883675e64b0d9a4fe3bd9b8c25cbb58a4f58058f497688c72",
           "resource": "references/planning.md",
           "sectionHeading": "Workflow: cash-working-capital",
-          "bodyOffsetBytes": 19319,
+          "bodyOffsetBytes": 20330,
           "bodyLengthBytes": 6055,
           "bodySha256": "d42aa4472052aacf5da839561405dbbb4958e6821b73637c972b4cb26a74333d"
         },
         {
           "name": "scenario-planning",
           "sourcePath": "skills/scenario-planning/SKILL.md",
-          "sourceSha256": "68f195b264bc23861df443a45eced11c825992ce824aadc70919ceca649418a3",
+          "sourceSha256": "fbf6930658563dd0ec5a82c682bac7f1f576e6c71c88cfc6c74091ef83fdaa05",
           "resource": "references/planning.md",
           "sectionHeading": "Workflow: scenario-planning",
-          "bodyOffsetBytes": 25407,
-          "bodyLengthBytes": 7091,
-          "bodySha256": "a15e23919dca35ce15fd81b4c4a47634cc8dad90c1862ed259c26ef39fbc1ddc"
+          "bodyOffsetBytes": 26418,
+          "bodyLengthBytes": 7702,
+          "bodySha256": "a0ecea5df2e99c819d115d1ed27f22799fa499ac039955f234b5868d6406f740"
         },
         {
           "name": "document-extraction",
@@ -490,7 +520,7 @@
           "sourceSha256": "4573f5482bc87e31a03d4fe945908b1e923c603d8e83cfdc2b2ff9378af36a8d",
           "resource": "references/reporting.md",
           "sectionHeading": "Workflow: process-diagram",
-          "bodyOffsetBytes": 30191,
+          "bodyOffsetBytes": 32798,
           "bodyLengthBytes": 6062,
           "bodySha256": "76feadb6bdcdbb89127f67c830901dbfbcf12aa0a43dead44c862095ba1b4a47"
         },
@@ -500,7 +530,7 @@
           "sourceSha256": "82f839363092a180d664ca1baa30e93e720014496da6d6d82a92efc9abe0b4c7",
           "resource": "references/controls.md",
           "sectionHeading": "Workflow: connected-reporting",
-          "bodyOffsetBytes": 21112,
+          "bodyOffsetBytes": 22721,
           "bodyLengthBytes": 3967,
           "bodySha256": "905658a29b4fe53424988a9c5ce9bb1bf1f7f15b1d3e1883eb44cab9ccc3ceca"
         },
@@ -510,7 +540,7 @@
           "sourceSha256": "359ba60526b74819089f80402d577d2314a0a27b98cbabe34695909728b1733b",
           "resource": "references/controls.md",
           "sectionHeading": "Workflow: provision-reconciliation",
-          "bodyOffsetBytes": 25119,
+          "bodyOffsetBytes": 26728,
           "bodyLengthBytes": 3547,
           "bodySha256": "1455e207c97730bfcb9b8f76202932ccd68c3bb3dc303d6b7aa6f77dcedd2b24"
         },
@@ -520,19 +550,19 @@
           "sourceSha256": "fd632d95e5a248e469db2ca8087fc9ebb16185b579e4c4fb1e9f1142c7073155",
           "resource": "references/planning.md",
           "sectionHeading": "Workflow: fx-allocation-preflight",
-          "bodyOffsetBytes": 32537,
+          "bodyOffsetBytes": 34159,
           "bodyLengthBytes": 3135,
           "bodySha256": "266b51bf3ee10f80b9f3ebf294c002111b9fc224eb4d530c0dd1a5289263685e"
         },
         {
           "name": "benchmark-lookup",
           "sourcePath": "skills/benchmark-lookup/SKILL.md",
-          "sourceSha256": "fcfcfb48a4fac8ba6aa0ede6ab59123099bbba3b7397d037404ed47ba7d655da",
+          "sourceSha256": "0a952446cb96e7416f52999bbbb61893308b43d67fb994189054c8afd642559a",
           "resource": "references/research.md",
           "sectionHeading": "Workflow: benchmark-lookup",
-          "bodyOffsetBytes": 15836,
-          "bodyLengthBytes": 3617,
-          "bodySha256": "bed8f0a28d37bc358c457d07355dcf795f976125c605d3a7f429eb41b02e6d50"
+          "bodyOffsetBytes": 16741,
+          "bodyLengthBytes": 4263,
+          "bodySha256": "2b0e7c02bca1425e894223fc3cfa0ce0db7a292a5ea01d437a8bc803d631bea9"
         }
       ]
     },
@@ -541,40 +571,40 @@
       "name": "finance-suite",
       "edition": "gemini",
       "host": "Gemini",
-      "sourceVersion": "1.9.1",
-      "reviewedOn": "2026-11-27",
+      "sourceVersion": "1.10.0",
+      "reviewedOn": "2026-12-07",
       "registrationCount": 1,
-      "workflowCount": 30,
+      "workflowCount": 32,
       "nativeStatus": "not-validated",
       "path": "packages/suites/finance-suite-gemini.zip",
       "expandedPath": "editions/gemini-suite/finance-suite",
       "fileCount": 10,
-      "packageBytes": 82881,
-      "packageSha256": "b453e9fc543a5ae0adb1e57238bafbb38b3bb330df2706774cb9ee62b8f3edcf",
-      "skillCharacters": 17862,
-      "skillLines": 118,
-      "sharedControlsSha256": "043e281d2eccdc8c7818fdc789d079db208237560502dae7ad4d9d4fa68d3d33",
+      "packageBytes": 90745,
+      "packageSha256": "0075b13193f9ffb619fd2309666afe3e6cc708d8c5fec17d08816f1076565aa7",
+      "skillCharacters": 19006,
+      "skillLines": 129,
+      "sharedControlsSha256": "03f4e8148d277e27993cdf51453560f3948b194e3b18e61d6ebbdf014bd50431",
       "hostGuidanceSha256": "cfacedf05107aec371c7df4690076b2f305353cbc81aa18c3014cc954a315d63",
       "files": [
         {
           "path": "SKILL.md",
-          "bytes": 17862,
-          "sha256": "223885be96acc3340b36181a8b7ea67fead116bca29b4595067acf4eedb877e0"
+          "bytes": 19006,
+          "sha256": "c9b1db1a08b00da8b41d5e30fc8880fe2c6fc9509008463dded8f56ab113212b"
         },
         {
           "path": "references/agent-setup.md",
-          "bytes": 4192,
-          "sha256": "1532d7450f52f17f9e7a0c1a6332b76673e6d40d516a0c55efa6776be25b5639"
+          "bytes": 4799,
+          "sha256": "59c3374d60ffa642d6dd17e3ba387f355094a131beed76b4987287c6a6fbb536"
         },
         {
           "path": "references/analysis.md",
-          "bytes": 34314,
-          "sha256": "ec420e07ff3b80276bed14ebee071beacdfb4d4fcfac602bbc4f8c3cf54acabf"
+          "bytes": 35438,
+          "sha256": "539d9b1223df794237111a69ece1f9c470f0e5a6449c967669a736fb4a09e16f"
         },
         {
           "path": "references/controls.md",
-          "bytes": 28667,
-          "sha256": "8659567a652106c71922bb650a2cf1ed748e162ef4613feb82ff5f24c53efb64"
+          "bytes": 30276,
+          "sha256": "584e40402866a19d698ed828f88e4460ca1e41cb6f46604c80539cc80fbbd107"
         },
         {
           "path": "references/core.md",
@@ -583,8 +613,8 @@
         },
         {
           "path": "references/design.md",
-          "bytes": 18242,
-          "sha256": "230d024c7f26cb47f2697bb289dcb570d75bfb0cf896070196a454150537cd64"
+          "bytes": 30932,
+          "sha256": "f61a62f9021d9978131384ca362c910eea42c5d60eac3fe48e24f1a7f30a8716"
         },
         {
           "path": "references/pipeline.md",
@@ -593,25 +623,25 @@
         },
         {
           "path": "references/planning.md",
-          "bytes": 35673,
-          "sha256": "e47e19629294587600c0a89bb98adede3bd5a5e61f8c3c42b6b6b463f271f780"
+          "bytes": 37295,
+          "sha256": "5e1efeaf8f762b23619196cc32b1d0ce9c2f6859cb2f1c87df927be78954c22f"
         },
         {
           "path": "references/reporting.md",
-          "bytes": 36254,
-          "sha256": "19b9b1f6d7db2ea409fc37e35532689242d6dd0ade6e9a7ea8a02c634e8f5e81"
+          "bytes": 38861,
+          "sha256": "d038693040f5cf4b16d8d69b8ad362714d16a5b00f9730ce0bf3a8d2108aa5e0"
         },
         {
           "path": "references/research.md",
-          "bytes": 19454,
-          "sha256": "cd3c84be6994f1ced43585fd649d571d9aef57f6601a562fb56fe29364242698"
+          "bytes": 21005,
+          "sha256": "ff0b41baa5eda8a8f04290cd0908251bbd4deaeb596cf2d0f42c72d55cca553c"
         }
       ],
       "sources": [
         {
           "name": "excel-agent-core",
           "path": "skills/excel-agent-core/SKILL.md",
-          "sha256": "65674130fded715950a96a5f0ec8893e2bf2a8da17e116e147be57d01d20ec07"
+          "sha256": "8b0949638b97e142d6cdc3c43c085c380ad1234f24221239dbffdfc939b81630"
         },
         {
           "name": "work-tool-routing",
@@ -631,7 +661,7 @@
         {
           "name": "forecast-variance",
           "path": "skills/forecast-variance/SKILL.md",
-          "sha256": "3e0023e19fb50024ad9dc1e9a11359a43b213f8d3ee421d14ddf290cf059ef15"
+          "sha256": "7631587f13be54bea3123e90b03f5a72f38a833b7b751289c8819dc567b56df8"
         },
         {
           "name": "power-bi-analysis",
@@ -641,27 +671,37 @@
         {
           "name": "management-presentation",
           "path": "skills/management-presentation/SKILL.md",
-          "sha256": "21d6de9e718e7e6fd82907bb52dfd3b3c90bdfaa4874e9baa447f05ac7c13add"
+          "sha256": "e6d21494fa0bece03586e12e512be63358e34142b5575fb8f5f08c864dfb2164"
+        },
+        {
+          "name": "presentation-design",
+          "path": "skills/presentation-design/SKILL.md",
+          "sha256": "6c9aa1ead0d3d78b541eca3e6d0846bc55c023fe4f1bf32b5ec4790e706687db"
         },
         {
           "name": "business-document",
           "path": "skills/business-document/SKILL.md",
-          "sha256": "d6e4e1effe7ebd7a470e4b3772ddb8b2ff920e632705c6782c0f96e5a260699a"
+          "sha256": "b0470aebd8aa26adab1d1bb4c723955f9d1d532b411b3658bfecc3783a72848b"
+        },
+        {
+          "name": "writing-quality",
+          "path": "skills/writing-quality/SKILL.md",
+          "sha256": "6edc8f3186909ad12b30c8b8fc9d4497792f3c1fe05e9cdeffd9b9f7967b0182"
         },
         {
           "name": "corporate-style",
           "path": "skills/corporate-style/SKILL.md",
-          "sha256": "4db6549b44fdec9c87a9dafff4e82189c9600c367e24d4ffa2bfbdefdc43c948"
+          "sha256": "e6ea4e27aac6e232525694c4750221a559308d5b685d3dced624ac33715a5436"
         },
         {
           "name": "spreadsheet-modeling",
           "path": "skills/spreadsheet-modeling/SKILL.md",
-          "sha256": "1c83f490fe7ee6bdc7518d7a22ac37cb68194ce0cafdc12378c688e419d1d044"
+          "sha256": "49769618a20850d426582d73af9336d42a2fca14ff1ebb7cbc5bd72810489863"
         },
         {
           "name": "spreadsheet-design",
           "path": "skills/spreadsheet-design/SKILL.md",
-          "sha256": "c802490f0f58759dc28bd8dfcde72076e7dd9266d5255c7b6b4898ca53e514d4"
+          "sha256": "fc173d6019df4f6e4cde5c8aea9d9329b31d88bbf9f367ce330b2a6a18173213"
         },
         {
           "name": "analytical-sql",
@@ -671,7 +711,7 @@
         {
           "name": "evidence-research",
           "path": "skills/evidence-research/SKILL.md",
-          "sha256": "852701d7a12a96a01c34c53c420bc5f3baff58811c173352d490312d902f1be4"
+          "sha256": "cbbe53faa0d73abd98c52bdb035246ba1d551d2b147663fe4a5a43e378f6b186"
         },
         {
           "name": "reproducible-analysis",
@@ -681,7 +721,7 @@
         {
           "name": "design-review",
           "path": "skills/design-review/SKILL.md",
-          "sha256": "1ddb2c1fad07cfb0030f984ae2099ddca50ea591d1f6fdd460486a7298fa075f"
+          "sha256": "a2b1b6df342818a01d483bba4aedf648ca641c0571c4e78d6451f6c7b5b1be3b"
         },
         {
           "name": "project-context",
@@ -716,7 +756,7 @@
         {
           "name": "close-controls",
           "path": "skills/close-controls/SKILL.md",
-          "sha256": "943653fab44c9b6131939cf363d2636aff13b8c84600fdfcba23c1685005d253"
+          "sha256": "aa7906c919f0efe40e2bd0615ad694cb657a63c04241fee6914d480d90483570"
         },
         {
           "name": "cash-working-capital",
@@ -726,7 +766,7 @@
         {
           "name": "scenario-planning",
           "path": "skills/scenario-planning/SKILL.md",
-          "sha256": "68f195b264bc23861df443a45eced11c825992ce824aadc70919ceca649418a3"
+          "sha256": "fbf6930658563dd0ec5a82c682bac7f1f576e6c71c88cfc6c74091ef83fdaa05"
         },
         {
           "name": "document-extraction",
@@ -756,7 +796,7 @@
         {
           "name": "benchmark-lookup",
           "path": "skills/benchmark-lookup/SKILL.md",
-          "sha256": "fcfcfb48a4fac8ba6aa0ede6ab59123099bbba3b7397d037404ed47ba7d655da"
+          "sha256": "0a952446cb96e7416f52999bbbb61893308b43d67fb994189054c8afd642559a"
         }
       ],
       "layoutVersion": 2,
@@ -766,12 +806,12 @@
         {
           "name": "excel-agent-core",
           "sourcePath": "skills/excel-agent-core/SKILL.md",
-          "sourceSha256": "65674130fded715950a96a5f0ec8893e2bf2a8da17e116e147be57d01d20ec07",
+          "sourceSha256": "8b0949638b97e142d6cdc3c43c085c380ad1234f24221239dbffdfc939b81630",
           "resource": "references/agent-setup.md",
           "sectionHeading": "Workflow: excel-agent-core",
           "bodyOffsetBytes": 220,
-          "bodyLengthBytes": 3971,
-          "bodySha256": "2fff062f888d5245242fa3a3cb2c4eb127f90ea7020fab4eec0e02902d2a5089"
+          "bodyLengthBytes": 4578,
+          "bodySha256": "9fdcf4fddd28f9fcca052948b3ba8a29ceb1dbdb7481dc15ea3de1f4347ad577"
         },
         {
           "name": "work-tool-routing",
@@ -806,12 +846,12 @@
         {
           "name": "forecast-variance",
           "sourcePath": "skills/forecast-variance/SKILL.md",
-          "sourceSha256": "3e0023e19fb50024ad9dc1e9a11359a43b213f8d3ee421d14ddf290cf059ef15",
+          "sourceSha256": "7631587f13be54bea3123e90b03f5a72f38a833b7b751289c8819dc567b56df8",
           "resource": "references/planning.md",
           "sectionHeading": "Workflow: forecast-variance",
           "bodyOffsetBytes": 9506,
-          "bodyLengthBytes": 9777,
-          "bodySha256": "31cfff7ea1bf072733e661a3ecd027912a4be38d2cc06d7e684e2d8454eac9a9"
+          "bodyLengthBytes": 10788,
+          "bodySha256": "5e10fc9e661bf9261c71d1d51e978b1065942f42cc3158e3d8654d89c56685b9"
         },
         {
           "name": "power-bi-analysis",
@@ -826,52 +866,72 @@
         {
           "name": "management-presentation",
           "sourcePath": "skills/management-presentation/SKILL.md",
-          "sourceSha256": "21d6de9e718e7e6fd82907bb52dfd3b3c90bdfaa4874e9baa447f05ac7c13add",
+          "sourceSha256": "e6d21494fa0bece03586e12e512be63358e34142b5575fb8f5f08c864dfb2164",
           "resource": "references/reporting.md",
           "sectionHeading": "Workflow: management-presentation",
-          "bodyOffsetBytes": 426,
-          "bodyLengthBytes": 7272,
-          "bodySha256": "6254767739ac52703123a1da80cc56e7cb3d3e1987f3498915b5d50912721b77"
+          "bodyOffsetBytes": 466,
+          "bodyLengthBytes": 7615,
+          "bodySha256": "fa05d715a1941017fe1ffd2aa1b40de1918700dd2c695fb55fc177a72740f5fa"
+        },
+        {
+          "name": "presentation-design",
+          "sourcePath": "skills/presentation-design/SKILL.md",
+          "sourceSha256": "6c9aa1ead0d3d78b541eca3e6d0846bc55c023fe4f1bf32b5ec4790e706687db",
+          "resource": "references/design.md",
+          "sectionHeading": "Workflow: presentation-design",
+          "bodyOffsetBytes": 338,
+          "bodyLengthBytes": 3031,
+          "bodySha256": "ad25e1db4360d30d38c6037e8ac1d6d2daa24835e323452de46d99b186b0e6d4"
         },
         {
           "name": "business-document",
           "sourcePath": "skills/business-document/SKILL.md",
-          "sourceSha256": "d6e4e1effe7ebd7a470e4b3772ddb8b2ff920e632705c6782c0f96e5a260699a",
+          "sourceSha256": "b0470aebd8aa26adab1d1bb4c723955f9d1d532b411b3658bfecc3783a72848b",
           "resource": "references/reporting.md",
           "sectionHeading": "Workflow: business-document",
-          "bodyOffsetBytes": 7731,
-          "bodyLengthBytes": 7402,
-          "bodySha256": "73d70182831959d4f538f6d38dc495fb07aa5932a24d5512bd6d354b04a42c7c"
+          "bodyOffsetBytes": 8114,
+          "bodyLengthBytes": 7686,
+          "bodySha256": "3e1fe2496a6732a69fa488ed5a19d947c41ae756466020ade0c0006e1fa03230"
+        },
+        {
+          "name": "writing-quality",
+          "sourcePath": "skills/writing-quality/SKILL.md",
+          "sourceSha256": "6edc8f3186909ad12b30c8b8fc9d4497792f3c1fe05e9cdeffd9b9f7967b0182",
+          "resource": "references/reporting.md",
+          "sectionHeading": "Workflow: writing-quality",
+          "bodyOffsetBytes": 15831,
+          "bodyLengthBytes": 1909,
+          "bodySha256": "70abe9710e03c02be2c6516e976bbd2fa29bba13e0e05a11e25b5a76e75f4c9d"
         },
         {
           "name": "corporate-style",
           "sourcePath": "skills/corporate-style/SKILL.md",
-          "sourceSha256": "4db6549b44fdec9c87a9dafff4e82189c9600c367e24d4ffa2bfbdefdc43c948",
+          "sourceSha256": "e6ea4e27aac6e232525694c4750221a559308d5b685d3dced624ac33715a5436",
           "resource": "references/design.md",
           "sectionHeading": "Workflow: corporate-style",
-          "bodyOffsetBytes": 286,
-          "bodyLengthBytes": 8190,
-          "bodySha256": "01a212fb5fc92edebadbb0a7215bbd1b7a596278e6bcdcfb3de8a52daffcabef"
+          "bodyOffsetBytes": 3400,
+          "bodyLengthBytes": 9112,
+          "bodySha256": "882851a54dd7af2479655c9adb6f9f1cb6f71db760c51d5d2da836114342e5fe"
         },
         {
           "name": "spreadsheet-modeling",
           "sourcePath": "skills/spreadsheet-modeling/SKILL.md",
-          "sourceSha256": "1c83f490fe7ee6bdc7518d7a22ac37cb68194ce0cafdc12378c688e419d1d044",
+          "sourceSha256": "49769618a20850d426582d73af9336d42a2fca14ff1ebb7cbc5bd72810489863",
           "resource": "references/analysis.md",
           "sectionHeading": "Workflow: spreadsheet-modeling",
           "bodyOffsetBytes": 6901,
-          "bodyLengthBytes": 9324,
-          "bodySha256": "cb93e29d13bff38f55c2574e014d641342a80e4d63a15924e8dce687e9326e16"
+          "bodyLengthBytes": 10448,
+          "bodySha256": "48f6d34091c301386c1d4139fff56538d4fd8d1456b3aee323e74dbf22a7c1fe"
         },
         {
           "name": "spreadsheet-design",
           "sourcePath": "skills/spreadsheet-design/SKILL.md",
-          "sourceSha256": "c802490f0f58759dc28bd8dfcde72076e7dd9266d5255c7b6b4898ca53e514d4",
+          "sourceSha256": "fc173d6019df4f6e4cde5c8aea9d9329b31d88bbf9f367ce330b2a6a18173213",
           "resource": "references/design.md",
           "sectionHeading": "Workflow: spreadsheet-design",
-          "bodyOffsetBytes": 8510,
-          "bodyLengthBytes": 2434,
-          "bodySha256": "9af96929950e261f214c79449af40b814326d545405193ce55f581310666f85f"
+          "bodyOffsetBytes": 12546,
+          "bodyLengthBytes": 10129,
+          "bodySha256": "d5308c71e302b2a8abb3509757fcb608c20f12f6cf51130855930720e6eab81e"
         },
         {
           "name": "analytical-sql",
@@ -879,19 +939,19 @@
           "sourceSha256": "66dc940b36a8190dafaf2528e12ce83ed0be6181aee68d37e1d49c6e25f701ad",
           "resource": "references/analysis.md",
           "sectionHeading": "Workflow: analytical-sql",
-          "bodyOffsetBytes": 16255,
+          "bodyOffsetBytes": 17379,
           "bodyLengthBytes": 8769,
           "bodySha256": "808045c34355d4189d0e5f6f95244c26fd7851e78659e76bc10f2c1ee5e0a110"
         },
         {
           "name": "evidence-research",
           "sourcePath": "skills/evidence-research/SKILL.md",
-          "sourceSha256": "852701d7a12a96a01c34c53c420bc5f3baff58811c173352d490312d902f1be4",
+          "sourceSha256": "cbbe53faa0d73abd98c52bdb035246ba1d551d2b147663fe4a5a43e378f6b186",
           "resource": "references/research.md",
           "sectionHeading": "Workflow: evidence-research",
           "bodyOffsetBytes": 309,
-          "bodyLengthBytes": 9693,
-          "bodySha256": "473e19b6eea53eca2c64a02f4d476439c4d23e1d2f3804526ac0d58dd6abbbc2"
+          "bodyLengthBytes": 10598,
+          "bodySha256": "b4723c8d137c98177aa55e10c7384695ad304b79534cfa57c1990c46272716b1"
         },
         {
           "name": "reproducible-analysis",
@@ -899,19 +959,19 @@
           "sourceSha256": "d0d8435f15ea8171f433a45944ab81a504d4c6caf690022f45948537aaa5a7bf",
           "resource": "references/analysis.md",
           "sectionHeading": "Workflow: reproducible-analysis",
-          "bodyOffsetBytes": 25061,
+          "bodyOffsetBytes": 26185,
           "bodyLengthBytes": 9252,
           "bodySha256": "3e350dfe204cc74eed2dbbbc9c47943f702efb4d9018b5cde6fa99eb37c35a44"
         },
         {
           "name": "design-review",
           "sourcePath": "skills/design-review/SKILL.md",
-          "sourceSha256": "1ddb2c1fad07cfb0030f984ae2099ddca50ea591d1f6fdd460486a7298fa075f",
+          "sourceSha256": "a2b1b6df342818a01d483bba4aedf648ca641c0571c4e78d6451f6c7b5b1be3b",
           "resource": "references/design.md",
           "sectionHeading": "Workflow: design-review",
-          "bodyOffsetBytes": 10973,
-          "bodyLengthBytes": 7268,
-          "bodySha256": "d97aa156c9b14fb21ff227a6edd4a72d79cd32288e20632a4f810500bf81f84c"
+          "bodyOffsetBytes": 22704,
+          "bodyLengthBytes": 8227,
+          "bodySha256": "c4d3b2f171bf44da08dfc32b9e29a61f0daef7d446e0e1a2181dea1323bb430f"
         },
         {
           "name": "project-context",
@@ -929,7 +989,7 @@
           "sourceSha256": "0fc5386eb1ef9e5f288277c97c8ada2bdb0bb92d5ce47f72552ef9f95066f7cb",
           "resource": "references/reporting.md",
           "sectionHeading": "Workflow: video-storyboard",
-          "bodyOffsetBytes": 15165,
+          "bodyOffsetBytes": 17772,
           "bodyLengthBytes": 7029,
           "bodySha256": "addf2c725139093e2e6d64af2a21998443eb758fc59edeaec17b672e1602b5aa"
         },
@@ -939,7 +999,7 @@
           "sourceSha256": "9c4d60c4c3c033e581b1e8c9b09cbf7018759a4539fa2dffbac9a12f2e5e79cb",
           "resource": "references/reporting.md",
           "sectionHeading": "Workflow: interactive-visualization",
-          "bodyOffsetBytes": 22235,
+          "bodyOffsetBytes": 24842,
           "bodyLengthBytes": 7925,
           "bodySha256": "42fcb5cfa891ec8cf20589b113f8279f68dbc5b57f99ccb22e2039f9a10f7658"
         },
@@ -959,7 +1019,7 @@
           "sourceSha256": "d1e63542804bd2bda4446a80d94e9c23cec5dffb94210a782d765a6d7a645c43",
           "resource": "references/research.md",
           "sectionHeading": "Workflow: sharepoint-evidence",
-          "bodyOffsetBytes": 10037,
+          "bodyOffsetBytes": 10942,
           "bodyLengthBytes": 5767,
           "bodySha256": "d677b34c8827bde8d7c2712f4899c50b392a90398fab4ec4134ee3d1dfca82cd"
         },
@@ -976,12 +1036,12 @@
         {
           "name": "close-controls",
           "sourcePath": "skills/close-controls/SKILL.md",
-          "sourceSha256": "943653fab44c9b6131939cf363d2636aff13b8c84600fdfcba23c1685005d253",
+          "sourceSha256": "aa7906c919f0efe40e2bd0615ad694cb657a63c04241fee6914d480d90483570",
           "resource": "references/controls.md",
           "sectionHeading": "Workflow: close-controls",
           "bodyOffsetBytes": 13257,
-          "bodyLengthBytes": 7820,
-          "bodySha256": "b75737bd71f25963cf89f8dae0d9573bceebc38d55f561f90d39019f06a6c849"
+          "bodyLengthBytes": 9429,
+          "bodySha256": "b043ad554e432857a4cedeba463555e0cc02fdaa12e621104f459d23f73b6fab"
         },
         {
           "name": "cash-working-capital",
@@ -989,19 +1049,19 @@
           "sourceSha256": "a0ed50fb59d1f64883675e64b0d9a4fe3bd9b8c25cbb58a4f58058f497688c72",
           "resource": "references/planning.md",
           "sectionHeading": "Workflow: cash-working-capital",
-          "bodyOffsetBytes": 19319,
+          "bodyOffsetBytes": 20330,
           "bodyLengthBytes": 6055,
           "bodySha256": "d42aa4472052aacf5da839561405dbbb4958e6821b73637c972b4cb26a74333d"
         },
         {
           "name": "scenario-planning",
           "sourcePath": "skills/scenario-planning/SKILL.md",
-          "sourceSha256": "68f195b264bc23861df443a45eced11c825992ce824aadc70919ceca649418a3",
+          "sourceSha256": "fbf6930658563dd0ec5a82c682bac7f1f576e6c71c88cfc6c74091ef83fdaa05",
           "resource": "references/planning.md",
           "sectionHeading": "Workflow: scenario-planning",
-          "bodyOffsetBytes": 25407,
-          "bodyLengthBytes": 7091,
-          "bodySha256": "a15e23919dca35ce15fd81b4c4a47634cc8dad90c1862ed259c26ef39fbc1ddc"
+          "bodyOffsetBytes": 26418,
+          "bodyLengthBytes": 7702,
+          "bodySha256": "a0ecea5df2e99c819d115d1ed27f22799fa499ac039955f234b5868d6406f740"
         },
         {
           "name": "document-extraction",
@@ -1019,7 +1079,7 @@
           "sourceSha256": "4573f5482bc87e31a03d4fe945908b1e923c603d8e83cfdc2b2ff9378af36a8d",
           "resource": "references/reporting.md",
           "sectionHeading": "Workflow: process-diagram",
-          "bodyOffsetBytes": 30191,
+          "bodyOffsetBytes": 32798,
           "bodyLengthBytes": 6062,
           "bodySha256": "76feadb6bdcdbb89127f67c830901dbfbcf12aa0a43dead44c862095ba1b4a47"
         },
@@ -1029,7 +1089,7 @@
           "sourceSha256": "82f839363092a180d664ca1baa30e93e720014496da6d6d82a92efc9abe0b4c7",
           "resource": "references/controls.md",
           "sectionHeading": "Workflow: connected-reporting",
-          "bodyOffsetBytes": 21112,
+          "bodyOffsetBytes": 22721,
           "bodyLengthBytes": 3967,
           "bodySha256": "905658a29b4fe53424988a9c5ce9bb1bf1f7f15b1d3e1883eb44cab9ccc3ceca"
         },
@@ -1039,7 +1099,7 @@
           "sourceSha256": "359ba60526b74819089f80402d577d2314a0a27b98cbabe34695909728b1733b",
           "resource": "references/controls.md",
           "sectionHeading": "Workflow: provision-reconciliation",
-          "bodyOffsetBytes": 25119,
+          "bodyOffsetBytes": 26728,
           "bodyLengthBytes": 3547,
           "bodySha256": "1455e207c97730bfcb9b8f76202932ccd68c3bb3dc303d6b7aa6f77dcedd2b24"
         },
@@ -1049,19 +1109,19 @@
           "sourceSha256": "fd632d95e5a248e469db2ca8087fc9ebb16185b579e4c4fb1e9f1142c7073155",
           "resource": "references/planning.md",
           "sectionHeading": "Workflow: fx-allocation-preflight",
-          "bodyOffsetBytes": 32537,
+          "bodyOffsetBytes": 34159,
           "bodyLengthBytes": 3135,
           "bodySha256": "266b51bf3ee10f80b9f3ebf294c002111b9fc224eb4d530c0dd1a5289263685e"
         },
         {
           "name": "benchmark-lookup",
           "sourcePath": "skills/benchmark-lookup/SKILL.md",
-          "sourceSha256": "fcfcfb48a4fac8ba6aa0ede6ab59123099bbba3b7397d037404ed47ba7d655da",
+          "sourceSha256": "0a952446cb96e7416f52999bbbb61893308b43d67fb994189054c8afd642559a",
           "resource": "references/research.md",
           "sectionHeading": "Workflow: benchmark-lookup",
-          "bodyOffsetBytes": 15836,
-          "bodyLengthBytes": 3617,
-          "bodySha256": "bed8f0a28d37bc358c457d07355dcf795f976125c605d3a7f429eb41b02e6d50"
+          "bodyOffsetBytes": 16741,
+          "bodyLengthBytes": 4263,
+          "bodySha256": "2b0e7c02bca1425e894223fc3cfa0ce0db7a292a5ea01d437a8bc803d631bea9"
         }
       ]
     }

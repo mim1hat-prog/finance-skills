@@ -36,7 +36,7 @@ Example: “Use finance-suite to validate this dated account mapping, retain unm
 3. Add the inner `finance-suite` folder there, with its `SKILL.md` and nine files under `references/`. Keep `finance-suite` identical to the name in the metadata. Uploading the archive or its version-named outer folder will not provide that required structure.
 4. Wait for upload or sync, select **Refresh**, and invoke **`@finance-suite`**. Enable automatic use if desired.
 
-This is one folder addition containing all 30 workflows. The main `SKILL.md` alone lacks their complete procedures. Preserve approved private additions before replacing an old folder; replace the previous reference set as a whole. Confirm recognition and supporting-file access in the actual account. [Requirements and exact Excel setup](COPILOT.md#3-copilot-in-excel)
+This is one folder addition containing all 32 workflows. The main `SKILL.md` alone lacks their complete procedures. Preserve approved private additions before replacing an old folder; replace the previous reference set as a whole. Confirm recognition and supporting-file access in the actual account. [Requirements and exact Excel setup](COPILOT.md#3-copilot-in-excel)
 
 ## Copilot Cowork
 

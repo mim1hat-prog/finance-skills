@@ -114,6 +114,7 @@ Create a model that another person can understand, update, and check. Preserve f
 3. Use the approved company template or provided design rules if accessible. Use clear neutral formatting when no approved style is supplied. Do not invent brand fonts, colors, logos, or corporate rules.
 4. Distinguish editable inputs from formulas with labels and, where useful, formatting. Add targeted input validation when supported and necessary. Do not lock a workbook, change permissions, or set passwords without a request.
 5. Use charts only when they clarify the decision. Tie charts to the model's real data, use honest axes and units, and state whether they reflect a single scenario or a comparison.
+6. Preserve a meaningful existing input/formula/link convention. A hardcoded source observation is not automatically an editable assumption, and a cross-sheet reference is not automatically an external link. Prefer explicit labels and restrained styling over imposing a trading-model color scheme. Give comparable totals, period headers and unit labels the same visual treatment.
 
 ### 4. Verify formulas and recalculation
 
@@ -123,6 +124,8 @@ Create a model that another person can understand, update, and check. Preserve f
 4. Recalculate using an available spreadsheet engine when the task requires evaluated results. A file-writing library can write a formula without evaluating it. Reading a cached value does not prove the formula was recalculated after the latest change.
 5. Distinguish **formula inspected**, **formula evaluated**, and **cached value observed**. If no calculation engine is available, state that the formulas were prepared but recalculation remains unverified, and provide the precise open/recalculate/check steps for the target spreadsheet application.
 6. Inspect the saved output when the host permits it: formulas remain formulas, expected sheets/ranges exist, required formatting is readable, and the file opens. Do not claim macros, external connections, charts, or an entire workbook were preserved unless checked. Avoid round-tripping a feature-rich workbook through a tool that cannot preserve its required features.
+
+Choose independent checks that match the model's purpose. A balance-sheet model needs assets versus liabilities plus equity; a cash model needs the cash-flow ending balance versus the balance-sheet cash balance; a workforce model needs approved population, capacity and personnel-cost controls. A formula scan alone does not establish any of those identities. Treat unexplained hardcodes, inconsistent neighboring formulas and shifted summation boundaries as candidates to investigate, not permission to rewrite valid business logic. For each material failed check, trace the first differing source or dependency and recheck the affected output after an authorized correction. Keep these checks in working context; do not create a Checks tab.
 
 Read back edited cells and representative unchanged formulas, identifiers and dependencies. If the same rule applies across layouts, test representative variations such as reordered columns, text identifiers, zero PC and missing PC. Distinguish stored formulas and cached values from recalculation observed in the host.
 

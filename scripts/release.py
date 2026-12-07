@@ -45,6 +45,7 @@ DIRECTORIES = {
     "release-notes": {".md"}, "requirements": {".txt", ".lock", ".toml"},
     "scripts": {".py", ".ps1", ".cmd", ".bat", ".sh", ".mjs", ".js", ".json"},
     "site": {".html", ".css", ".js", ".svg", ".json"}, "skills": {".md"},
+    "third_party": {".md", ".txt", ".json", ".yaml", ".yml", ".rst", ""},
     "tests": {".py", ".json", ".csv", ".txt", ".md", ".zip"},
 }
 EXCLUDED_PARTS = {

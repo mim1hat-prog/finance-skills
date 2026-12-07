@@ -1,47 +1,47 @@
 {
   "schemaVersion": 1,
   "kind": "excel-onedrive-folder-package",
-  "version": "1.9.1",
+  "version": "1.10.0",
   "edition": "copilot",
   "host": "Copilot in Excel",
   "skillName": "finance-suite",
   "folderName": "finance-suite",
-  "workflowCount": 30,
+  "workflowCount": 32,
   "registrationCount": 1,
   "nativeStatus": "not-validated",
   "installationMode": "extract-then-upload-folder",
   "instructions": "Extract the ZIP, then use Upload Folder to upload the inner finance-suite folder to the OneDrive skills location opened by Copilot in Excel. Keep SKILL.md and references together, select Refresh in Excel, then invoke @finance-suite. Do not upload this ZIP through a native skill ZIP-import screen.",
   "path": "packages/excel/finance-suite-onedrive.zip",
-  "bytes": 83360,
-  "sha256": "cb6003a571b3ac2b8a4cdb2ad99a79d64b8993d0561a6b80cb15f64706b25543",
+  "bytes": 91223,
+  "sha256": "281707d3d649dc9570dc81e0969e44605822bdc13f1a399b454738785c3696c5",
   "sourceSuitePath": "packages/suites/finance-suite-copilot.zip",
-  "sourceSuiteSha256": "9f97489c6f5f0b437cd8aac16b34614a75c16672286514e46f0d3356fdc8f715",
+  "sourceSuiteSha256": "b7f7a35ee0c69243d52138b86940290a135abb7dab5b195546d51c4330811c9e",
   "sourceExpandedPath": "editions/copilot-suite/finance-suite",
   "fileCount": 10,
   "files": [
     {
       "path": "finance-suite/SKILL.md",
       "sourcePath": "editions/copilot-suite/finance-suite/SKILL.md",
-      "bytes": 18546,
-      "sha256": "4ba6f7197722ffac7e3bed3c3f1b4660cf909de68d9e9f3597d5da98aba51744"
+      "bytes": 19690,
+      "sha256": "3c0d83f04bb291e82183646d6fc37eef2a99b8703247c5a26ce7ca9d29b67122"
     },
     {
       "path": "finance-suite/references/agent-setup.md",
       "sourcePath": "editions/copilot-suite/finance-suite/references/agent-setup.md",
-      "bytes": 4192,
-      "sha256": "1532d7450f52f17f9e7a0c1a6332b76673e6d40d516a0c55efa6776be25b5639"
+      "bytes": 4799,
+      "sha256": "59c3374d60ffa642d6dd17e3ba387f355094a131beed76b4987287c6a6fbb536"
     },
     {
       "path": "finance-suite/references/analysis.md",
       "sourcePath": "editions/copilot-suite/finance-suite/references/analysis.md",
-      "bytes": 34314,
-      "sha256": "ec420e07ff3b80276bed14ebee071beacdfb4d4fcfac602bbc4f8c3cf54acabf"
+      "bytes": 35438,
+      "sha256": "539d9b1223df794237111a69ece1f9c470f0e5a6449c967669a736fb4a09e16f"
     },
     {
       "path": "finance-suite/references/controls.md",
       "sourcePath": "editions/copilot-suite/finance-suite/references/controls.md",
-      "bytes": 28667,
-      "sha256": "8659567a652106c71922bb650a2cf1ed748e162ef4613feb82ff5f24c53efb64"
+      "bytes": 30276,
+      "sha256": "584e40402866a19d698ed828f88e4460ca1e41cb6f46604c80539cc80fbbd107"
     },
     {
       "path": "finance-suite/references/core.md",
@@ -52,8 +52,8 @@
     {
       "path": "finance-suite/references/design.md",
       "sourcePath": "editions/copilot-suite/finance-suite/references/design.md",
-      "bytes": 18242,
-      "sha256": "230d024c7f26cb47f2697bb289dcb570d75bfb0cf896070196a454150537cd64"
+      "bytes": 30932,
+      "sha256": "f61a62f9021d9978131384ca362c910eea42c5d60eac3fe48e24f1a7f30a8716"
     },
     {
       "path": "finance-suite/references/pipeline.md",
@@ -64,20 +64,20 @@
     {
       "path": "finance-suite/references/planning.md",
       "sourcePath": "editions/copilot-suite/finance-suite/references/planning.md",
-      "bytes": 35673,
-      "sha256": "e47e19629294587600c0a89bb98adede3bd5a5e61f8c3c42b6b6b463f271f780"
+      "bytes": 37295,
+      "sha256": "5e1efeaf8f762b23619196cc32b1d0ce9c2f6859cb2f1c87df927be78954c22f"
     },
     {
       "path": "finance-suite/references/reporting.md",
       "sourcePath": "editions/copilot-suite/finance-suite/references/reporting.md",
-      "bytes": 36254,
-      "sha256": "19b9b1f6d7db2ea409fc37e35532689242d6dd0ade6e9a7ea8a02c634e8f5e81"
+      "bytes": 38861,
+      "sha256": "d038693040f5cf4b16d8d69b8ad362714d16a5b00f9730ce0bf3a8d2108aa5e0"
     },
     {
       "path": "finance-suite/references/research.md",
       "sourcePath": "editions/copilot-suite/finance-suite/references/research.md",
-      "bytes": 19454,
-      "sha256": "cd3c84be6994f1ced43585fd649d571d9aef57f6601a562fb56fe29364242698"
+      "bytes": 21005,
+      "sha256": "ff0b41baa5eda8a8f04290cd0908251bbd4deaeb596cf2d0f42c72d55cca553c"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Repository coverage and public-data inventory
 
-Version **1.9.1** · release date **2026-11-27** · generated offline from the committed sources.
+Version **1.10.0** · release date **2026-12-07** · generated offline from the committed sources.
 
 These descriptive counts make implemented scope and remaining gaps visible. They do not measure model accuracy, task success or effectiveness in a work account.
 
@@ -14,11 +14,11 @@ The denominator is the complete canonical skill catalogue, including the Excel a
 
 | Measurement | Numerator / denominator | Definition |
 | --- | --- | --- |
-| Declared workflow contracts | 30 / 30 (100%) | Skills with structured inputs, outputs and execution conditions |
-| Active source mappings | 30 / 30 (100%) | Skills linked to an active registry source with a matching stated use |
-| Declared package-test links | 30 / 30 (100%) | Skills naming at least one resolvable local package test |
-| Declared workflow-test links | 12 / 30 (40%) | Skills naming at least one resolvable local workflow test; full task coverage is not implied |
-| Native execution evidence | 0 / 30 (0%) | Skills with an accepted native-account validation record; currently none is supported by the public contract |
+| Declared workflow contracts | 32 / 32 (100%) | Skills with structured inputs, outputs and execution conditions |
+| Active source mappings | 32 / 32 (100%) | Skills linked to an active registry source with a matching stated use |
+| Declared package-test links | 32 / 32 (100%) | Skills naming at least one resolvable local package test |
+| Declared workflow-test links | 13 / 32 (40.6%) | Skills naming at least one resolvable local workflow test; full task coverage is not implied |
+| Native execution evidence | 0 / 32 (0%) | Skills with an accepted native-account validation record; currently none is supported by the public contract |
 
 ### Scope by task category
 
@@ -30,21 +30,21 @@ Categories are the project's editorial grouping, not an external financial taxon
 | Analysis | 4 |
 | Controls | 5 |
 | Core | 2 |
-| Design | 3 |
+| Design | 4 |
 | Pipeline | 2 |
 | Planning | 5 |
-| Reporting | 5 |
+| Reporting | 6 |
 | Research | 3 |
 
 ### Explicit gaps
 
-Skills without a declared workflow-test link: `business-document`, `cash-working-capital`, `corporate-style`, `design-review`, `document-extraction`, `evidence-research`, `interactive-visualization`, `management-presentation`, `power-bi-analysis`, `process-diagram`, `project-context`, `reproducible-analysis`, `scenario-planning`, `sharepoint-evidence`, `spreadsheet-design`, `spreadsheet-modeling`, `video-storyboard`, `work-tool-routing`.
+Skills without a declared workflow-test link: `business-document`, `cash-working-capital`, `corporate-style`, `design-review`, `document-extraction`, `evidence-research`, `interactive-visualization`, `management-presentation`, `power-bi-analysis`, `presentation-design`, `process-diagram`, `project-context`, `reproducible-analysis`, `scenario-planning`, `sharepoint-evidence`, `spreadsheet-modeling`, `video-storyboard`, `work-tool-routing`, `writing-quality`.
 
 All host workflows still require a representative check in the actual approved Copilot/Gemini account. Local package and helper checks cannot establish host activation, tool access or answer quality.
 
 ## Research and tool inventory
 
-The registry has **99 records: 98 active and 1 candidate**. Candidates are excluded from active skill support. Active records can be standards, provider documentation, software references or project design decisions; this total is not a count of peer-reviewed experiments.
+The registry has **104 records: 103 active and 1 candidate**. Candidates are excluded from active skill support. Active records can be standards, provider documentation, software references or project design decisions; this total is not a count of peer-reviewed experiments.
 
 Active empirical-research sources: 6; excluded empirical candidates: 1. Source mappings describe stated uses, not measured model efficacy.
 
@@ -55,7 +55,7 @@ Each registry record has one declared source type. Counts cover active records o
 | Source type | Active records |
 | --- | ---: |
 | Provider documentation | 42 |
-| Software references | 24 |
+| Software references | 29 |
 | Standards | 9 |
 | Empirical research | 6 |
 | Data licences | 5 |
@@ -72,15 +72,15 @@ These status counts include both active records and candidates.
 | carried-forward | 16 |
 | needs-review | 1 |
 | reviewed | 40 |
-| reviewed-with-limitations | 42 |
+| reviewed-with-limitations | 47 |
 
-The tool catalogue contains **30 capabilities/products**. Availability labels remain separate from installation or integration evidence.
+The tool catalogue contains **31 capabilities/products**. Availability labels remain separate from installation or integration evidence.
 
 | Tool availability label | Entries |
 | --- | ---: |
 | capability-only | 7 |
 | confirm-at-work | 9 |
-| local-implementation | 2 |
+| local-implementation | 3 |
 | optional-evaluation | 5 |
 | partial-user-reported | 2 |
 | user-reported | 5 |

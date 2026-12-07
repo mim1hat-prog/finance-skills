@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "anthropic-financial-services",
+  "repository": "anthropics/financial-services",
+  "commit": "18162e3e891fc005e5e44523e392e73a1a202da8",
+  "reviewedOn": "2026-12-07",
+  "mode": "reference-only",
+  "sourceUrl": "https://github.com/anthropics/financial-services/tree/18162e3e891fc005e5e44523e392e73a1a202da8",
+  "license": {
+    "spdx": "Apache-2.0",
+    "path": "source/LICENSE",
+    "observation": "Apache-2.0 root license covers these selected files. No applicable NOTICE file was present in the inspected tree. Separately licensed partner-built content and the skill-creator subtree are excluded."
+  },
+  "files": [
+    {
+      "originalPath": "LICENSE",
+      "localPath": "source/LICENSE",
+      "sourceUrl": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/LICENSE",
+      "gitBlobSha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358
+    },
+    {
+      "originalPath": "plugins/vertical-plugins/financial-analysis/skills/audit-xls/SKILL.md",
+      "localPath": "source/plugins/vertical-plugins/financial-analysis/skills/audit-xls/SKILL.md",
+      "sourceUrl": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/plugins/vertical-plugins/financial-analysis/skills/audit-xls/SKILL.md",
+      "gitBlobSha": "a2cae1d11c5e6704b95623a0ffeec8863ef1b8c2",
+      "sha256": "df771f6b90fc3b3d4996d5e8682ab00d4fa6f55beef308ea764b0f7a2a1c38e2",
+      "bytes": 6347
+    },
+    {
+      "originalPath": "plugins/agent-plugins/month-end-closer/skills/accrual-schedule/SKILL.md",
+      "localPath": "source/plugins/agent-plugins/month-end-closer/skills/accrual-schedule/SKILL.md",
+      "sourceUrl": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/plugins/agent-plugins/month-end-closer/skills/accrual-schedule/SKILL.md",
+      "gitBlobSha": "c3e4f50d98906c189b685836e6605b0df33517fe",
+      "sha256": "10974031f91be9048fa6ee7504a41a240322de7b618850b39ba0f68cc0f227ba",
+      "bytes": 1702
+    },
+    {
+      "originalPath": "plugins/agent-plugins/month-end-closer/skills/roll-forward/SKILL.md",
+      "localPath": "source/plugins/agent-plugins/month-end-closer/skills/roll-forward/SKILL.md",
+      "sourceUrl": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/plugins/agent-plugins/month-end-closer/skills/roll-forward/SKILL.md",
+      "gitBlobSha": "875b170bb1f7f257fed2af25684cdfa4964ff4d1",
+      "sha256": "2d777fd303f933dfb4c15a2140c49eb490f6084dc889cc3e4b95ba2541c224c1",
+      "bytes": 1412
+    },
+    {
+      "originalPath": "plugins/agent-plugins/month-end-closer/skills/variance-commentary/SKILL.md",
+      "localPath": "source/plugins/agent-plugins/month-end-closer/skills/variance-commentary/SKILL.md",
+      "sourceUrl": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/plugins/agent-plugins/month-end-closer/skills/variance-commentary/SKILL.md",
+      "gitBlobSha": "6a66c19d436bbf56ca3b6e3988378bccaa800751",
+      "sha256": "11624574b72c05756f62cb4a2d4888a2511d661ce58b1bf980577e03d9d36ea8",
+      "bytes": 1560
+    }
+  ],
+  "limitations": [
+    "Original upstream instructions are passive reference material, not active Copilot or Gemini skills.",
+    "Some original procedures assume unavailable internal-gl or Office tools, create audit tables, or suggest generic materiality thresholds; the canonical adaptations preserve approved sources, supplied policy and the no-unsolicited-audit-output rule.",
+    "Reference copies do not establish native execution, recalculation, model correctness or accounting-policy approval."
+  ],
+  "exclusions": [
+    {
+      "path": "plugins/partner-built/",
+      "reason": "Separate partner terms, data services and account dependencies were outside this integration."
+    },
+    {
+      "path": "claude-for-msft-365-install/",
+      "reason": "Tenant administration, add-in setup and credential workflows are not authorized by copying method references."
+    },
+    {
+      "path": "plugins/vertical-plugins/financial-analysis/skills/xlsx-author/",
+      "reason": "Its headless workflow creates new Inputs/Checks tabs and assumes openpyxl; those defaults conflict with existing-workbook preservation."
+    },
+    {
+      "path": "scripts/",
+      "reason": "Upstream deployment, orchestration and validation executables are not needed for passive method references."
+    }
+  ],
+  "adaptations": {
+    "spreadsheet-modeling": [
+      "Scoped formula inspection and model-specific independent tie-outs; preserve existing financial color conventions."
+    ],
+    "forecast-variance": [
+      "Evidence-backed driver commentary using approved thresholds rather than generic defaults."
+    ],
+    "close-controls": [
+      "Policy-based accrual basis, complete signed roll-forward and unresolved residual handling."
+    ]
+  }
+}

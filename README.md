@@ -4,11 +4,11 @@
 
 [![Copilot edition](https://img.shields.io/badge/Copilot-edition-31573F?style=flat)](docs/COPILOT.md) [![Gemini edition](https://img.shields.io/badge/Gemini-edition-31573F?style=flat)](docs/GEMINI.md) [![License MIT](https://img.shields.io/badge/license-MIT-4C5054?style=flat)](LICENSE)
 
-**30 repeatable workflows for Excel reconciliation, FP&A, forecasting, financial controlling and management reporting.** Import a complete suite or individual skills, with optional Python and Power BI tools for Windows.
+**32 repeatable workflows for Excel reconciliation, FP&A, forecasting, financial controlling and management reporting.** Import a complete suite or individual skills, with optional Python and Power BI tools for Windows.
 
-[**Excel / OneDrive — all workflows, one folder**](https://github.com/mim1hat-prog/finance-skills/raw/refs/heads/main/releases/v1.9.1/finance-skills-v1.9.1-excel-onedrive.zip) · [**Copilot Chat — suite ZIP**](https://github.com/mim1hat-prog/finance-skills/raw/refs/heads/main/releases/v1.9.1/finance-skills-v1.9.1-copilot-suite.zip) · [**Gemini — suite ZIP**](https://github.com/mim1hat-prog/finance-skills/raw/refs/heads/main/releases/v1.9.1/finance-skills-v1.9.1-gemini-suite.zip)
+[**Excel / OneDrive — all workflows, one folder**](https://github.com/mim1hat-prog/finance-skills/raw/refs/heads/main/releases/v1.10.0/finance-skills-v1.10.0-excel-onedrive.zip) · [**Copilot Chat — suite ZIP**](https://github.com/mim1hat-prog/finance-skills/raw/refs/heads/main/releases/v1.10.0/finance-skills-v1.10.0-copilot-suite.zip) · [**Gemini — suite ZIP**](https://github.com/mim1hat-prog/finance-skills/raw/refs/heads/main/releases/v1.10.0/finance-skills-v1.10.0-gemini-suite.zip)
 
-Each suite packages **one `finance-suite` skill with all 30 workflows in nine reference files**. For Excel, extract the download and add its inner `finance-suite` folder to the OneDrive skills folder opened by Excel. [Setup by host](docs/SINGLE-IMPORT.md) · [Markdown for pasting only](https://github.com/mim1hat-prog/finance-skills/raw/refs/heads/main/releases/v1.9.1/finance-skills-v1.9.1-markdown.zip) · [Full project](https://github.com/mim1hat-prog/finance-skills/raw/refs/heads/main/releases/v1.9.1/finance-skills-v1.9.1-full.zip)
+Each suite packages **one `finance-suite` skill with all 32 workflows in nine reference files**. For Excel, extract the download and add its inner `finance-suite` folder to the OneDrive skills folder opened by Excel. [Setup by host](docs/SINGLE-IMPORT.md) · [Markdown for pasting only](https://github.com/mim1hat-prog/finance-skills/raw/refs/heads/main/releases/v1.10.0/finance-skills-v1.10.0-markdown.zip) · [Full project](https://github.com/mim1hat-prog/finance-skills/raw/refs/heads/main/releases/v1.10.0/finance-skills-v1.10.0-full.zip)
 
 [Quick start](#quick-start) · [Coverage](#coverage-at-a-glance) · [All skills](SKILLS.md) · [Downloads](#downloads) · [Copilot setup](docs/COPILOT.md) · [Gemini setup](docs/GEMINI.md) · [Help](SUPPORT.md)
 
@@ -17,11 +17,11 @@ Each suite packages **one `finance-suite` skill with all 30 workflows in nine re
 <!-- project-coverage-summary:start -->
 [![Descriptive coverage of skill evidence and public benchmark data, showing numerators, denominators and retained observation dates](assets/coverage.svg)](metrics/README.md)
 
-**30 skills** · **12/30** with workflow-test links · **0/30** with native execution evidence · **11/17** configured benchmark series with observations.
+**32 skills** · **13/32** with workflow-test links · **0/32** with native execution evidence · **11/17** configured benchmark series with observations.
 
 Active empirical-research sources: 6; excluded empirical candidates: 1. Source mappings describe stated uses, not measured model efficacy.
 
-Repository measurements: **v1.9.1**, release **2026-11-27**. The release date is not a provider retrieval date.
+Repository measurements: **v1.10.0**, release **2026-12-07**. The release date is not a provider retrieval date.
 
 - **`ecb-exr-api` (daily):** latest retained observation period per series **2026-11-24**; retrieval timestamp (UTC) **2026-11-25T03:07:56.456028Z**.
 - **`worldbank-pink-sheet` (monthly):** latest retained observation period per series **2026-10**; retrieval timestamp (UTC) **2026-11-25T03:07:50.858358Z**.
@@ -35,7 +35,7 @@ Generated from the canonical catalogue, research mappings, declared tests and re
 
 ## Quick start
 
-1. **Choose [Excel / OneDrive](https://github.com/mim1hat-prog/finance-skills/raw/refs/heads/main/releases/v1.9.1/finance-skills-v1.9.1-excel-onedrive.zip), [Copilot Chat](https://github.com/mim1hat-prog/finance-skills/raw/refs/heads/main/releases/v1.9.1/finance-skills-v1.9.1-copilot-suite.zip) or [Gemini](https://github.com/mim1hat-prog/finance-skills/raw/refs/heads/main/releases/v1.9.1/finance-skills-v1.9.1-gemini-suite.zip).**
+1. **Choose [Excel / OneDrive](https://github.com/mim1hat-prog/finance-skills/raw/refs/heads/main/releases/v1.10.0/finance-skills-v1.10.0-excel-onedrive.zip), [Copilot Chat](https://github.com/mim1hat-prog/finance-skills/raw/refs/heads/main/releases/v1.10.0/finance-skills-v1.10.0-copilot-suite.zip) or [Gemini](https://github.com/mim1hat-prog/finance-skills/raw/refs/heads/main/releases/v1.10.0/finance-skills-v1.10.0-gemini-suite.zip).**
 2. **Excel:** extract, upload the inner `finance-suite` folder into Excel's OneDrive skills location, then Refresh. **Chat/Gemini:** upload the complete suite ZIP through the supported Skills screen. Select or mention `finance-suite` for the first task. [Exact setup steps](docs/SINGLE-IMPORT.md)
 3. **Run the [invented reconciliation example](examples/QUICKSTART.md).** The CSVs reconcile from 350.30 to 365.35: a 15.05 difference with two unmatched records. Verify that the host reads the selected workflow reference and obtains the expected result.
 
@@ -45,24 +45,30 @@ For a focused installation, choose an [individual Copilot](packages/copilot) or 
 
 The quality-first defaults prioritize relevant enterprise evidence, independent checks, verified changes and enough detail for the decision. They preserve workbook logic and keep routine validation in working context. [Quality-first defaults and host boundaries](docs/QUALITY-FIRST.md)
 
+## Excel layout and source integration
+
+The spreadsheet workflow now coordinates related tables across the whole affected worksheet before changing styles. A local read-only checker tests declared table edges, metric columns, row heights and spacing. [Layout workflow and command](docs/WORKBOOK-LAYOUT.md).
+
+Selected material from **awesome-design-md, ProXLSX, Anthropic financial-services, Awesome-finance-skills and himself65/finance-skills** is copied with licenses and immutable provenance, then adapted into the existing workflows. [What was integrated](docs/SOURCE-INTEGRATION.md). Native packages contain the adapted instructions; original references remain separate in the full project.
+
 ## Downloads
 
-**Current package: v1.9.1.**
+**Current package: v1.10.0.**
 
 | Package | What you receive | Download |
 | --- | --- | --- |
-| **Excel / OneDrive** | A correctly named `finance-suite` folder with all 30 workflows; extract and upload the folder | [Excel folder ZIP](https://github.com/mim1hat-prog/finance-skills/raw/refs/heads/main/releases/v1.9.1/finance-skills-v1.9.1-excel-onedrive.zip) |
-| **Copilot complete suite** | All 30 workflows in one native skill package | [Copilot suite ZIP](https://github.com/mim1hat-prog/finance-skills/raw/refs/heads/main/releases/v1.9.1/finance-skills-v1.9.1-copilot-suite.zip) |
-| **Gemini complete suite** | All 30 workflows with Gemini host instructions | [Gemini suite ZIP](https://github.com/mim1hat-prog/finance-skills/raw/refs/heads/main/releases/v1.9.1/finance-skills-v1.9.1-gemini-suite.zip) |
-| **Markdown only** | 62 `.md` files: 30 Copilot skills, 30 Gemini skills, Excel agent instructions and a start guide | [Markdown ZIP](https://github.com/mim1hat-prog/finance-skills/raw/refs/heads/main/releases/v1.9.1/finance-skills-v1.9.1-markdown.zip) |
-| **Copilot** | 30 individual skill ZIPs, matching folders and Excel agent instructions | [Copilot ZIP](https://github.com/mim1hat-prog/finance-skills/raw/refs/heads/main/releases/v1.9.1/finance-skills-v1.9.1-copilot.zip) |
-| **Gemini** | 30 individual skill ZIPs, matching folders, Gem-ready text and Excel agent instructions | [Gemini ZIP](https://github.com/mim1hat-prog/finance-skills/raw/refs/heads/main/releases/v1.9.1/finance-skills-v1.9.1-gemini.zip) |
-| **All skills** | Both editions, 60 individual ZIPs, folders, Gem-ready text and Excel agent instructions | [All-skills ZIP](https://github.com/mim1hat-prog/finance-skills/raw/refs/heads/main/releases/v1.9.1/finance-skills-v1.9.1-all.zip) |
-| **Full release** | All skills plus project sources, guides, public benchmark components, Python tools, tests and the visual catalogue | [Full ZIP](https://github.com/mim1hat-prog/finance-skills/raw/refs/heads/main/releases/v1.9.1/finance-skills-v1.9.1-full.zip) |
+| **Excel / OneDrive** | A correctly named `finance-suite` folder with all 32 workflows; extract and upload the folder | [Excel folder ZIP](https://github.com/mim1hat-prog/finance-skills/raw/refs/heads/main/releases/v1.10.0/finance-skills-v1.10.0-excel-onedrive.zip) |
+| **Copilot complete suite** | All 32 workflows in one native skill package | [Copilot suite ZIP](https://github.com/mim1hat-prog/finance-skills/raw/refs/heads/main/releases/v1.10.0/finance-skills-v1.10.0-copilot-suite.zip) |
+| **Gemini complete suite** | All 32 workflows with Gemini host instructions | [Gemini suite ZIP](https://github.com/mim1hat-prog/finance-skills/raw/refs/heads/main/releases/v1.10.0/finance-skills-v1.10.0-gemini-suite.zip) |
+| **Markdown only** | 66 `.md` files: 32 Copilot skills, 32 Gemini skills, Excel agent instructions and a start guide | [Markdown ZIP](https://github.com/mim1hat-prog/finance-skills/raw/refs/heads/main/releases/v1.10.0/finance-skills-v1.10.0-markdown.zip) |
+| **Copilot** | 32 individual skill ZIPs, matching folders and Excel agent instructions | [Copilot ZIP](https://github.com/mim1hat-prog/finance-skills/raw/refs/heads/main/releases/v1.10.0/finance-skills-v1.10.0-copilot.zip) |
+| **Gemini** | 32 individual skill ZIPs, matching folders, Gem-ready text and Excel agent instructions | [Gemini ZIP](https://github.com/mim1hat-prog/finance-skills/raw/refs/heads/main/releases/v1.10.0/finance-skills-v1.10.0-gemini.zip) |
+| **All skills** | Both editions, 64 individual ZIPs, folders, Gem-ready text and Excel agent instructions | [All-skills ZIP](https://github.com/mim1hat-prog/finance-skills/raw/refs/heads/main/releases/v1.10.0/finance-skills-v1.10.0-all.zip) |
+| **Full release** | All skills plus project sources, guides, public benchmark components, Python tools, tests and the visual catalogue | [Full ZIP](https://github.com/mim1hat-prog/finance-skills/raw/refs/heads/main/releases/v1.10.0/finance-skills-v1.10.0-full.zip) |
 
 **Excel / OneDrive:** extract and upload the inner matching-name folder. **Chat/Gemini suite ZIPs:** upload unchanged through the supported Skills screen. **Other bundles:** extract first, then choose a native package or copy-only Markdown file. Markdown omits native metadata and is for pasting. [Package formats and replacement](docs/SINGLE-IMPORT.md)
 
-[Release notes and SHA-256 checksums](https://github.com/mim1hat-prog/finance-skills/blob/main/releases/v1.9.1/README.md) · [All releases](releases/README.md) · [Versioning and verification](docs/RELEASES.md)
+[Release notes and SHA-256 checksums](https://github.com/mim1hat-prog/finance-skills/blob/main/releases/v1.10.0/README.md) · [All releases](releases/README.md) · [Versioning and verification](docs/RELEASES.md)
 
 ## Find a workflow
 
@@ -72,10 +78,11 @@ The quality-first defaults prioritize relevant enterprise evidence, independent 
 | Actuals and mappings | Power Query ETL, account mapping, SharePoint evidence | Traceable sources, repeatable refresh and unresolved mappings retained |
 | Month-end close | Close controls, spreadsheet modeling, business document | Opening-to-closing checks, material exceptions and proposed adjustments |
 | Cash and planning | Cash and working capital, scenario planning | Comparable KPIs and explicit assumption-based scenarios |
+| Misaligned Excel tables | Spreadsheet design, corporate style | Shared table boundaries and metric columns, preserved formulas, explicit visual verification limits |
 | Management reporting | Power BI analysis, management presentation, corporate style | Measures and slides tied to source totals and the approved template |
 | Research and communication | Evidence research, document extraction, process diagram | Primary-source findings, checked extraction and readable process maps |
 
-[**Browse all 30 skills**](SKILLS.md) · [Exact inputs, outputs and acceptance criteria](docs/SKILL-CONTRACTS.md) · [Tool list and availability](TOOLS.md)
+[**Browse all 32 skills**](SKILLS.md) · [Exact inputs, outputs and acceptance criteria](docs/SKILL-CONTRACTS.md) · [Tool list and availability](TOOLS.md)
 
 > Use finance-suite's workforce-reconciliation workflow on the two attached monthly files. Reconcile HC and PC, separate hires and leavers from transfers, and identify unmapped cost centres and material unresolved differences.
 

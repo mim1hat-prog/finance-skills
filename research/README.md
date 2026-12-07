@@ -78,7 +78,7 @@ The research maintainer reviews publisher notices, editions and licence terms. R
 | [`openbb-community-entrypoints`](#openbb-community-entrypoints) | software-reference | reviewed-with-limitations | Implementation / registry |
 | [`pal`](#pal) | empirical-research | reviewed-with-limitations | `excel-agent-core` |
 | [`power-bi-copilot-overview`](#power-bi-copilot-overview) | provider-documentation | reviewed-with-limitations | Implementation / registry |
-| [`project-finance-design`](#project-finance-design) | project-design | reviewed | `close-controls`, `connected-reporting`, `evidence-research`, `excel-agent-core`, `fx-allocation-preflight`, `provision-reconciliation`, `workforce-reconciliation` |
+| [`project-finance-design`](#project-finance-design) | project-design | reviewed | `close-controls`, `connected-reporting`, `evidence-research`, `excel-agent-core`, `fx-allocation-preflight`, `provision-reconciliation`, `workforce-reconciliation`, `writing-quality` |
 | [`reasoning-self-correction-limits`](#reasoning-self-correction-limits) | empirical-research | reviewed-with-limitations | `excel-agent-core` |
 | [`rfc9457`](#rfc9457) | normative-standard | reviewed | Implementation / registry |
 | [`schema-software-source-code`](#schema-software-source-code) | metadata-guidance | reviewed-with-limitations | Implementation / registry |
@@ -96,18 +96,23 @@ The research maintainer reviews publisher notices, editions and licence terms. R
 | [`tool-power-query`](#tool-power-query) | provider-documentation | reviewed | `excel-data-coverage`, `power-query-etl` |
 | [`tool-sap-analysis`](#tool-sap-analysis) | provider-documentation | reviewed-with-limitations | `connected-reporting` |
 | [`upstream-addy-agent-skills`](#upstream-addy-agent-skills) | software-reference | carried-forward | `account-mapping`, `business-document`, `project-context` |
+| [`upstream-anthropic-financial-services`](#upstream-anthropic-financial-services) | software-reference | reviewed-with-limitations | `close-controls`, `forecast-variance`, `spreadsheet-modeling` |
 | [`upstream-anthropic-skills`](#upstream-anthropic-skills) | software-reference | carried-forward | `business-document`, `cash-working-capital`, `excel-data-coverage`, `management-presentation`, `scenario-planning`, `spreadsheet-modeling` |
+| [`upstream-awesome-design-md`](#upstream-awesome-design-md) | software-reference | reviewed-with-limitations | `corporate-style`, `design-review`, `spreadsheet-design` |
+| [`upstream-awesome-finance-skills`](#upstream-awesome-finance-skills) | software-reference | reviewed-with-limitations | `evidence-research`, `scenario-planning` |
 | [`upstream-claude-mem`](#upstream-claude-mem) | software-reference | carried-forward | `project-context` |
 | [`upstream-d3-viz`](#upstream-d3-viz) | software-reference | carried-forward | `interactive-visualization` |
 | [`upstream-diagram-design`](#upstream-diagram-design) | software-reference | carried-forward | `process-diagram` |
 | [`upstream-dot-brand-kit`](#upstream-dot-brand-kit) | software-reference | carried-forward | Implementation / registry |
 | [`upstream-duckdb-skills`](#upstream-duckdb-skills) | software-reference | carried-forward | `account-mapping`, `analytical-sql`, `power-query-etl` |
 | [`upstream-ecc`](#upstream-ecc) | software-reference | carried-forward | `evidence-research` |
-| [`upstream-hallmark`](#upstream-hallmark) | software-reference | carried-forward | `corporate-style`, `design-review` |
+| [`upstream-finance-skills-himself65`](#upstream-finance-skills-himself65) | software-reference | reviewed-with-limitations | `benchmark-lookup`, `forecast-variance` |
+| [`upstream-hallmark`](#upstream-hallmark) | software-reference | carried-forward | `corporate-style`, `design-review`, `presentation-design` |
 | [`upstream-hyperframes`](#upstream-hyperframes) | software-reference | carried-forward | `video-storyboard` |
 | [`upstream-impeccable`](#upstream-impeccable) | software-reference | carried-forward | `design-review` |
 | [`upstream-markitdown`](#upstream-markitdown) | software-reference | carried-forward | `document-extraction` |
 | [`upstream-mattpocock-skills`](#upstream-mattpocock-skills) | software-reference | carried-forward | `project-context` |
+| [`upstream-proxlsx-skill`](#upstream-proxlsx-skill) | software-reference | reviewed-with-limitations | `corporate-style`, `spreadsheet-design` |
 | [`upstream-scientific-skills`](#upstream-scientific-skills) | software-reference | carried-forward | `forecast-variance`, `reproducible-analysis`, `scenario-planning`, `workforce-reconciliation` |
 | [`upstream-superpowers`](#upstream-superpowers) | software-reference | carried-forward | `close-controls`, `excel-data-coverage`, `work-tool-routing` |
 | [`upstream-valyu`](#upstream-valyu) | software-reference | carried-forward | `evidence-research`, `sharepoint-evidence` |
@@ -770,7 +775,7 @@ Only bibliographic metadata, a public link and an original limited summary are i
 
 Finance skills; Finance skills. Year: 2026. Edition: Local design standard.
 
-Type: `project-design`. Review: `reviewed-with-limitations`. Accessed: 2026-11-27; last reviewed: 2026-11-27. Maintainer: Research and data maintainer.
+Type: `project-design`. Review: `reviewed-with-limitations`. Accessed: 2026-11-27; last reviewed: 2026-12-07. Maintainer: Research and data maintainer.
 
 Primary material or author version reviewed for the stated use. No correction or retraction notice was visible in the reviewed record.
 
@@ -782,8 +787,9 @@ No source text, code, weights, workbook or data is bundled.
 
 - **Use:** Apply approved templates, restrained hierarchy and numeric presentation within scoped ranges.
   **Supporting section:** Spreadsheet design and verification
-  **Limits:** Local workflow guidance without an empirical effect claim.
-  **Paths:** [`skills/spreadsheet-design/SKILL.md`](../skills/spreadsheet-design/SKILL.md)
+  **Limits:** Original layout contract and read-only OOXML checks. Saved geometry is not rendered measurement, native editing, formula recalculation or an aesthetic score.
+  **Paths:** [`skills/spreadsheet-design/SKILL.md`](../skills/spreadsheet-design/SKILL.md), [`scripts/workbook_layout.py`](../scripts/workbook_layout.py), [`examples/layout-contract.json`](../examples/layout-contract.json), [`docs/WORKBOOK-LAYOUT.md`](../docs/WORKBOOK-LAYOUT.md)
+  **Tests:** `tests/test_workbook_layout.py::LayoutChecks.test_shifted_table_and_comparable_metric_columns_fail`, `tests/test_workbook_layout.py::LayoutChecks.test_one_global_column_grid_applies_to_both_stacked_tables`, `tests/test_workbook_layout.py::LayoutChecks.test_aligned_tables_pass_saved_geometry_and_preserve_all_bytes`
 
 ## fpp-tscv
 
@@ -1440,7 +1446,7 @@ No source text, code, weights, workbook or data is bundled.
 
 Finance Skills maintainers; Finance Skills maintainers. Year: 2026. Edition: Repository product decisions, versioned with release.
 
-Type: `project-design`. Review: `reviewed`. Accessed: 2026-11-25; last reviewed: 2026-11-25. Maintainer: Research and data maintainer.
+Type: `project-design`. Review: `reviewed`. Accessed: 2026-11-25; last reviewed: 2026-12-07. Maintainer: Research and data maintainer.
 
 A local design choice is linked to its actual implementation. No employer documents, identifiers, mappings or real cases were used as examples.
 
@@ -1467,6 +1473,10 @@ Original project decisions are distinguished from external evidence; this softwa
   **Supporting section:** Bounded diligence, evidence sufficiency and independent verification
   **Limits:** These are original operating instructions. They cannot guarantee exhaustive retrieval, increase host context or runtime limits, override permissions, or justify repeated identical failed requests.
   **Paths:** [`skills/excel-agent-core/SKILL.md`](../skills/excel-agent-core/SKILL.md), [`skills/evidence-research/SKILL.md`](../skills/evidence-research/SKILL.md), [`adapters/workflow-controls.md`](../adapters/workflow-controls.md), [`docs/RESEARCH-POLICY.md`](../docs/RESEARCH-POLICY.md)
+- **Use:** Preserve numerical meaning, qualifications, multilingual text and source locators while removing filler.
+  **Supporting section:** Source-faithful business prose
+  **Limits:** Original editing policy, not a validated AI-authorship detector or measured native-host outcome.
+  **Paths:** [`skills/writing-quality/SKILL.md`](../skills/writing-quality/SKILL.md)
 
 ## reasoning-self-correction-limits
 
@@ -1832,6 +1842,28 @@ Existing pinned-source licence observation: MIT (previous pinned inspection, unc
   **Limits:** No separate documentation system or unsolicited workbook audit sheet is created; the source does not establish employer policy.
   **Paths:** [`skills/business-document/SKILL.md`](../skills/business-document/SKILL.md), [`skills/project-context/SKILL.md`](../skills/project-context/SKILL.md), [`skills/account-mapping/SKILL.md`](../skills/account-mapping/SKILL.md), [`upstream.lock.json`](../upstream.lock.json)
 
+## upstream-anthropic-financial-services
+
+**[anthropics/financial-services — selected source integration](https://github.com/anthropics/financial-services/tree/18162e3e891fc005e5e44523e392e73a1a202da8)**
+
+anthropics; anthropics. Year: living documentation. Edition: Commit 18162e3e891fc005e5e44523e392e73a1a202da8.
+
+Type: `software-reference`. Review: `reviewed-with-limitations`. Accessed: 2026-12-07; last reviewed: 2026-12-07. Maintainer: Finance Skills maintainer.
+
+Selected primary files, root license and repository tree inspected through GitHub. Retained original bytes verified by Git blob and SHA-256; scope and exclusions recorded in third_party/anthropic-financial-services/provenance.json.
+
+Rights: [Apache-2.0 for the selected copied files](https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/LICENSE); checked 2026-12-07. Raw redistribution: `allowed-with-conditions`; derived redistribution: `allowed-with-conditions`.
+
+Attribution: anthropics/financial-services; original copyright and license text retained.
+
+Apache-2.0 root license covers these selected files. No applicable NOTICE file was present in the inspected tree. Separately licensed partner-built content and the skill-creator subtree are excluded. This decision covers the listed subset, not unreviewed files or source data.
+
+- **Use:** Use purpose-specific model checks, source-traced close differences, accrual/roll-forward discipline and factual variance commentary.
+  **Supporting section:** Selected original documents and independently adapted finance procedures
+  **Limits:** Do not import automatic audit sheets, fixed tolerances, two-decimal storage, unavailable internal tools or partner data integrations.
+  **Paths:** [`skills/spreadsheet-modeling/SKILL.md`](../skills/spreadsheet-modeling/SKILL.md), [`skills/forecast-variance/SKILL.md`](../skills/forecast-variance/SKILL.md), [`skills/close-controls/SKILL.md`](../skills/close-controls/SKILL.md), [`third_party/anthropic-financial-services/provenance.json`](../third_party/anthropic-financial-services/provenance.json), [`third_party/anthropic-financial-services/source/LICENSE`](../third_party/anthropic-financial-services/source/LICENSE), [`third_party/anthropic-financial-services/source/plugins/vertical-plugins/financial-analysis/skills/audit-xls/SKILL.md`](../third_party/anthropic-financial-services/source/plugins/vertical-plugins/financial-analysis/skills/audit-xls/SKILL.md), [`third_party/anthropic-financial-services/source/plugins/agent-plugins/month-end-closer/skills/accrual-schedule/SKILL.md`](../third_party/anthropic-financial-services/source/plugins/agent-plugins/month-end-closer/skills/accrual-schedule/SKILL.md), [`third_party/anthropic-financial-services/source/plugins/agent-plugins/month-end-closer/skills/roll-forward/SKILL.md`](../third_party/anthropic-financial-services/source/plugins/agent-plugins/month-end-closer/skills/roll-forward/SKILL.md), [`third_party/anthropic-financial-services/source/plugins/agent-plugins/month-end-closer/skills/variance-commentary/SKILL.md`](../third_party/anthropic-financial-services/source/plugins/agent-plugins/month-end-closer/skills/variance-commentary/SKILL.md)
+  **Tests:** `tests/test_third_party.py::PassiveSourceTests.test_repository_snapshots_match_upstream_receipts`
+
 ## upstream-anthropic-skills
 
 **[anthropics/skills — pinned source review](https://github.com/anthropics/skills/tree/e4bb5d960d87126ff3b3a8af1a104b7db67560ba)**
@@ -1852,6 +1884,50 @@ Existing pinned-source licence observation: Apache-2.0 for inspected xlsx/docx/p
   **Supporting section:** skills/xlsx/SKILL.md
   **Limits:** Original portable procedures are provided; upstream spreadsheet/document runtimes and recalculation dependencies are not installed by importing a skill.
   **Paths:** [`skills/excel-data-coverage/SKILL.md`](../skills/excel-data-coverage/SKILL.md), [`skills/spreadsheet-modeling/SKILL.md`](../skills/spreadsheet-modeling/SKILL.md), [`skills/management-presentation/SKILL.md`](../skills/management-presentation/SKILL.md), [`skills/business-document/SKILL.md`](../skills/business-document/SKILL.md), [`skills/cash-working-capital/SKILL.md`](../skills/cash-working-capital/SKILL.md), [`skills/scenario-planning/SKILL.md`](../skills/scenario-planning/SKILL.md), [`upstream.lock.json`](../upstream.lock.json)
+
+## upstream-awesome-design-md
+
+**[VoltAgent/awesome-design-md — selected source integration](https://github.com/VoltAgent/awesome-design-md/tree/7bbe41f49bf73c902d5825b4374976c3be3f3f62)**
+
+VoltAgent; VoltAgent. Year: living documentation. Edition: Commit 7bbe41f49bf73c902d5825b4374976c3be3f3f62.
+
+Type: `software-reference`. Review: `reviewed-with-limitations`. Accessed: 2026-12-07; last reviewed: 2026-12-07. Maintainer: Finance Skills maintainer.
+
+Selected primary files, root license and repository tree inspected through GitHub. Retained original bytes verified by Git blob and SHA-256; scope and exclusions recorded in third_party/awesome-design-md/provenance.json.
+
+Rights: [MIT for the selected copied files](https://github.com/VoltAgent/awesome-design-md/blob/7bbe41f49bf73c902d5825b4374976c3be3f3f62/LICENSE); checked 2026-12-07. Raw redistribution: `allowed-with-conditions`; derived redistribution: `allowed-with-conditions`.
+
+Attribution: VoltAgent/awesome-design-md; original copyright and license text retained.
+
+Root MIT license retained. This community website-design analysis is not an official brand specification. This decision covers the listed subset, not unreviewed files or source data.
+
+- **Use:** Document reusable semantic design roles and consistent typography, spacing and alignment.
+  **Supporting section:** Selected original documents and independently adapted finance procedures
+  **Limits:** Community website analysis is not an official employer template; do not copy CSS pixel sizes or brand assets into Excel.
+  **Paths:** [`skills/corporate-style/SKILL.md`](../skills/corporate-style/SKILL.md), [`skills/design-review/SKILL.md`](../skills/design-review/SKILL.md), [`skills/spreadsheet-design/SKILL.md`](../skills/spreadsheet-design/SKILL.md), [`third_party/awesome-design-md/provenance.json`](../third_party/awesome-design-md/provenance.json), [`third_party/awesome-design-md/source/LICENSE`](../third_party/awesome-design-md/source/LICENSE), [`third_party/awesome-design-md/source/design-md/ibm/DESIGN.md`](../third_party/awesome-design-md/source/design-md/ibm/DESIGN.md)
+  **Tests:** `tests/test_third_party.py::PassiveSourceTests.test_repository_snapshots_match_upstream_receipts`
+
+## upstream-awesome-finance-skills
+
+**[RKiding/Awesome-finance-skills — selected source integration](https://github.com/RKiding/Awesome-finance-skills/tree/853f09b4d0baae747759ed31e21ed5c5b2316a5f)**
+
+RKiding; RKiding. Year: living documentation. Edition: Commit 853f09b4d0baae747759ed31e21ed5c5b2316a5f.
+
+Type: `software-reference`. Review: `reviewed-with-limitations`. Accessed: 2026-12-07; last reviewed: 2026-12-07. Maintainer: Finance Skills maintainer.
+
+Selected primary files, root license and repository tree inspected through GitHub. Retained original bytes verified by Git blob and SHA-256; scope and exclusions recorded in third_party/awesome-finance-skills/provenance.json.
+
+Rights: [Apache-2.0 for the selected copied files](https://github.com/RKiding/Awesome-finance-skills/blob/853f09b4d0baae747759ed31e21ed5c5b2316a5f/LICENSE); checked 2026-12-07. Raw redistribution: `allowed-with-conditions`; derived redistribution: `allowed-with-conditions`.
+
+Attribution: RKiding/Awesome-finance-skills; original copyright and license text retained.
+
+Apache-2.0 root license includes Copyright 2026 RKiding. No applicable NOTICE file was present in the inspected tree. This decision covers the listed subset, not unreviewed files or source data.
+
+- **Use:** Explain evidence-linked business transmission paths and update scenario rationale against dated observations.
+  **Supporting section:** Selected original documents and independently adapted finance procedures
+  **Limits:** Qualitative evidence states are not probabilities or proof of causation; no model weights, market predictions, Agno runtime or news API is activated.
+  **Paths:** [`skills/scenario-planning/SKILL.md`](../skills/scenario-planning/SKILL.md), [`skills/evidence-research/SKILL.md`](../skills/evidence-research/SKILL.md), [`third_party/awesome-finance-skills/provenance.json`](../third_party/awesome-finance-skills/provenance.json), [`third_party/awesome-finance-skills/source/LICENSE`](../third_party/awesome-finance-skills/source/LICENSE), [`third_party/awesome-finance-skills/source/skills/alphaear-logic-visualizer/SKILL.md`](../third_party/awesome-finance-skills/source/skills/alphaear-logic-visualizer/SKILL.md), [`third_party/awesome-finance-skills/source/skills/alphaear-signal-tracker/SKILL.md`](../third_party/awesome-finance-skills/source/skills/alphaear-signal-tracker/SKILL.md)
+  **Tests:** `tests/test_third_party.py::PassiveSourceTests.test_repository_snapshots_match_upstream_receipts`
 
 ## upstream-claude-mem
 
@@ -1979,6 +2055,28 @@ Existing pinned-source licence observation: MIT (previous pinned inspection, unc
   **Limits:** No Firecrawl/Exa dependency or external upload of work context is implied; a bibliography alone does not prove a causal claim.
   **Paths:** [`skills/evidence-research/SKILL.md`](../skills/evidence-research/SKILL.md), [`upstream.lock.json`](../upstream.lock.json)
 
+## upstream-finance-skills-himself65
+
+**[himself65/finance-skills — selected source integration](https://github.com/himself65/finance-skills/tree/a0850786e72aa23b92862f9f1635b0de506fe206)**
+
+himself65; himself65. Year: living documentation. Edition: Commit a0850786e72aa23b92862f9f1635b0de506fe206.
+
+Type: `software-reference`. Review: `reviewed-with-limitations`. Accessed: 2026-12-07; last reviewed: 2026-12-07. Maintainer: Finance Skills maintainer.
+
+Selected primary files, root license and repository tree inspected through GitHub. Retained original bytes verified by Git blob and SHA-256; scope and exclusions recorded in third_party/finance-skills-himself65/provenance.json.
+
+Rights: [MIT for the selected copied files](https://github.com/himself65/finance-skills/blob/a0850786e72aa23b92862f9f1635b0de506fe206/LICENSE); checked 2026-12-07. Raw redistribution: `allowed-with-conditions`; derived redistribution: `allowed-with-conditions`.
+
+Attribution: himself65/finance-skills; original copyright and license text retained.
+
+MIT root license includes Copyright (c) 2025 Alex Yang. No applicable NOTICE file was present in the inspected tree. This decision covers the listed subset, not unreviewed files or source data.
+
+- **Use:** Compare forecasts for the same target period across vintages and distinguish fiscal periods, release dates and estimate observations.
+  **Supporting section:** Selected original documents and independently adapted finance procedures
+  **Limits:** No trading thresholds, provider access or data rights are established; public consensus never supplies approved internal forecasts.
+  **Paths:** [`skills/forecast-variance/SKILL.md`](../skills/forecast-variance/SKILL.md), [`skills/benchmark-lookup/SKILL.md`](../skills/benchmark-lookup/SKILL.md), [`third_party/finance-skills-himself65/provenance.json`](../third_party/finance-skills-himself65/provenance.json), [`third_party/finance-skills-himself65/source/LICENSE`](../third_party/finance-skills-himself65/source/LICENSE), [`third_party/finance-skills-himself65/source/plugins/market-analysis/skills/estimate-analysis/SKILL.md`](../third_party/finance-skills-himself65/source/plugins/market-analysis/skills/estimate-analysis/SKILL.md), [`third_party/finance-skills-himself65/source/plugins/market-analysis/skills/earnings-recap/SKILL.md`](../third_party/finance-skills-himself65/source/plugins/market-analysis/skills/earnings-recap/SKILL.md)
+  **Tests:** `tests/test_third_party.py::PassiveSourceTests.test_repository_snapshots_match_upstream_receipts`
+
 ## upstream-hallmark
 
 **[Nutlope/hallmark — pinned source review](https://github.com/Nutlope/hallmark/tree/04977e15f3dfd6ee4b74c887dac3eb52665d6c92)**
@@ -1998,7 +2096,7 @@ Existing pinned-source licence observation: MIT. Only links and independently au
 - **Use:** Apply layout, legibility and visual-consistency review to repository and work-output design.
   **Supporting section:** skills/hallmark/SKILL.md
   **Limits:** The project design kit and employer template remain authoritative; an upstream coding-host skill does not provide a Microsoft 365 or Gemini runtime.
-  **Paths:** [`skills/design-review/SKILL.md`](../skills/design-review/SKILL.md), [`skills/corporate-style/SKILL.md`](../skills/corporate-style/SKILL.md), [`upstream.lock.json`](../upstream.lock.json)
+  **Paths:** [`skills/design-review/SKILL.md`](../skills/design-review/SKILL.md), [`skills/corporate-style/SKILL.md`](../skills/corporate-style/SKILL.md), [`upstream.lock.json`](../upstream.lock.json), [`skills/presentation-design/SKILL.md`](../skills/presentation-design/SKILL.md)
 
 ## upstream-hyperframes
 
@@ -2083,6 +2181,28 @@ Existing pinned-source licence observation: MIT (previous pinned inspection, unc
   **Supporting section:** skills/productivity/handoff/SKILL.md
   **Limits:** A handoff preserves useful context but is not a durable background memory service.
   **Paths:** [`skills/project-context/SKILL.md`](../skills/project-context/SKILL.md), [`upstream.lock.json`](../upstream.lock.json)
+
+## upstream-proxlsx-skill
+
+**[wjgoarxiv/proxlsx-skill — selected source integration](https://github.com/wjgoarxiv/proxlsx-skill/tree/5f659d8e27e0242577882064ab6469df7beea829)**
+
+wjgoarxiv; wjgoarxiv. Year: living documentation. Edition: Commit 5f659d8e27e0242577882064ab6469df7beea829.
+
+Type: `software-reference`. Review: `reviewed-with-limitations`. Accessed: 2026-12-07; last reviewed: 2026-12-07. Maintainer: Finance Skills maintainer.
+
+Selected primary files, root license and repository tree inspected through GitHub. Retained original bytes verified by Git blob and SHA-256; scope and exclusions recorded in third_party/proxlsx-skill/provenance.json.
+
+Rights: [MIT for the selected copied files](https://github.com/wjgoarxiv/proxlsx-skill/blob/5f659d8e27e0242577882064ab6469df7beea829/LICENSE); checked 2026-12-07. Raw redistribution: `allowed-with-conditions`; derived redistribution: `allowed-with-conditions`.
+
+Attribution: wjgoarxiv/proxlsx-skill; original copyright and license text retained.
+
+Root LICENSE and README declare MIT; copied original design references have no observed conflicting per-file notice. Excluded SKILL.md declares a conflicting proprietary notice, which this scoped copy does not resolve. This decision covers the listed subset, not unreviewed files or source data.
+
+- **Use:** Use explicit spreadsheet style roles, measure-specific number formats and review of presentation defects.
+  **Supporting section:** Selected original documents and independently adapted finance procedures
+  **Limits:** Only the copied design references are covered by the observed root MIT notice. SKILL.md has a conflicting proprietary notice and is excluded. The upstream validator is not a geometry or reliable recalculation gate.
+  **Paths:** [`skills/corporate-style/SKILL.md`](../skills/corporate-style/SKILL.md), [`skills/spreadsheet-design/SKILL.md`](../skills/spreadsheet-design/SKILL.md), [`third_party/proxlsx-skill/provenance.json`](../third_party/proxlsx-skill/provenance.json), [`third_party/proxlsx-skill/source/LICENSE`](../third_party/proxlsx-skill/source/LICENSE), [`third_party/proxlsx-skill/source/references/anti-slop-checklist.md`](../third_party/proxlsx-skill/source/references/anti-slop-checklist.md), [`third_party/proxlsx-skill/source/references/number-format-cookbook.md`](../third_party/proxlsx-skill/source/references/number-format-cookbook.md), [`third_party/proxlsx-skill/source/references/pro-xlsx-design-system.md`](../third_party/proxlsx-skill/source/references/pro-xlsx-design-system.md)
+  **Tests:** `tests/test_third_party.py::PassiveSourceTests.test_repository_snapshots_match_upstream_receipts`
 
 ## upstream-scientific-skills
 

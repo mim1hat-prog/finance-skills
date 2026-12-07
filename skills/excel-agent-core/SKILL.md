@@ -34,3 +34,4 @@ Lead with the result, calculation basis, sourced drivers and decision implicatio
 
 <!-- professional-design-writing-integration-2026-11 -->
 Use `writing-quality` for requested business commentary only, not formulas, identifiers or unrequested worksheet text. Use `spreadsheet-design` when Excel design is explicitly in scope. Preserve workbooks and avoid unsolicited audit artifacts.
+For misaligned tables, use `spreadsheet-design` to coordinate the affected worksheet's shared column widths, row heights and metric boundaries before styling individual tables. Verify available geometry and inspect an actual render when supported; do not claim a visual review from cell properties alone.

@@ -1,6 +1,6 @@
 # Download and verify a release
 
-[Ready-to-download releases](https://github.com/mim1hat-prog/finance-skills/blob/main/releases/README.md) · [Current release notes](../release-notes/v1.9.1.md)
+[Ready-to-download releases](https://github.com/mim1hat-prog/finance-skills/blob/main/releases/README.md) · [Current release notes](../release-notes/v1.10.0.md)
 
 ## Choose a package
 
@@ -8,8 +8,8 @@ From v1.6.0, each published version has eight ZIP downloads under `releases/v<ve
 
 - **Excel / OneDrive:** the complete Copilot suite wrapped in the matching `finance-suite` folder. Extract it, upload that inner folder into the skills location opened by Excel, and select Refresh. Uploading the ZIP to OneDrive does not register a skill.
 
-- **Copilot complete suite:** one native `finance-suite` skill containing all 30 complete workflows in nine reference files. Upload the ZIP unchanged through a supported Skills screen.
-- **Gemini complete suite:** the equivalent single native skill with the Gemini host instructions and all 30 complete workflows in nine reference files. Upload the complete ZIP.
+- **Copilot complete suite:** one native `finance-suite` skill containing all 32 complete workflows in nine reference files. Upload the ZIP unchanged through a supported Skills screen.
+- **Gemini complete suite:** the equivalent single native skill with the Gemini host instructions and all 32 complete workflows in nine reference files. Upload the complete ZIP.
 
 - **Markdown only:** complete Copilot and Gemini instruction bodies as `.md` files, the Excel agent profile and a start guide. Extract, open the relevant file and copy its full contents into an available Instructions field or approved conversation. YAML headers are removed. Every archive member is Markdown; checksums and the file inventory are kept outside this ZIP.
 - **Copilot:** every Copilot skill as an individual native-import ZIP and matching folder, plus the Excel agent Instructions text.
@@ -25,7 +25,7 @@ Upload a **complete suite ZIP** unchanged; it is already one native package with
 
 For an **individual-package transport bundle or full project**, extract the outer ZIP in Windows File Explorer first. Then choose a suite ZIP from `packages/suites/` in the full project, an individual ZIP under `packages/copilot/` or `packages/gemini/`, or its matching-name folder for Excel. Full and transport ZIPs are not themselves native skill imports.
 
-The full ZIP keeps the project at the archive root. Open its `README.md` or `site/index.html` after extraction. It excludes Git history, private work files, local environments, caches and previous release archives. It does not include third-party source archives or install optional packages, desktop tools, workers or APIs.
+The full ZIP keeps the project at the archive root. Open its `README.md` or `site/index.html` after extraction. It excludes Git history, private work files, local environments, caches and previous release archives. It includes selected passive third-party documents and their licenses, but not whole third-party source archives or install optional packages, desktop tools, workers or APIs.
 
 These downloads are frozen as versioned repository files. A GitHub Release and its uploaded assets are separate publication steps through an available authorized tool; verify their tag target and downloaded hashes. The [GitHub Releases page](https://github.com/mim1hat-prog/finance-skills/releases) contains separately published releases. A local release directory alone does not prove that external publication succeeded. GitHub Actions is not required.
 
@@ -34,7 +34,7 @@ These downloads are frozen as versioned repository files. A GitHub Release and i
 Download `SHA256SUMS.txt` from the same version directory. In PowerShell:
 
 ```powershell
-Get-FileHash .\finance-skills-v1.9.1-full.zip -Algorithm SHA256
+Get-FileHash .\finance-skills-v1.10.0-full.zip -Algorithm SHA256
 ```
 
 Compare the resulting hash with the line for that exact filename. The release manifest also records file sizes and hashes. A checksum confirms that the downloaded bytes match the published manifest; it is not a digital signature or a guarantee of model behavior.

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedOn": "2026-11-25",
+  "reviewedOn": "2026-12-07",
   "scope": "Generic workflow support inventory; no listed connection is activated by this repository.",
   "availabilityNotes": {
     "user-reported": "The user reported access; native integration was not tested here.",
@@ -720,6 +720,31 @@
       ],
       "researchIds": [
         "joss-review-criteria"
+      ]
+    },
+    {
+      "id": "workbook-layout",
+      "name": "Workbook layout checker",
+      "group": "Additional analytics",
+      "priority": "P0",
+      "availability": "local-implementation",
+      "repositorySupport": "local-code",
+      "financeUse": "Read-only alignment checks over explicitly declared Excel report tables",
+      "actions": [
+        "Run scripts/workbook_layout.py with a private workbook and inspected layout contract",
+        "Check shared boundaries, metric columns, saved dimensions and spacing without saving or recalculating the workbook",
+        "Keep unknown metadata and native rendering gaps explicit"
+      ],
+      "requiredEvidence": [
+        "Inspected table ranges and intended relationships",
+        "Exact workbook bytes and contract",
+        "Native view for clipping, fonts and charts"
+      ],
+      "skillIds": [
+        "spreadsheet-design"
+      ],
+      "researchIds": [
+        "finance-workbook-design"
       ]
     }
   ]

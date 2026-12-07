@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "awesome-finance-skills",
+  "repository": "RKiding/Awesome-finance-skills",
+  "commit": "853f09b4d0baae747759ed31e21ed5c5b2316a5f",
+  "reviewedOn": "2026-12-07",
+  "mode": "reference-only",
+  "sourceUrl": "https://github.com/RKiding/Awesome-finance-skills/tree/853f09b4d0baae747759ed31e21ed5c5b2316a5f",
+  "license": {
+    "spdx": "Apache-2.0",
+    "path": "source/LICENSE",
+    "observation": "Apache-2.0 root license includes Copyright 2026 RKiding. No applicable NOTICE file was present in the inspected tree."
+  },
+  "files": [
+    {
+      "originalPath": "LICENSE",
+      "localPath": "source/LICENSE",
+      "sourceUrl": "https://github.com/RKiding/Awesome-finance-skills/blob/853f09b4d0baae747759ed31e21ed5c5b2316a5f/LICENSE",
+      "gitBlobSha": "0814556c5e9706932d2012b267823db5609dd20c",
+      "sha256": "c59aeb334bad502113925ba3b63f0f899df3b4298299cdb0220a668c8d37b4cb",
+      "bytes": 11337
+    },
+    {
+      "originalPath": "skills/alphaear-logic-visualizer/SKILL.md",
+      "localPath": "source/skills/alphaear-logic-visualizer/SKILL.md",
+      "sourceUrl": "https://github.com/RKiding/Awesome-finance-skills/blob/853f09b4d0baae747759ed31e21ed5c5b2316a5f/skills/alphaear-logic-visualizer/SKILL.md",
+      "gitBlobSha": "82c177d9a817d38023f0e05f5b87428e8b123969",
+      "sha256": "070e250447606f3cb20b096b83eb8a59242b6e735a9b9f90bc7a89277ed9fefc",
+      "bytes": 1264
+    },
+    {
+      "originalPath": "skills/alphaear-signal-tracker/SKILL.md",
+      "localPath": "source/skills/alphaear-signal-tracker/SKILL.md",
+      "sourceUrl": "https://github.com/RKiding/Awesome-finance-skills/blob/853f09b4d0baae747759ed31e21ed5c5b2316a5f/skills/alphaear-signal-tracker/SKILL.md",
+      "gitBlobSha": "f4f4a282d5d1a31ad3841b34d575f6095b49da2a",
+      "sha256": "f049b077fd8e2efa515edb40e9ae50cf9807964800699f4d98a69e952f2b4561",
+      "bytes": 1835
+    }
+  ],
+  "limitations": [
+    "The two complete original SKILL.md files are passive references from selected skill folders, not runnable or complete native skills; their referenced scripts and prompts are intentionally not bundled.",
+    "The original signal states inform qualitative evidence review only, not investment advice, numerical confidence, approved internal forecasts or evidence of causality.",
+    "No Agno framework, local database, model weights, news service, scraper or trading connector is installed or executed."
+  ],
+  "exclusions": [
+    {
+      "path": "skills/alphaear-predictor/",
+      "reason": "Market forecasting runtimes, model weights and model-performance claims are outside the controlling layout task."
+    },
+    {
+      "path": "skills/alphaear-news/",
+      "reason": "News aggregation and prediction-market APIs are not authoritative internal data sources."
+    },
+    {
+      "path": "skills/alphaear-signal-tracker/scripts/",
+      "reason": "Agno, local database and external research dependencies are not required for the adapted qualitative method."
+    },
+    {
+      "path": "skills/alphaear-logic-visualizer/scripts/",
+      "reason": "Native text or diagrams can express the adapted evidence path without a renderer dependency."
+    }
+  ],
+  "adaptations": {
+    "scenario-planning": [
+      "Dated evidence conditions for supporting, weakening or contradicting scenario rationale, with a separate not-assessable outcome."
+    ],
+    "evidence-research": [
+      "Evidence-linked transmission paths and claim updates; missing evidence is not unchanged."
+    ]
+  }
+}

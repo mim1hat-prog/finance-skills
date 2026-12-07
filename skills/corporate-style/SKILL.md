@@ -22,11 +22,14 @@ Apply verified corporate design rules to the requested deliverable. Keep this de
 5. If the guide came from an export, use its inventory and missing/failed-item manifest when available. Report the coverage actually available. Do not claim a complete brand audit or complete site capture from a subset of chapters, links, or screenshots. This skill does not crawl a website or bypass an access restriction.
 6. If no approved template or guide is accessible, continue useful work: retain the existing theme for an edit, or produce a neutral draft for a new artifact. Mark corporate compliance as unverified. Request the missing template or specific chapter needed to finish the design pass; do not invent rules to fill the gap.
 
+Translate verified rules into reusable roles and a small consistent set of typography, spacing and color choices. A community DESIGN.md or ProXLSX theme can illustrate that method, but its fonts, palette, dimensions and brand claims are not authority for employer output. Keep those source examples separate from the current artifact's approved rules.
+
 ## Apply design by format
 
 ### Excel
 
 - Apply the verified workbook theme, typography, palette, alignment, spacing, heading hierarchy, table treatment, and chart styling to the relevant report areas.
+- Treat column widths and row heights as shared worksheet geometry. Align related tables and metric columns together, then recheck every section affected by a dimension change. Preserve structurally incompatible tables and identify the conflict rather than inventing merges or moving data.
 - Preserve values, formulas, references, named ranges, sheet structure, tables, queries, pivots, filters, validation, and business logic. Do not hide exceptions or delete data to improve the appearance.
 - Preserve number formats that communicate meaning: currency, scale, signs, decimals, percentages, leading zeros, dates, durations, and missing values. Verify units in visible labels. Do not turn an identifier into a number or make zero appear to mean missing.
 - Preserve conditional-formatting thresholds and the meaning of their colors. When a required palette change affects the encoding, retain its meaning and use labels or symbols so color is not the only signal.

@@ -1,0 +1,25 @@
+Finance Skills third-party source notices
+
+Selected unmodified documents are retained separately under third_party/.
+Each bundle includes the full original license and a provenance manifest.
+Those documents remain governed by their upstream terms, not this project's
+MIT license. Source copyright notices are preserved in the original files.
+
+VoltAgent/awesome-design-md — MIT — Copyright (c) 2026 VoltAgent.
+wjgoarxiv/proxlsx-skill — MIT for the selected design references; see the
+recorded exclusions and conflicting notice in the unbundled root SKILL.md.
+anthropics/financial-services — Apache License 2.0 for the selected first-party
+documents; partner-built material is excluded.
+RKiding/Awesome-finance-skills — Apache License 2.0; Copyright 2026 RKiding.
+himself65/finance-skills — MIT; Copyright (c) 2025 Alex Yang.
+
+No applicable upstream NOTICE file was observed in the inspected finance
+source trees. Exact revisions and files are recorded in each provenance.json
+and upstream.lock.json. No upstream code, installer, hosted connector, brand
+asset or model weight is executed or installed by this integration.
+
+Canonical finance procedures in skills/ are independently authored
+adaptations. Differences from the source references are documented in
+docs/SOURCE-INTEGRATION.md and the provenance adaptation mappings. They retain
+approved company policies, source precision and the no-unsolicited-audit-output
+rule. Neither the adaptations nor this project imply upstream endorsement.

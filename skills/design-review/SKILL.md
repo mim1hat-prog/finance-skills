@@ -54,7 +54,9 @@ For review-only requests, return findings without changing the source. For edit 
 
 Lead with the main usability finding or improved artifact. Give only the most useful located findings or changes and material unresolved items, using concise prose or bullets. Keep routine checks internal and state inspection limits that affect use. Add a findings table, audit text, or separate review report only when requested. Avoid a long style lecture when a few precise changes solve the problem.
 
-For finance workbook formatting, apply the spreadsheet-design workflow when its instructions are available. Check the hierarchy, number formats and actual rendered output within the requested scope.
+For finance workbook formatting, apply the spreadsheet-design workflow when its instructions are available. Inspect relationships between tables across the affected worksheet: shared edges, metric-column positions, header heights and section spacing. A column-width change affects every region in that column. Check geometry before colors, then recheck the actual rendered output when available. Source/OOXML inspection is a structural check, not a visual review. Keep unsupported rendering and recalculation explicitly unverified.
+
+Use a compact design specification to carry consistent roles, typography, spacing and semantic colors across the artifact. The reviewed DESIGN.md examples are community analyses of public brand interfaces; they are not approved corporate templates or evidence that website dimensions work in Excel. Do not copy their branding into company output.
 
 ## Work boundaries
 

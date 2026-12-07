@@ -36,6 +36,8 @@ Label scenarios as conditional outcomes. Do not attach probabilities unless the 
 
 Use ranges grounded in supplied evidence. If asked for a simulation, specify distributions, dependencies/correlations, random seed, number of runs, convergence checks and why the model is appropriate. Avoid false precision and do not call an arbitrary best/base/worst set a statistical confidence interval. When evidence cannot support a distribution, provide deterministic scenarios instead.
 
+For a material scenario driver, identify the observable condition that would support, weaken or contradict its rationale and the source that could establish it. When new evidence arrives, classify that rationale as supported, weakened, contradicted, unchanged or not assessable, with a dated reason. Missing or inaccessible evidence is not unchanged. These labels guide a proposed scenario revision; they do not supply numerical probabilities, prove causality or authorize changing an approved baseline. Keep this reasoning with the existing scenario assumptions instead of creating an extra monitoring sheet.
+
 For cash, distinguish profit effects from collection/payment timing, inventory, capex and financing. Do not relabel EBITDA or operating profit as cash flow. For discounted analysis, obtain the approved discount basis and ensure nominal/real, pre-/post-tax, currency and period units are consistent before calculating; do not invent a cost of capital.
 
 ## Validate and present

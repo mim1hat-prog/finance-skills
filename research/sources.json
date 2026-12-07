@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedOn": "2026-11-27",
+  "reviewedOn": "2026-12-07",
   "policy": {
     "sourceDocumentsBundled": false,
     "automaticMethodChanges": false,
@@ -1092,7 +1092,7 @@
       "doi": null,
       "edition": "Repository product decisions, versioned with release",
       "accessedOn": "2026-11-25",
-      "lastReviewedOn": "2026-11-25",
+      "lastReviewedOn": "2026-12-07",
       "maintainerRole": "Research and data maintainer",
       "reviewStatus": "reviewed",
       "reviewNotes": "A local design choice is linked to its actual implementation. No employer documents, identifiers, mappings or real cases were used as examples.",
@@ -1179,6 +1179,19 @@
           "limits": "These are original operating instructions. They cannot guarantee exhaustive retrieval, increase host context or runtime limits, override permissions, or justify repeated identical failed requests.",
           "tests": [],
           "distribution": "metadata-only"
+        },
+        {
+          "skills": [
+            "writing-quality"
+          ],
+          "paths": [
+            "skills/writing-quality/SKILL.md"
+          ],
+          "section": "Source-faithful business prose",
+          "purpose": "Preserve numerical meaning, qualifications, multilingual text and source locators while removing filler.",
+          "limits": "Original editing policy, not a validated AI-authorship detector or measured native-host outcome.",
+          "tests": [],
+          "distribution": "metadata-only"
         }
       ],
       "updates": []
@@ -1213,12 +1226,14 @@
         {
           "skills": [
             "design-review",
-            "corporate-style"
+            "corporate-style",
+            "presentation-design"
           ],
           "paths": [
             "skills/design-review/SKILL.md",
             "skills/corporate-style/SKILL.md",
-            "upstream.lock.json"
+            "upstream.lock.json",
+            "skills/presentation-design/SKILL.md"
           ],
           "section": "skills/hallmark/SKILL.md",
           "purpose": "Apply layout, legibility and visual-consistency review to repository and work-output design.",
@@ -4491,7 +4506,7 @@
       "doi": null,
       "edition": "Local design standard",
       "accessedOn": "2026-11-27",
-      "lastReviewedOn": "2026-11-27",
+      "lastReviewedOn": "2026-12-07",
       "maintainerRole": "Research and data maintainer",
       "reviewStatus": "reviewed-with-limitations",
       "reviewNotes": "Primary material or author version reviewed for the stated use. No correction or retraction notice was visible in the reviewed record.",
@@ -4510,12 +4525,19 @@
             "spreadsheet-design"
           ],
           "paths": [
-            "skills/spreadsheet-design/SKILL.md"
+            "skills/spreadsheet-design/SKILL.md",
+            "scripts/workbook_layout.py",
+            "examples/layout-contract.json",
+            "docs/WORKBOOK-LAYOUT.md"
           ],
           "section": "Spreadsheet design and verification",
           "purpose": "Apply approved templates, restrained hierarchy and numeric presentation within scoped ranges.",
-          "limits": "Local workflow guidance without an empirical effect claim.",
-          "tests": [],
+          "limits": "Original layout contract and read-only OOXML checks. Saved geometry is not rendered measurement, native editing, formula recalculation or an aesthetic score.",
+          "tests": [
+            "tests/test_workbook_layout.py::LayoutChecks.test_shifted_table_and_comparable_metric_columns_fail",
+            "tests/test_workbook_layout.py::LayoutChecks.test_one_global_column_grid_applies_to_both_stacked_tables",
+            "tests/test_workbook_layout.py::LayoutChecks.test_aligned_tables_pass_saved_geometry_and_preserve_all_bytes"
+          ],
           "distribution": "metadata-only"
         }
       ],
@@ -4601,6 +4623,267 @@
           "limits": "Provider documentation does not establish feature availability in the current work account.",
           "tests": [],
           "distribution": "metadata-only"
+        }
+      ],
+      "updates": []
+    },
+    {
+      "id": "upstream-awesome-design-md",
+      "type": "software-reference",
+      "title": "VoltAgent/awesome-design-md — selected source integration",
+      "publisher": "VoltAgent",
+      "authors": [
+        "VoltAgent"
+      ],
+      "year": null,
+      "url": "https://github.com/VoltAgent/awesome-design-md/tree/7bbe41f49bf73c902d5825b4374976c3be3f3f62",
+      "doi": null,
+      "edition": "Commit 7bbe41f49bf73c902d5825b4374976c3be3f3f62",
+      "accessedOn": "2026-12-07",
+      "lastReviewedOn": "2026-12-07",
+      "maintainerRole": "Finance Skills maintainer",
+      "reviewStatus": "reviewed-with-limitations",
+      "reviewNotes": "Selected primary files, root license and repository tree inspected through GitHub. Retained original bytes verified by Git blob and SHA-256; scope and exclusions recorded in third_party/awesome-design-md/provenance.json.",
+      "license": {
+        "name": "MIT for the selected copied files",
+        "termsUrl": "https://github.com/VoltAgent/awesome-design-md/blob/7bbe41f49bf73c902d5825b4374976c3be3f3f62/LICENSE",
+        "attribution": "VoltAgent/awesome-design-md; original copyright and license text retained.",
+        "rawRedistribution": "allowed-with-conditions",
+        "derivedRedistribution": "allowed-with-conditions",
+        "checkedOn": "2026-12-07",
+        "notes": "Root MIT license retained. This community website-design analysis is not an official brand specification. This decision covers the listed subset, not unreviewed files or source data."
+      },
+      "uses": [
+        {
+          "skills": [
+            "corporate-style",
+            "design-review",
+            "spreadsheet-design"
+          ],
+          "paths": [
+            "skills/corporate-style/SKILL.md",
+            "skills/design-review/SKILL.md",
+            "skills/spreadsheet-design/SKILL.md",
+            "third_party/awesome-design-md/provenance.json",
+            "third_party/awesome-design-md/source/LICENSE",
+            "third_party/awesome-design-md/source/design-md/ibm/DESIGN.md"
+          ],
+          "section": "Selected original documents and independently adapted finance procedures",
+          "purpose": "Document reusable semantic design roles and consistent typography, spacing and alignment.",
+          "limits": "Community website analysis is not an official employer template; do not copy CSS pixel sizes or brand assets into Excel.",
+          "tests": [
+            "tests/test_third_party.py::PassiveSourceTests.test_repository_snapshots_match_upstream_receipts"
+          ],
+          "distribution": "source-documents-and-original-adaptations"
+        }
+      ],
+      "updates": []
+    },
+    {
+      "id": "upstream-proxlsx-skill",
+      "type": "software-reference",
+      "title": "wjgoarxiv/proxlsx-skill — selected source integration",
+      "publisher": "wjgoarxiv",
+      "authors": [
+        "wjgoarxiv"
+      ],
+      "year": null,
+      "url": "https://github.com/wjgoarxiv/proxlsx-skill/tree/5f659d8e27e0242577882064ab6469df7beea829",
+      "doi": null,
+      "edition": "Commit 5f659d8e27e0242577882064ab6469df7beea829",
+      "accessedOn": "2026-12-07",
+      "lastReviewedOn": "2026-12-07",
+      "maintainerRole": "Finance Skills maintainer",
+      "reviewStatus": "reviewed-with-limitations",
+      "reviewNotes": "Selected primary files, root license and repository tree inspected through GitHub. Retained original bytes verified by Git blob and SHA-256; scope and exclusions recorded in third_party/proxlsx-skill/provenance.json.",
+      "license": {
+        "name": "MIT for the selected copied files",
+        "termsUrl": "https://github.com/wjgoarxiv/proxlsx-skill/blob/5f659d8e27e0242577882064ab6469df7beea829/LICENSE",
+        "attribution": "wjgoarxiv/proxlsx-skill; original copyright and license text retained.",
+        "rawRedistribution": "allowed-with-conditions",
+        "derivedRedistribution": "allowed-with-conditions",
+        "checkedOn": "2026-12-07",
+        "notes": "Root LICENSE and README declare MIT; copied original design references have no observed conflicting per-file notice. Excluded SKILL.md declares a conflicting proprietary notice, which this scoped copy does not resolve. This decision covers the listed subset, not unreviewed files or source data."
+      },
+      "uses": [
+        {
+          "skills": [
+            "corporate-style",
+            "spreadsheet-design"
+          ],
+          "paths": [
+            "skills/corporate-style/SKILL.md",
+            "skills/spreadsheet-design/SKILL.md",
+            "third_party/proxlsx-skill/provenance.json",
+            "third_party/proxlsx-skill/source/LICENSE",
+            "third_party/proxlsx-skill/source/references/anti-slop-checklist.md",
+            "third_party/proxlsx-skill/source/references/number-format-cookbook.md",
+            "third_party/proxlsx-skill/source/references/pro-xlsx-design-system.md"
+          ],
+          "section": "Selected original documents and independently adapted finance procedures",
+          "purpose": "Use explicit spreadsheet style roles, measure-specific number formats and review of presentation defects.",
+          "limits": "Only the copied design references are covered by the observed root MIT notice. SKILL.md has a conflicting proprietary notice and is excluded. The upstream validator is not a geometry or reliable recalculation gate.",
+          "tests": [
+            "tests/test_third_party.py::PassiveSourceTests.test_repository_snapshots_match_upstream_receipts"
+          ],
+          "distribution": "source-documents-and-original-adaptations"
+        }
+      ],
+      "updates": []
+    },
+    {
+      "id": "upstream-anthropic-financial-services",
+      "type": "software-reference",
+      "title": "anthropics/financial-services — selected source integration",
+      "publisher": "anthropics",
+      "authors": [
+        "anthropics"
+      ],
+      "year": null,
+      "url": "https://github.com/anthropics/financial-services/tree/18162e3e891fc005e5e44523e392e73a1a202da8",
+      "doi": null,
+      "edition": "Commit 18162e3e891fc005e5e44523e392e73a1a202da8",
+      "accessedOn": "2026-12-07",
+      "lastReviewedOn": "2026-12-07",
+      "maintainerRole": "Finance Skills maintainer",
+      "reviewStatus": "reviewed-with-limitations",
+      "reviewNotes": "Selected primary files, root license and repository tree inspected through GitHub. Retained original bytes verified by Git blob and SHA-256; scope and exclusions recorded in third_party/anthropic-financial-services/provenance.json.",
+      "license": {
+        "name": "Apache-2.0 for the selected copied files",
+        "termsUrl": "https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/LICENSE",
+        "attribution": "anthropics/financial-services; original copyright and license text retained.",
+        "rawRedistribution": "allowed-with-conditions",
+        "derivedRedistribution": "allowed-with-conditions",
+        "checkedOn": "2026-12-07",
+        "notes": "Apache-2.0 root license covers these selected files. No applicable NOTICE file was present in the inspected tree. Separately licensed partner-built content and the skill-creator subtree are excluded. This decision covers the listed subset, not unreviewed files or source data."
+      },
+      "uses": [
+        {
+          "skills": [
+            "spreadsheet-modeling",
+            "forecast-variance",
+            "close-controls"
+          ],
+          "paths": [
+            "skills/spreadsheet-modeling/SKILL.md",
+            "skills/forecast-variance/SKILL.md",
+            "skills/close-controls/SKILL.md",
+            "third_party/anthropic-financial-services/provenance.json",
+            "third_party/anthropic-financial-services/source/LICENSE",
+            "third_party/anthropic-financial-services/source/plugins/vertical-plugins/financial-analysis/skills/audit-xls/SKILL.md",
+            "third_party/anthropic-financial-services/source/plugins/agent-plugins/month-end-closer/skills/accrual-schedule/SKILL.md",
+            "third_party/anthropic-financial-services/source/plugins/agent-plugins/month-end-closer/skills/roll-forward/SKILL.md",
+            "third_party/anthropic-financial-services/source/plugins/agent-plugins/month-end-closer/skills/variance-commentary/SKILL.md"
+          ],
+          "section": "Selected original documents and independently adapted finance procedures",
+          "purpose": "Use purpose-specific model checks, source-traced close differences, accrual/roll-forward discipline and factual variance commentary.",
+          "limits": "Do not import automatic audit sheets, fixed tolerances, two-decimal storage, unavailable internal tools or partner data integrations.",
+          "tests": [
+            "tests/test_third_party.py::PassiveSourceTests.test_repository_snapshots_match_upstream_receipts"
+          ],
+          "distribution": "source-documents-and-original-adaptations"
+        }
+      ],
+      "updates": []
+    },
+    {
+      "id": "upstream-awesome-finance-skills",
+      "type": "software-reference",
+      "title": "RKiding/Awesome-finance-skills — selected source integration",
+      "publisher": "RKiding",
+      "authors": [
+        "RKiding"
+      ],
+      "year": null,
+      "url": "https://github.com/RKiding/Awesome-finance-skills/tree/853f09b4d0baae747759ed31e21ed5c5b2316a5f",
+      "doi": null,
+      "edition": "Commit 853f09b4d0baae747759ed31e21ed5c5b2316a5f",
+      "accessedOn": "2026-12-07",
+      "lastReviewedOn": "2026-12-07",
+      "maintainerRole": "Finance Skills maintainer",
+      "reviewStatus": "reviewed-with-limitations",
+      "reviewNotes": "Selected primary files, root license and repository tree inspected through GitHub. Retained original bytes verified by Git blob and SHA-256; scope and exclusions recorded in third_party/awesome-finance-skills/provenance.json.",
+      "license": {
+        "name": "Apache-2.0 for the selected copied files",
+        "termsUrl": "https://github.com/RKiding/Awesome-finance-skills/blob/853f09b4d0baae747759ed31e21ed5c5b2316a5f/LICENSE",
+        "attribution": "RKiding/Awesome-finance-skills; original copyright and license text retained.",
+        "rawRedistribution": "allowed-with-conditions",
+        "derivedRedistribution": "allowed-with-conditions",
+        "checkedOn": "2026-12-07",
+        "notes": "Apache-2.0 root license includes Copyright 2026 RKiding. No applicable NOTICE file was present in the inspected tree. This decision covers the listed subset, not unreviewed files or source data."
+      },
+      "uses": [
+        {
+          "skills": [
+            "scenario-planning",
+            "evidence-research"
+          ],
+          "paths": [
+            "skills/scenario-planning/SKILL.md",
+            "skills/evidence-research/SKILL.md",
+            "third_party/awesome-finance-skills/provenance.json",
+            "third_party/awesome-finance-skills/source/LICENSE",
+            "third_party/awesome-finance-skills/source/skills/alphaear-logic-visualizer/SKILL.md",
+            "third_party/awesome-finance-skills/source/skills/alphaear-signal-tracker/SKILL.md"
+          ],
+          "section": "Selected original documents and independently adapted finance procedures",
+          "purpose": "Explain evidence-linked business transmission paths and update scenario rationale against dated observations.",
+          "limits": "Qualitative evidence states are not probabilities or proof of causation; no model weights, market predictions, Agno runtime or news API is activated.",
+          "tests": [
+            "tests/test_third_party.py::PassiveSourceTests.test_repository_snapshots_match_upstream_receipts"
+          ],
+          "distribution": "source-documents-and-original-adaptations"
+        }
+      ],
+      "updates": []
+    },
+    {
+      "id": "upstream-finance-skills-himself65",
+      "type": "software-reference",
+      "title": "himself65/finance-skills — selected source integration",
+      "publisher": "himself65",
+      "authors": [
+        "himself65"
+      ],
+      "year": null,
+      "url": "https://github.com/himself65/finance-skills/tree/a0850786e72aa23b92862f9f1635b0de506fe206",
+      "doi": null,
+      "edition": "Commit a0850786e72aa23b92862f9f1635b0de506fe206",
+      "accessedOn": "2026-12-07",
+      "lastReviewedOn": "2026-12-07",
+      "maintainerRole": "Finance Skills maintainer",
+      "reviewStatus": "reviewed-with-limitations",
+      "reviewNotes": "Selected primary files, root license and repository tree inspected through GitHub. Retained original bytes verified by Git blob and SHA-256; scope and exclusions recorded in third_party/finance-skills-himself65/provenance.json.",
+      "license": {
+        "name": "MIT for the selected copied files",
+        "termsUrl": "https://github.com/himself65/finance-skills/blob/a0850786e72aa23b92862f9f1635b0de506fe206/LICENSE",
+        "attribution": "himself65/finance-skills; original copyright and license text retained.",
+        "rawRedistribution": "allowed-with-conditions",
+        "derivedRedistribution": "allowed-with-conditions",
+        "checkedOn": "2026-12-07",
+        "notes": "MIT root license includes Copyright (c) 2025 Alex Yang. No applicable NOTICE file was present in the inspected tree. This decision covers the listed subset, not unreviewed files or source data."
+      },
+      "uses": [
+        {
+          "skills": [
+            "forecast-variance",
+            "benchmark-lookup"
+          ],
+          "paths": [
+            "skills/forecast-variance/SKILL.md",
+            "skills/benchmark-lookup/SKILL.md",
+            "third_party/finance-skills-himself65/provenance.json",
+            "third_party/finance-skills-himself65/source/LICENSE",
+            "third_party/finance-skills-himself65/source/plugins/market-analysis/skills/estimate-analysis/SKILL.md",
+            "third_party/finance-skills-himself65/source/plugins/market-analysis/skills/earnings-recap/SKILL.md"
+          ],
+          "section": "Selected original documents and independently adapted finance procedures",
+          "purpose": "Compare forecasts for the same target period across vintages and distinguish fiscal periods, release dates and estimate observations.",
+          "limits": "No trading thresholds, provider access or data rights are established; public consensus never supplies approved internal forecasts.",
+          "tests": [
+            "tests/test_third_party.py::PassiveSourceTests.test_repository_snapshots_match_upstream_receipts"
+          ],
+          "distribution": "source-documents-and-original-adaptations"
         }
       ],
       "updates": []

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "awesome-design-md",
+  "repository": "VoltAgent/awesome-design-md",
+  "commit": "7bbe41f49bf73c902d5825b4374976c3be3f3f62",
+  "reviewedOn": "2026-12-07",
+  "mode": "reference-only",
+  "sourceUrl": "https://github.com/VoltAgent/awesome-design-md/tree/7bbe41f49bf73c902d5825b4374976c3be3f3f62",
+  "license": {
+    "spdx": "MIT",
+    "path": "source/LICENSE",
+    "observation": "Root MIT license retained. This community website-design analysis is not an official brand specification."
+  },
+  "files": [
+    {
+      "originalPath": "LICENSE",
+      "localPath": "source/LICENSE",
+      "sourceUrl": "https://github.com/VoltAgent/awesome-design-md/blob/7bbe41f49bf73c902d5825b4374976c3be3f3f62/LICENSE",
+      "gitBlobSha": "5cea5d78a41df83eafe1fb9fc0710675a5b7acf6",
+      "sha256": "6d4bdc9a9cf30e7beb593475fdcdbf29f981ea6bd7923f202866145409f87b44",
+      "bytes": 1066
+    },
+    {
+      "originalPath": "design-md/ibm/DESIGN.md",
+      "localPath": "source/design-md/ibm/DESIGN.md",
+      "sourceUrl": "https://github.com/VoltAgent/awesome-design-md/blob/7bbe41f49bf73c902d5825b4374976c3be3f3f62/design-md/ibm/DESIGN.md",
+      "gitBlobSha": "dbef1c5b20357a8953e6832e5d383a866a66f11a",
+      "sha256": "46f6fd65b5e7524fed1133b9b3c0dd619f9a0f145fbb2b87f3675c701a88f3bd",
+      "bytes": 26481
+    }
+  ],
+  "limitations": [
+    "Passive upstream reference, not active finance-suite instructions or an Excel implementation.",
+    "The inspected IBM file analyzes marketing pages and acknowledges gaps in product data-table components.",
+    "No brand assets, fonts, logos or employer template are supplied; employer-approved design remains authoritative.",
+    "CSS pixel values and web layouts must not be applied literally to worksheet geometry."
+  ],
+  "exclusions": [
+    {
+      "path": "design-md/* (except design-md/ibm/DESIGN.md)",
+      "reason": "Only the relevant design-system example was selected; no wholesale brand catalog, logos or font assets."
+    },
+    {
+      "path": "README.md",
+      "reason": "Promotional and unrelated collection material is not required by the finance adaptation."
+    }
+  ],
+  "adaptations": {
+    "corporate-style": [
+      "A named design-token contract and explicit component hierarchy; keep company-approved styles ahead of repository or brand examples."
+    ],
+    "spreadsheet-design": [
+      "Translate coherent alignment and density principles into native worksheet geometry; CSS pixel grids are reference concepts only."
+    ]
+  }
+}

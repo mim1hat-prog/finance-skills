@@ -67,6 +67,10 @@ Include only sources that contribute to the answer. Cite them close to the claim
 4. Identify material uncertainty and the next source or action that would reduce it. Avoid generic warnings that do not affect this question.
 5. State the scope of research actually completed. Do not claim an exhaustive review of every source, the whole web, or an inaccessible internal library.
 
+For an external development's business implications, make the transmission path explicit: observed event, plausible mechanism, exposed activity, possible outcome and timing. Support each factual link with inspected evidence and label unverified links as hypotheses. A diagram is useful only when it clarifies branching or dependencies; it cannot turn an inferred link into a verified cause. Use native text or diagram capabilities rather than installing a visualization runtime.
+
+When updating an earlier brief, compare new evidence with its specific claim and cutoff. Explain whether that claim is supported, weakened, contradicted, unchanged or not assessable, and why. A repeated headline is not independent evidence, a failed search is not unchanged, and an unsupported confidence score adds no information. Preserve the distinction between the original event date, publication date and review date.
+
 ## Output
 
 Return a direct answer with nearby source references, decision implications, and only unresolved questions that could change the conclusion. Match the requested depth and format; do not add an evidence table, audit text, or separate report unless requested. If the task asks for a file and file creation is unavailable, provide the complete structured content and accurately state that no file was created.
@@ -145,6 +149,8 @@ Read provider and exact series ID, observation period, unit, geography, adjustme
 For a historical forecast cutoff, request an available `as_of` or explicit immutable `snapshot_id`. Use only observations actually evidenced as available by that cutoff. A date attached to an observation or a current revised history does not prove what was known then. If the dataset returns `as_of_unavailable`, state that limit; do not substitute the latest revised series.
 
 Keep revisions and prior snapshots. Distinguish a partial period, a rebased index, a changed series definition, stale data, a provider failure and a valid empty observation result. A failed refresh does not mean zero movement or no events. Use a last-good snapshot only with its age and failure/stale status visible.
+
+If the request includes a public company's results or analyst estimates, keep fiscal period end, announcement timestamp and estimate observation date separate. An estimate is an expectation, not an actual observation; a revised consensus is not an approved internal forecast. Compare like periods and retain provider, coverage and definition limits. Do not calculate year-over-year change when the matching prior-year period is absent, or interpret an estimate range as a statistical confidence interval. Use an existing approved source or supplied snapshot; this workflow does not install a market-data package or establish rights to its data.
 
 ## Interpret without inventing internal drivers
 
